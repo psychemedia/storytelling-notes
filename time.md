@@ -345,6 +345,68 @@ https://mylesdungan.com/tag/curtis-v-march/: "The prominence of local time—i.e
 
 Two noons - http://historymatters.gmu.edu/d/5748/ - move to standard time cf clocks forward/back.
 
+## Calendar Reform — The Lost Eleven Days
+
+https://www.jstor.org/stable/651100?seq=1
+
+"Give Us Our Eleven Days!": Calendar Reform in Eighteenth-Century England
+Robert Poole
+Past & Present, No. 149 (Nov., 1995), pp. 95-139 
+
+
+
+DIVERGENT TIMESCAPES:
+TRACKING A TEMPORAL REVOLUTION THROUGH THE LONG
+NINETEENTH CENTURY (1750-1914)
+Marie Jeanette Ventura
+A Thesis Submitted for the Degree of PhD
+at the
+University of St Andrews
+2017
+Full metadata for this item is availab
+
+https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/15604/MarieVenturaPhDThesis.pdf?sequence=2
+
+https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750
+
+
+The Calendar (New Style) Act 1750 elided eleven days from September 1752 
+
+Hogarth "GIve us our eleven days" (Banner under foot)
+
+
+Why are the number of the months wrong (Oct 8 but 10th month? Sept 7 but 9th month etc)
+
+WIkipedia https://en.wikipedia.org/wiki/History_of_taxation_in_the_United_Kingdom
+
+When a document or statute said a period of time was to run 'from' a date, an old legal rule provided that the period began on the following day. This rule of interpretation dates back at least to Sir Edward Coke's landmark work of 1628 called the Institutes of the Lawes of England.[29] Coke's book was written as a commentary on the 1481 treatise on property law by Sir Thomas Littleton. Hence the specialist use of "from" may originate much earlier than 1628. 
+...
+Coke's Institutes were an important source of education for lawyers and editions were published up to the nineteenth century. This is why tax acts in the eighteenth century used "from" 25 March in an exclusive sense to mean a period beginning on the following day. Numerous court cases have arisen because the technical meaning of from a date in acts and documents has been misunderstood.[d] The Office of the Parliamentary Counsel, which drafts legislation today, has published online drafting guidance which says the from a date formulation is ambiguous and should not be used. ..
+Accounting practice from time immemorial also took the same view. A quarter day, such as Lady Day which falls on 25 March, marked the end of an accounting period and not the beginning. This view is taken by leading authorities including The Exchequer Year,[37][38] The Pipe Roll Society[39] and Dr Robert Poole in two works.[40][41]
+
+In the 1995 work Calendar Reform Dr Poole cites Treasury Board Papers at the National Archives under reference T30 12 and explains that, after the omission of eleven days in September 1752, Treasury quarterly accounts carried on being drawn up to the same four days but the dates had moved on by eleven days. He says:
+
+... so the national accounts continued to be made up to end on the Old Style quarter-days of 5 January, 5 April, 5 July and 10 October.[42]
+
+These were the old quarter days of 25 December, 25 March, 24 June and 29 September plus eleven days
+Some commentators, such as Philip (1921),[44] have suggested the government added eleven days to the end of the tax year which began on 26 March 1752. They say this was done to avoid the loss of tax which they believe would otherwise have been caused by the omission of eleven days in September 1752. The Inland Revenue took this view in 1999 in a (subsequently deleted) note issued on the 200th anniversary of the introduction of income tax in 1799.[45]
+
+In fact the British tax authorities did not add eleven days to the end of the tax year which began on 26 March 1752. They did not need to add eleven days because the taxes charged by the year captured artificial, deemed income, and not actual income. For Land Tax, the more important of the two, the amounts taxed were fixed sums linked to the market rental value of property in 1692 when the tax was introduced.[e] For Window Tax it was so much per window. The same tax was due regardless of the year length. Window Tax was a permanent tax and its year did not change until 1758 when the tax was recast and the tax year moved by eleven days to run "from" 5 April.[46] That meant a year which began on 6 April because of Sir Edward Coke's 1628 interpretation rule.[29]
+
+The Land Tax year never changed after 1752 and continued to run "from" 25 March (Lady Day). The entire Land Tax code, running to 80 pages, was re-enacted every year until 1798 when it was made permanent. Hence there was ample opportunity to revise the date on which the Land Tax year began but no change was made.
+
+William Pitt introduced the first income tax in 1799, and followed the Window Tax precedent by adopting a year which ran "from" 5 April.[48] That meant, once again, a year which began on 6 April, and this has remained the start of the year ever since. 
+
+An alternative explanation of the origin of the tax year is still found on some British tax websites.[f] This stems from a book published in 1921 by Alexander Philip.[44] The relevant passage is short:
+
+A curious instance of the persistence of the old style is to be found in the date of the financial year of the British Exchequer. Prior to 1752 that year officially commenced on 25th March. In order to ensure that it should always comprise a complete year the commencement of the financial year was altered to the 5th April. In 1800, owing to the omission of a leap year day observed by the Julian calendar, the commencement of the financial year was moved forward one day to 6th April, and 5th April became the last day of the preceding year. In 1900, however, this pedantic correction was overlooked, and the financial year is still held to terminate of 5th April, as it so happens that the Easter celebration occurs just about that time—indeed one result is that about one-half of the British financial years include two Easters and about one-half contain no Easter date.
+
+— Alexander Philip, The Calendar: its history, structure and improvement[44]
+Philip does not give any reason for his view and Poole's analysis shows that it is incorrect. Philip does not cite any legislation or other authority. .... Poole gives a simpler explanation:
+
+The twelve- rather than eleven-day discrepancy between the start of the old year (25 March) and that of the modern financial year (6 April) has caused puzzlement, [...] In fact, 25 March was first day of the [calendar] year but the last day of the financial quarter, corresponding to 5 April; the difference was thus exactly eleven days.[57]
+
+— Robert Poole, Time's alteration : calendar reform in early modern England
 
 ## How Time Flies
 
