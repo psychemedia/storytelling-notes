@@ -240,7 +240,7 @@ In, *The Mabinogion*, Lady Charlotte Guest, Vol. II, 1849, [*Kilhwch and Olwen*]
 
 ...
 
-Morvran the son of Tegid, (no one struck him in the battle of Camlan by reason of his ugliness; all thought he was an auxiliary devil. Hair had he upon him like the hair of a stag.) And Sandde Bryd Angel, (no one touched him with a spear in i;he battle of Clunlan because of his beauty; all thought he was a ministering angel.)
+Morvran the son of Tegid, (no one struck him in the battle of Camlan by reason of his ugliness; all thought he was an auxiliary devil. Hair had he upon him like the hair of a stag.) And Sandde Bryd Angel, (no one touched him with a spear in the battle of Clunlan because of his beauty; all thought he was a ministering angel.)
 
 ...
 
