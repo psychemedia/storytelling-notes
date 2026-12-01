@@ -34,7 +34,7 @@ Government support in any action he might take to suppress the gang. Mr. Dighton
 
 The coiners were alarmed, and they conspired to nmrder Dighton. David Hartley and some others subscribed £100, to be given to the man who killed him. The next move was that "King David" was arrested at the Old Cock Inn, and a coiner called Jagger, at the Cross Pipes, Halifax, on Saturday, October 14th. The two men were taken to York Castle, and Broadbent gave evidence that he had seen them doctoring four guineas. James Broadbent went from York to Mytholmroyd, and told Isaac Hartley and the others what had happened. They persuaded Broadbent to return to York to say that he had made a mistake, and that his evidence was wrong. Broadbent went to York and elsewhere several times to recant his evidence, but the coiners were safe in York Castle, and there they had to stay.
 
-![alt text](images/cointers_committed.png)
+![alt text](images/coiners_committed.png)
 
 *Fig. 75.— A Broadside (from Halifax Public Library). At this (late there was no local newspaper, and news was circulated by broadsides.*
 
