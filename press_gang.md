@@ -700,3 +700,18 @@ A TALE OF THE PRESS GANG
 
 In *Reynolds's Newspaper*, [Sunday 06 September 1891](https://www.britishnewspaperarchive.co.uk/viewer/bl/0000101/18910906/012/0002).
 THE PRESS GANG
+
+TO DO 
+
+
+https://archive.org/details/pressgangafloata00hutcrich/page/18/mode/2up?q=easton
+The press-gang afloat and ashore
+by Hutchinson, John Robert, b. 1858
+
+Publication date 1913
+
+
+## See also
+
+
+Another storynote WIP: The Easton Massacre
