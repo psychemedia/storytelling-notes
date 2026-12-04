@@ -59,6 +59,22 @@ Book: https://www.amazon.co.uk/Murder-Mary-Ashford-Changed-English/dp/1473863384
 https://special-collections.wp.st-andrews.ac.uk/2017/06/09/copyright-abcs-the-clock-struck-four-ashford-v-thornton-trial-by-combat-and-nineteenth-century-melodrama/
 
 
+https://archive.org/details/bim_eighteenth-century_commentaries-on-the-law_blackstone-sir-william_1770/page/340/mode/2up?q=duel
+[Commentaries on the laws of England. vol. 4]. Commentaries on the laws of England. Book the fourth. By William Blackstone, ...  1770
+by Blackstone, Sir William,  1770
+p.341-2
+
+Tux form and manner of waging battel upon appeals are mach the, fame as upon a writ of right ; only the oaths of the two combatants are vaſtly more ſtriking and ſolemn (a). The appellee, when appealed of felony, pleads not guilty, and throws down his glove, and declares he will defend the ſame by his body: the appellant takes up the glove, and replies that he is ready to-make good the appeal, body for body. And thereupon
+
+the appellee, taking the book in his right hand, and in his left
+
+the right hand of his antagoniſt, ſwears to this effect. Hyc * audi, homo, quem per manum teneo, Ac.“ © hear this, O man, * whom I hold by the hand, who calleſt tnyfelf John by the * name of baptiſm, that I, whocall myſelf Thomas by the name * of baptiſm, did not feloniouſly murder thy father, William * by name, nor am any way guilty of the ſaid felony. So help © me God, and the ſaints ; and this I will defend againſt thee by my body, as this court ſhall award.” To which the appellant replies, holding the bible and his antagoniſt's hand in the ſame manner as the other: © hear this, O man, whom I hold e by the hand, who calleſt thyſelf Thomas by the name of bape tifm, that thou art perjured; and therefore perjured, becauſe ce that thou feloniouſly didſt murder my father, William by * name. So help me God and the ſaints ; and this I will prove
+
+(2) 2 Hawk. P. C. 427. (a) Flet. I. 1, c. 34. 2 Hawk. P. C. 426.
+
+* againſt thee by my body, as this court ſhall award (b).“ The battel is then to be fought with the ſame weapons, viz. batons, the ſame ſolemnity, and the ſame oath againſt amulets and ſorcery, that are uſed in the civil combat: and if the appellee be ſo far vanquiſhed, that he cannot or will not fight any longer, he ſhall be adjudged to be hanged immediately; and then, as well as if he had been killed in battel, Providence is deemed to have determined in favour of the truth, and his blood ſhall be attainted. But if he kills the appellant, or can maintain the fight from ſunriſing till the ſtars appear in the evening, he ſhall be acquitted. So alſo if the appellant becomes recreant, and pronounces the horrible word of craven, he ſhall loſe his /:beram legem, and become inſamous; and the appellee ſhall recover his damages, and allo be for ever quit, not only of the appeal, but of all indictments likewiſe for the ſame offence.
+
+
 
 https://books.google.co.uk/books?id=aSJXAAAAcAAJ&printsec=frontcover&dq=CASE+OF+ABRAHAM+THORNTON+HOLROYD&hl=en&newbks=1&newbks_redir=0&sa=X&redir_esc=y#v=onepage&q=CASE%20OF%20ABRAHAM%20THORNTON%20HOLROYD&f=false
 
