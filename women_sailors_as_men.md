@@ -1,5 +1,15 @@
 # Women Sailors Dressed as Men
 
+female sailors
+
+press gang
+The press-gang afloat and ashore
+by Hutchinson, John Robert, b. 1858
+
+Publication date 1913
+
+Mentions - Mary Anne Talbot / Anne Mills
+
 
 https://www.rmg.co.uk/stories/maritime-history/women-who-went-sea-dressed-men
 
