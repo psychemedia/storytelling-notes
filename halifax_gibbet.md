@@ -112,7 +112,7 @@ pp. 28-
 
 The Warrens, like some other great Norman lords, had the royalty — as it was named — granted by the king, to execute thieves and other criminals who were caught within the bounds of their manor. From this grant the Halifax gibbet law grew and the custom survived in Halifax long after the royalty of the Warrens had become obsolete. Tradition says that the harsh law was continued in order to protect the cloth trade, for it was so easy to steal the kerseys from the tenter-frames. A jury was formed of sixteen men. If they found that the prisoner was caught with the stolen goods in his possession, or if he confessed to the theft, and if the stolen goods were valued at thirteen pence or more, the culprit was sentenced by this local jury to be beheaded. Under the feudal system, there were no paid officials of the manor courts, to correspond with our modern policemen or sheriffs' officers, but each tenant, in turn, had to serve in the various duties. There was not much difficulty in persuading a jury to sentence a man to death, for human life was of small value in those days. The difficulty arose in finding a hangman When the population amounted to no more than a few score people, no man cared to be branded as the hangman among his neighbours.
 
-An old story, told by Thomas Deloney in the sixteenth century, relates how Hodgekins, a Halifax clothier, caught Wallis and two more thieves, and brought them to the gallows. Hodgekins chose one of his neighbours, a very poor man, to play the hangman's part, but he would not by any means do it, though he would have been well paid. Then one, whose cloth had been stolen, was commanded to act, but in like manner he would not, saying: "When I have the skill to make a man, I will hang a man, if it chance my workmanship does not suit me." And thus from one to another the post was offered and refused. At last a rogue came by whom they would have compelled to have done the deed. "Nay, my masters, not so" said he, "You cannot compel me." Then one proposed that Hodgekins himself, who had most loss, should take the office. "No, not I." quoth Hodgekins, " though my loss were ten times greater than it is." At last, liberty was promised to the thief who would hang the others, but as they were loyal to each other, they had to be released, and thus they escaped the death penalty. A gray friar came upon Hodgekins while he was in the dumps over this business, and he said that, with the help of a carpenter, he would make a gin that would cut off their heads without man's help. Hodgekins went up to court and told the king that the privilege of Halifax for hanging thieves was not worth a pudding because they could not get a hangman to truss the thieves. However, a friar had invented a machine that dispensed with the hangman, and his majesty allowed Halifax men to use the new gibbet.
+An old story, told by Thomas Deloney in the sixteenth century, relates how Hodgekins, a Halifax clothier, caught Wallis and two more thieves, and brought them to the gallows. Hodgekins chose one of his neighbours, a very poor man, to play the hangman's part, but he would not by any means do it, though he would have been well paid. Then one, whose cloth had been stolen, was commanded to act, but in like manner he would not, saying: "When I have the skill to make a man, I will hang a man, if it chance my workmanship does not suit me." And thus from one to another the post was offered and refused. At last a rogue came by whom they would have compelled to have done the deed. "Nay, my masters, not so" said he, "You cannot compel me." Then one proposed that Hodgekins himself, who had most loss, should take the office. "No, not I." quoth Hodgekins, "though my loss were ten times greater than it is." At last, liberty was promised to the thief who would hang the others, but as they were loyal to each other, they had to be released, and thus they escaped the death penalty. A gray friar came upon Hodgekins while he was in the dumps over this business, and he said that, with the help of a carpenter, he would make a gin that would cut off their heads without man's help. Hodgekins went up to court and told the king that the privilege of Halifax for hanging thieves was not worth a pudding because they could not get a hangman to truss the thieves. However, a friar had invented a machine that dispensed with the hangman, and his majesty allowed Halifax men to use the new gibbet.
 
 Although the story is not literally true, there is an element of truth embodied in it. In other parts of England all kinds ot dodges were tried to get over the difficulty of finding a hangman. At Romney, the bailiff found the gallows and rope, while the prosecutor had to find the hangman. If he could not find one and if he would not do that same office himself, he was put in prison with the felon and kept there until he was prepared to hang the condemned man. The Halifax gibbet did not need a hangman. All that was necessary was to pull out the pin that held the axe aloft. Then it slid down the grooves of the tall posts, on to the culprit's neck. If it was a case of stealing a horse or a sheep, the animal was yoked to the pin and set the axe in motion.
 
@@ -168,8 +168,6 @@ OF SUNDRY KINDS OF PUNISHMENT APPOINTED FOR OFFENDERS.
 ...
 
 Witches are hanged, or sometimes burned; but thieves are hanged (as I said before) generally on the gibbet or gallows, saving in Halifax, where they are beheaded after a strange manner, and whereof I find this report. There is and has been of ancient time a law, or rather a custom, at Halifax, that whosoever does commit any felony, and is taken with the same, or confesses the fact upon examination, if it be valued by four constables to amount to the sum of thirteenpence-halfpenny, he is forthwith beheaded upon one of the next market days (which fall usually upon the Tuesdays, Thursdays, and Saturdays), or else upon the same day that he is so convicted, if market be then holden. The engine wherewith the execution is done is a square block of wood of the length of four feet and a half, which does ride up and down in a slot, rabbet, or regall, between two pieces of timber, that are framed and set upright, of five yards in height. In the nether end of the sliding block is an axe, keyed or fastened with an iron into the wood, which being drawn up to the top of the frame is there fastened by a wooden pin (with a notch made into the same, after the manner of a Samson's post), unto the midst of which pin also there is a long rope fastened that cometh down among the people, so that, when the offender hath made his confession and hath laid his neck over the nethermost block, every man there present doth either take hold of the rope (or putteth forth his arm so near to the same as he can get, in token that he is willing to see true justice executed), and, pulling out the pin in this manner, the head-block wherein the axe is fastened doth fall down with such a violence that, if the neck of the transgressor were as big as that of a bull, it should be cut in sunder at a stroke and roll from the body by a huge distance. If it be so that the offender be apprehended for an ox, oxen, sheep, kine, horse, or any such cattle, the self beast or other of the same kind shall have the end of the rope tied somewhere unto them, so that they, being driven, do draw out the pin, whereby the offender is executed. Thus much of Halifax law, which I set down only to shew the custom of that country in this behalf.
-
-
 
 
 ---
@@ -815,26 +813,257 @@ But the manner of execution will be better apprehended by the following draught 
 Halifax Gibbet Notes & Queries
 
 https://archive.org/details/sim_notes-and-queries_1855-10-27_12_313/mode/2up?q=%22halifax+gibbet%22
-
+Notes and Queries  1855-10-27: Vol 12 Iss 313
 
 https://archive.org/details/sim_notes-and-queries_1857-10-24_4_95/mode/2up?q=%22halifax+gibbet%22
+Notes and Queries  1857-10-24: Vol 4 Iss 95, 2nd S., No 95., Oct. 24. '57
+
+p.339
+
+*Guillotine* (2™ S. iv. 264.)—All interested in the pedigree of the guillotine should turn to Camden, in whose pages they will see a picture of the famous Halifax gibbet, a perfect type of the Doctor's supposed invention, on which all thieves taken *hand-habend* or *back-berond* were summarily executed, if the property stolen passed the value of thirteen pence. In the case of catch-lifters, the quaint ingenuity of those rough times contrived that the stolen animal should itself execute the felon by pulling the rope that released the axe; but in default of a "beast," the bailiff of the manor or his deputy officiated, the time always chosen being market day. The Halifax gibbet is supposed to have suggested to Earl Morton the idea of "the Maiden," grimly famous in the annals of Edinburgh, and alluded to by Scott in *The Abbot*. Nor was Germany ignorant of such a machine, for in a print by Aldegraft of Westphalia, dated 1553, and mentioned by Gough, Titus Manlius is represented as expiating his disobedience on a similar scaffold.
+
+SIGNET.
+
 
 https://archive.org/details/sim_notes-and-queries_1864-01-16_5_107/mode/2up?q=%22halifax+gibbet%22
+Notes and Queries  1864-01-16: Vol 5 Iss 107, 3rd S. V. Jan. 16, '64.
+
+pp56-7
+
+~
+
+‘(we oo &@
+
+—
+
+or ww ty & oF
+
+ve
+
+wwsw eS ses Cl _ DS
+
+vr ewe lL lh! CMY
+
+Sra S. V. Jan. 16, °64.]
+
+NOTES AND QUERIES. 57
+
+Queries with Answers.
+
+HALIFAX LAW.— I find in Motley's *United Netherlands* (i. 444), the following passage, occurring in a letter written by Leicester to Burghley:—
+
+"Under correction, my good Lord, I have had Halifax law— to be condemned first, and inquired upon after."
+
+I have often heard of that peculiar kind of trial as applicable to Jedburgh, whence the term "Jedburgh justice;" but, with the exception of the gibbet law, I have not read of any peculiarity attached to Halifax, and shall feel obliged by any one referring me to any other instance by any author in which Halifax law is mentioned in the same spirit as Leicester quotes it; and judging by the manner in which he uses the phrase, it would seem to have been proverbial in his time.
+
+T. Wilson.  
+28, Southgate Halifax.
+
+[There was a slight difference between the Jedburgh and Halifax law, although the mode of procedure by the latter was not very satisfactory to the poor criminal. The inhabitants within the forest of Hardwick claimed a right or custom, from time immemorial, that if a felon be taken with goods to the amount of 13 1/2 *d.* stolen within their liberty, after being carried before the lord’s bailiff and tried by four frith-burgers, from four towns within the said precinct, he was, on condemnation, to be executed on the next market-day. But *after his execution* a coroner was to take the verdict of a jury, and sometimes of those who condemned him. The instrument or process of execution, similar to the noted French guillotine, was denominated "Halifax gibbet law." See Bentley's *Halifax, and its Gibbet Law placed in a true Light*, 12mo, 1761.]
+
 
 https://archive.org/details/sim_notes-and-queries_1867-05-18_11_281/mode/2up?q=%22halifax+gibbet%22
+Notes and Queries  1867-05-18: Vol 11 Iss 281, 3rd S, XI. May 18, ’67.]
 
+p411
+
+DEATH BY GUILLOTINE (3rd S. xi. 134): BEETLE (3rd S. xi. 34, 106, 143, 167.)—Analogous to the punishment of the guillotine was the custom long in existence here, known as the "Halifax Gibbet Law," for the protection of the cloth-trade, by which offenders were beheaded summarily for theft. It is related that on one occasion, a market woman on horseback passing the gibbet at the very moment of the descent of the axe, the head was jerked into her lap, seizing her apron with the teeth so firmly that she was with difficulty disengaged from it. In Crabtree's *History of Halifax* will be found a full account of the subject and the early history of punishments by decollation, &c.; also a reference to the supposed origin of hangman's wages, from the coincidence that the minimum value of the cloth stolen, to ensure conviction, was fixed by the aforesaid law at 13 1/2 *d.* Crabtree also quotes from Evelyn’s *Memoirs* a passage illustrating this subject, and also the use of the word *beetle*:—
+
+"1645. At Naples they use a frame like ours at Halifax... The next day I saw a wretch executed who had murthered his master, for which he had his head chop'd off by an axe slid down a frame of timber, the executioner striking at the axe with the *beatle*, and so the head fell off the block.”
+
+A woodcut given in Crabtree shows the process of decapitation: the peg being withdrawn by a horse or other animal attached thereto by a cord, and driven from the spot, so releasing the axe to do its fatal work. In the West of England, "beetle"—the heavy iron-bound mallet used in felling timber, and for other purposes, is usually — "boitle," and Bailey gives "*Beetle* or *Boytle* (Bytel, Sax.), A wooden instrument or hammer for driving of piles, stakes, wedges, &c."
+
+Henry W. S. Taylor.  
+Halifax.
+
+---
+
+https://archive.org/details/india.history.resource.75168/page/365/mode/2up?q=%22does+the+affair+effectually%22
+A Tour in Scotland, 1772, Part II
+by Pennant, Thomas
+
+Publication date 1776
+
+p363-5
+
+In paſſing thro’ the end of *Halifax*, obſerve a ſquare ſpot, about four feet high and thirteen broad, made of neat aſhler ſtone, acceſſible on one ſide by four or five ſteps, On this was placed the *Maiden*, or inſtrument for beheading of criminals; a privilege of great antiquity in this place: It ſeems to have been confined to the limits of the foreſt of *Hardwick*, or the eighteen towns and hamlets within its precincts, The time when this cuſtom took place is unknown, whether Earl *Warren*, Lord of this foreſt, might have eſtabliſhed it among the ſanguinary laws then in uſe againſt the invaders of the hunting rights, or whether it might not take place after the woollen manufactures at *Halifax* began to gain ſtrength, is uncertain. The laſt is very probable; for the wild country around the town was inhabited by lawleſs ſet, whoſe depredations on the cloth-tenters might ſoon ſtifle the efforts of infant induſtry. For the protection of trade, and for the greater terror of offenders, by ſpeedy execution, this cuſtom ſeems to have been eſtabliſhed, ſo as at laſt to receive the force of law, which was, 'That if a felon be taken within the liberty of the foreſt of *Hardwick*, with goods ſtolen out, or within the ſaid precincts, either *hand-babend*, *back-berand*, or *confeſſiown'd*, to the value of thirteen-pence half-penny, he ſhall, after three market-days or meeting-days within the town of *Halifax*, next after ſuch his ap‘ prehenſion, and being condemned, be taken to the gibbet, and there have his head cut from its body.' `[Wright, 84, and Halifax and its gibbet-law, &c. 18.]`
+
+The offender had always a fair trial; for as ſoon as he was taken, he was brought to the Lord’s bailiff at *Halifax*: he was then expoſed on the three markets (which here were held thrice in a week) placed ina ſtocks, with the goods ſtolen on his back, or, if the theft was of the cattle kind, they were placed by him; and this was done both to ſtrike terror into others, and to produce new informations againſt him. `[Gibbet-Law ſays, that he is expoſed after conviction.]` The bailiff then ſummoned four freeholders of each town within the foreſt to form a jury. The felon and proſecutors were brought face to face; the goods, the cow, or horſe, or whatfoever was ſtolen, produced. If he was found guilty, he was remanded to priſon, had a week's time allowed for preparation, and then was conveyed to this ſpot, where his head was ſtruck off, by this machine. I ſhould have premiſed, that if the criminal, either after apprehenſion, or in the way to execution, could eſcape out of the limits of the foreſt (part being cloſe to the town) the bailiff had no farther power over him; but if he ſhould be caught within the precincts at any time after, he was immediately executed on his former ſentence.
+
+This privilege was very freely uſed during the reign of *Elizabeth* : the records before that time were loſt. Twenty-five ſuffered in her reign, and at leaſt twelve from 1623 to 1650; after which I believe the privilege was no more exerted.
+
+This machine of death is now deſtroyed,; but I ſaw one of the ſame kind in a room under the parlement-houſe at *Edinburgh*, where it was introduced by the Regent *Morton*, who took a model of it as he paſſed through *Halifax*, and at length ſuffered by it himſelf. It is in form of a painter's eaſel, and about ten feet high: at four feet from the bottom is a croſs bar, on which the felon lays his head, which is kept down by another placed above. In the inner edges of the frame are grooves; in theſe is placed a ſharp ax, with a vaſt weight of lead, ſupported at the very ſummit with a peg; to that peg is faſtened a cord, which the executioner cutting, the ax falls, and does the affair effectually, without ſuffering the unhappy criminal to undergo a repetition of ſtrokes, as has been the caſe in the common method. I muſt add, that if the ſufferer is condemned for ſtealing a horſe, or a cow, the ſtring is tied to the beaſt, which on being whipped, pulls out the peg, and becomes the executioner.
+
+On deſcending a hill, havea fine view of a vale, with the *Calder* meandring through it. Towards the upper end are two other little vales, whoſe ſides are filled with ſmall houſes, and bottoms with fulling-mills. Here are ſeveral good houſes, the property of wealthy clothiers, with warehouſes in a fuperb and elegant ſtyle; the fair oftentation of induſtrious riches. Dine at a neat alehouſe, at the foot of the hill, at the head of the canal, which conveys the manufactures to the *Trent*. ...
+
+https://archive.org/details/sim_quarterly-review-1809_1843-1844_73_145-146/page/254/mode/2up?q=%22on+which+the+felon+places+his+head%22
+The Quarterly Review  1843 - 1844: Vol 73 Iss 145-146
+
+pp235-80, esp. p.254-6
+
+...
+
+If M. Louis had inquired a little farther, he would have found not only that the implement was not in general use in England, but had not been used for near 150 years in the small district to which it belonged. He would also have easily discovered such descriptions and portraits of the like machines as would have saved him a great deal of trouble in the actual construction of that on which he was employed. Mr. Pennant had recently given a history of the Halifax gibbet, exactly resembling a guillotine, and adds,—
+
+'This machine of death is now destroyed; but I saw one of the same kind in a room under the Parliament House at Edinburgh, where it was introduced by the Regent Morton, who took a model of it as he passed through Halifax, and at length suffered by it himself. It is in the form of a painter’s easel, and about ten feet high: at four feet from the bottom is a crossbar, on which the felon places his head, which is kept down by another placed above. In the inner edges of the frame are grooves; in these are placed a sharp axe, with a vast weight of lead, supported at the vey summit by a peg; to that peg is fastened a cord, which the executioner cutting, the axe falls, and does the affair effectually.'—*Pennant’s Tour*, v. iii. `[sic]` p. 365.
+
+Of the *maiden*, still in existence in Edinburgh, and which, as far as we know, has never been engraved, we think the following representation will not be unacceptable to our readers. It will be observed that, in this model, the cord, instead of being cut, as stated by Pennant, was *released* by a kind of latch:—
+
+![The maiden, as illustrated in Pennant](images/gibbet_pennant_townshend.png)
+
+We have before us an old print of the Halifax gibbet, with a legend, '*John Hoyle, del*'., 1650,' which had been often reproduced long before Guillotin was born—as in a little book called 'Halifax and its Gibbet Law,' 1708, and Bishop Gibson's edition of Camden's 'Britannia,' 1722. The following is a copy of Hoyle's print `[It is also to be found in the margin of an old map of Yorkshire (which we ourselves have formerly seen), and which is copied into Hone's Every-day Book, vol. i., p.147, where also will be found several of the particulars mentioned in the text.]`:–
+
+![Hoyle's illustration of the Halifax gibbet](images/gibbet_qr_hoyle.png)
+
+The accuracy of Hoyle's representation is additionally attested by the recent discovery of the pedestal or stone scaffold, which had been concealed under a long accumulation of rubbish and soil which had formed a grassy mound, commonly supposed to be a natural hill, on which the temporary scaffold for the gibbet was from time to time erected; but the town trustees having, a few years since, purchased the Gibbet Hill, and having determined to reduce it to the level of the surrounding fields, this curious relic of antiquity was brought to light, and has been since carefully developed; and except some dilapidation of the upper surface and of one of the steps, it presents a perfect corroboration of the evidence of the prints. The ancient axe is still in the possession of the lord of the manor of Wakefield, to which this extraordinary jurisdiction belonged. These were then, no doubt, the English precedents alluded to by M. Louis, though there had been no execution by the Halifax gibbet since 1650, and that the last of the very few by the Scottish maiden were the Marquis of Argyle, in 1661,`['His head was separated from his body by the descent of the maiden.'–4 Laing, p. 11.]` and his son the Earl, in 1685,—the latter declaring, as he pressed his lips on the block, that it was the sweetest maiden he had ever kissed. `[Scott’s Prose Works, vol. xxiv., p. 280.]`
+
+...
 
 https://archive.org/details/sim_notes-and-queries_1870-02-26_5_113/mode/2up?q=%22halifax+gibbet%22
-Lots of references
+
+Notes and Queries  1870-02-26: Vol 5 Iss 113, 4th 5. V. Feb. 26, '70
+
 pp231-2
+
+THE GUILLOTINE. (4 S. v, 145.)
+
+...
+
+George a Greene of course alludes to the famous Halifax gibbet, the use of which, I have heard, has been traced up to the time of Edward III. This is engraved in Bishop Gibson’s edition of Camden's *Britannia*, 1722, and on the margin of an old map of Yorkshire copied in Hone’s *Everyday Book* (i. 147). Mr. J. Wilson Croker, in his pamphlet on the *History of the Guillotine* (Murray, 1853, reprinted from the *Quarterly Review*, Dec. 1844) says the pedestal or stone scaffold was recently discovered under a long accumulation of rubbish and soil forming the grassy mound on which the gibbet was placed. The ancient axe is still in the possession of the lord of the manor of Wakefield. Pennant in 1774 published an account of the Halifax gibbet in his *Tour* (iii. 365), and states that he saw one of the same kind in a room under the Parliament House at Edinburgh, introduced by the Regent Morton:—
+
+“It is in the form of a painter's easel, and about 10 feet high: at four feet from the bottom is a cross bar, on which the felon places his head, which is kept down by another placed above, In the inner edge of the frame are grooves; in these are placed a sharp axe, with a vast weight of lead, supported at the very summit by a peg; to that peg is fastened a cord, which the executioner cutting, the axe falls, and does the affair effectually."
+
+This is the well-known "Maiden." The last to be executed by it were the Marquis of Argyle in 1661, and his son the Earl in 1685. The Halifax gibbet was not used after 1650, and we are therefore at a loss to understand what Dr. Louis (the Secretary of the Academy of Surgery) meant when he says, in his report to the Assembly, March 20, 1792, that a machine like the guillotine was then in use in England. For a short time it was called the *Louison*, but the name Guillotine had been given to such a machine three years before it was invented, *i.e.* in 1789, when Dr. Guillotin, a busybody, brought the subject before the Assembly. The Doctor brought a great deal of ridicule upon himself by stating that, with the machine he wished to introduce, he would "strike off your head in the twinkling of an eye and you never feel it." The Royalist journal, *Les Actes des Apôtres*, published a song, which is the origin of the name. It commenced thus:—
+
+"Guillotin,  
+Médecin  
+Politique,  
+Imagine, un beau matin,  
+Que pendre est inhumain  
+Et peu patriotique;  
+Aussitôt  
+Il lui faut  
+Un supplice  
+Qui, sans corde ni poteau,  
+Supprime du bourreau  
+L'office.
+
+Et sa main  
+Fait soudain  
+La machine  
+Qui simplement nous tûra  
+Et que l'on nommera  
+Guillotine."
+
+It is curious that it should have ever been spoken of as a novelty, for this mode of execution was common on the Continent in the sixteenth and seventeenth centuries, and an execution by such an instrument a year or two before the Revolution had been exhibited in Paris at one of the theatres in a farce called *Les Quatre Fils Aymon*. (*Dictionnaire National*, 1790, p. 80.) Examples previous to this are the *Catalogus Sanctorum* of Peter de Natalibus, 2nd ed. Lyons, 1542 (exhibited by Mr. Arnold at a meeting of the Society of Antiquaries, Jan. 27, 1870, to show the woodcut of a guillotine); copperplate engravings of the German school by Penez (died 1550) and Aldegraver, *circ.* 1553, both representing the death of the son of Titus Manlius by such an instrument; S*ymbolicae Questiones de universo Genere*, by Bocchi, 1555; Lucas Cranach's woodcuts of the *Martyrdom of the Apostles*, Wittenberg, 1539; and Holinshed’s *Chronicles of Ireland*, 1577. Mr. Children found on the walls of the Rathhaus of Nuremberg a painting of a man being beheaded thus *circ.* 1521. Several of the above are engraved in Mr. Croker's work. Randle Holme, in his *Academy of Armoury*, 1678, describes a family as bearing heraldically, "Gules, a heading-block fixed between two supporters, and an axe placed therein; on the sinister side a maule, all proper." According to the *Mémoires de Puysegur* (i. 137), the Marshal de Montmorenci was thus beheaded at Toulouse in 1632. It is said that Guillotin got his idea from a passage in an anonymous work called *Voyage historique et politique de Suisse, d'Italie et d'Allemagne*, 1736 to 1743, giving an account of the execution at Milan, in 1702, of a Count Bozelli. This is quoted by Guyot.
+
+John Piggot, Jun., F.S.A.
+
+...
 
 
 https://archive.org/details/sim_notes-and-queries_1875-08-21_4_86/mode/2up?q=%22halifax+gibbet%22
-From Hull, Hell, and Halifax, Good Lord Deliver us
+Notes and Queries  1875-08-21: Vol 4 Iss 86, 5th S. IV. Aug. 21, '75
 
-Also in https://archive.org/details/sim_notes-and-queries_1922-08-05_11_225/mode/2up?q=%22halifax+gibbet%22
+p.154
+
+"GO TO HALIFAX" (5th S. iv. 66.)— This looks like a new application of the old proverb alluded to in "N. & Q." 1st S. xii. 318; 3rd S. v. 57; and 4th S. v. 231. If I may offer an earlier notice of "the Halifax Gibbet Law," and its corresponding "Jeddart Justice," take this. Speaking of "Obstinacie," the Rev. Jos. Wybarne says:—
+
+"Which seruilefieth [rather a new word] a man to his will so that hee becomes times, like Maecenas, a thousand times married to the same wife, alwayes iarring, yet alwayes faint to be reconciled; the ground of this phrensie is, that men Will before they deliberate; first executing the prisoner, then enquiring of his demerits, as men say they doe at Halifax, or as some haue done in religion, first broching a new doctrine, then setting Clarkes a worke to maintain it by exquisite argument."
+
+See *A New Age of Old Names*, small 4to., 1609.  
+J. O.
+
+This expression was very common about Looe, in East Cornwall, fifty years ago, and probably is so still, "Halifax" was employed by persons who enjoyed mild profanity, and was suggested, no doubt, by the somewhat near resemblance of *Hal* and *Hell*. "Go to blazes" was also common in the same district; but this, being also profane, was sometimes modified into "Go to St. Blazey," a town in Cornwall, which did quite as well. I knew a wealthy old farmer near, who, having a horror of profanity, was wont when angry to address his men and boys with "Bless your eyes and limbs." Wm. PENGELLY.  
+Torquay.
+
+This saying has, I think, been imported into America from the old country, and is but a polite way of directing a person to go to Hell.
+
+"From Hull, Hell, and Halifax,  
+Good Lord, deliver us,"
+
+is a saying well known in these parts. Hull is bracketed with the place of torment, because on a memorable occasion it refused to admit its king within its walls. Halifax has a like evil position on account of its harsh gibbet law.
+
+Epwarp Peacock, Bottesford Manor, Brigg.
 
 
+https://archive.org/details/sim_notes-and-queries_1922-08-05_11_225/page/100/mode/2up?q=%22halifax+gibbet%22
+
+Notes and Queries  1922-08-05: Vol 11 Iss 225, 12 S. XI. August 5, 1922
+
+pp.101-
+
+Notes.
+
+POWERS OF THE HUNDRED COURTS.
+
+(See *s.v.* 'Hangman’s Stones,' *ante,* p. 51.)
+
+In reply to the question "Had the Hundred Courts the power of hanging a man?" Kemble ('The Saxons in England,' p. 254), speaking for Anglo-Saxon times, says:—
+
+It is not probable that the higher criminal causes could at any period be pursued in the hundred, but that they were necessarily reserved for the consideration of the folemét or shire-court, which met three times in the year. In the later legislation, trial of capital offences was reserved to the scyremót, and the words of Tacitus seem to imply that this was the case in his time also.
+
+And in a footnote he adds:—
+
+I find no instance of a hundredes man having the *blut-bann* or *jus gladii*; but in the time of Eadgár he seems to have had power to admninister the single and threefold ordeal; whether only in the case of serfs does not appear ('Inst. Hundr.,' Thorpe, i. 260).
+
+Bishop Stubbs ('Constitutional Hist.,' 4th ed., vol. i., p. 116) states:—
+
+The hundred court was entitled to declare folkright in every suit; its jurisdiction was criminal as well as civil, and voluntary as well as contentious. It tried criminals, settled disputes, and witnessed transfers of land. . . . The criminal jurisdiction of the hundred was early cut up by grants of sac and soc, and later on was lost or merged in the general jurisdiction of the crown exercised by the judges of assize, in which it appears only as helping to constitute the juries.
+
+Bishop Stubbs's views appear to be opposed to Kemble’s statement and are, I think, to be preferred.
+
+But at an early period, the Crown began to claim the cognizance of the more serious offences, "as pleas of the Crown," which after the Conquest were at first dealt with by the sheriff, and later by the itinerant justices. The case of the hand-having and back-bearing thief was, however, one of the latest to be included among the pleas of the Crown, and thus withdrawn from the power of the local courts to punish.
+
+Moreover, there were many hundreds, manors, and liberties in the possession of great magnates, who either by Royal charters (genuine or forged), or by prescription, claimed to have *infangthef* (the right of trying any thief taken within his lordship) and *outfangthef* (the right of judging in his court any resident within his lordship for a theft committed in another place), and to have a gallows for the execution of felons convicted in his court. In this way there were local courts all over the country hanging thieves as late certainly as the reign of Edward I.
+
+To take a few examples:—
+
+In the 'Chronicle of Jocelin of Brakelond' we find the case of one Ketel:—
+
+He was a tenant of the fee of the cellarer of the Abbey of St. Edmundsbury, in the time of Abbot Samson, and was tried in the cellarers' court for theft. In this court the method of trial was the Norman ordeal of battle, and Ketel, being adjudged to fight, was vanquished, and was forthwith hanged.
+
+Professor Hearnshaw ('Leet Jurisdiction in England,' p. 135) quotes the following from the *Placita Quo Warranto*:—
+
+Abbatus de Waltham . . . dicit quod re vera multociens fuerunt latrones judicati in curia sua de Abrichesheye et suspensi ad furcas vicinorum quas accommodaverunt;
+
+and it appears from the same work (p. 150), that the Prior of Dunstable, as the Lord of Dunstable and Houghton, Bedfordshire, claimed the right to have a gallows.
+
+It is stated in Baines's 'Lancashire,' under the account of Clitheroe,
+
+that in *Quo Warranto* proceedings, 20 Edward I., Henry de Lacy, Earl of Lincoln, claimed, and was allowed, infangenthef in all his fees in Blakeburnshyre, Salfordshyre, and Leylandshyre, and gallows at Clyderhou, Penwortham, and Torington (? Tottington).
+
+A reference to the Hundred Rolls, and the *Quo Warranto* proceedings founded thereon, or to our County Histories, would furnish innumerable other instances.
+
+In a tract, intended as a guide for stewards of seignorial hundred courts and manorial courts, entitled *Articuli Intrandi*, and compiled c. 1269, specimens of entries for recording matters likely to come before such courts are given, which include the case of a housebreaking thief, captured with his booty, who is represented as brought into court, appealed, found guilty by the verdict of the neighbourhood, condemned and hanged. Professor Hearnshaw (*op. cit.*, p. 45) observes on this as follows:—
+
+The fact that the hand-having thief is regarded as punishable at all in this court is significant. We shall find few instances, imaginary or real, in authorities of later date than the thirteenth century, of the punishment of a felon in an ordinary petty seignorial court. The inclusion of this particular case here is perhaps explained by the fact that theft was the last of the minor offences to be claimed as a plea of the Crown, and that among thieves, the manifest thief caught with his booty on him was the latest to be rescued by the King's judges from summary local vengeance. We catch here, then, a parting glimpse of a gallows in a leet.
+
+But he adds in a footnote that the right to have a gallows and to use it in cases where "hand-having and back-bearing" thieves are caught with their booty is recognized by Britton c. 1290. And (at p. 54 *op. cit.*) Professor Hearnshaw, commenting on Britton’s work, says:—
+
+Hand-having and back-bearing thieves are still treated as a class apart: if such a thief is captured and brought with his booty into court, and the owner identifies and claims it, then the culprit can be tried there and then.
+
+From the date of the *Quo Warranto* proceedings, instituted after the return of Edward I. from the Holy Land onwards, it was the constant endeavour of the Crown to get rid of the extensive judicial powers which those proceedings revealed as being exercised by so many territorial lords, and this was achieved by escheat, forfeiture, and in other ways.
+
+There was, however, one manorial court which continued to inflict capital punishment on thieves until the middle of the seventeenth century. By the custom of the Forest of Hardwick, if a felon was taken within the Liberty with goods—either cloth or any other commodity—stolen out of, or within, the Liberty or Precincts of the Forest, either hand-habend, back-berand, or confessand, of the value of thirteen pence half-penny, he was, if condemned, after three markets or meeting days within the town of Halifax next after his apprehension, taken to the gibbet—an instrument something like the guillotine—and there had his head cut off from his body. This was the celebrated Halifax Gibbet Law, which gave rise to the well-known proverb:—
+
+From Hell, Hull, and Halifax, Good Lord deliver us.
+
+Taylor, the "Water Poet," thus alludes to it:—
+
+At Halifax the law so sharp doth deal,  
+That when more than thirteen pence doth steal,  
+They have a gyn, that wondrous quick and well  
+Sends thieves, all headless, into Heaven or Hell.
+
+The last persons executed under the Halifax Gibbet Law were two men named Wilkinson and Mitchell on April 30, 1650. Between this date and 1540 there are known to have been forty-nine persons executed under this law, viz., five in the last six years of the reign of Henry VIII., twenty-five in the reign of Elizabeth, seven in that of James I., ten in that of Charles I., and two during the interregnum. Among the fortynine persons so executed were four women.
+
+It is stated that the reason for the discontinuance of the custom was that the bailiff of the manor was threatened, after the last executions, that if he ever attempted the like again, he would be called to a public account for it.
+
+Wm. SELF-WEEKS.  
+Westwood, Clitheroe.
+
+--
 ?? Camden has an image , and in Crabtree History of Halifax
 
 
@@ -975,7 +1204,7 @@ The expression in the determinate sentence, "that the two colts, and cloth were 
 
 "4thly. The accused person was, after three markets, or meeting days, within the town of Halifax, next after such his apprehension, and being condemned, to be taken to the gibbet. This is not very clearly expressed, but the meaning is, doubtless, that after he was delivered to the bailiff, no time was to be lost in proceeding to his trial, for the said bailiff was immediately to send his summons for the speedy bringing in of those who were to try him, which might be effected in two or three days; his execution, if he was found guilty, depended on the day when the sentence was passed, for he was not to be beheaded but on a Saturday, which was the great meeting; thus if he was convicted on a Monday, he would be kept three market days; if on a Saturday, he would, as some have asserted, be led directly to the block. This was the case of the two last malefactors, who were condemned, and executed the same day.
 
-"5thly. When brought to the gibbet, he was to have his head cut off from his body. This gibbet stood a little way out of the town, towards the West end, on an ascent still distinguished by the name of the Gibbet Hill, and which at that time formed the principal Western entrance to the town; where, to this day, is to be seen a square platform of earth, considerably raised above the level of the road, walled about, and ascended by a flight of stone steps; on the summit of this hill were placed two upright pieces of timber, five yards in height, joined at the top by a transverse beam; within these was a square block of wood, which Harrison, in his *Description of England*, vol. i. p. 185. Lond. 1587, says, was of the length of four feet and a half, which rose up and down, between the said uprights, by means of grooves cut for that purpose; to the lower end of this sliding block an iron axe was fastened, which is yet to be seen at the jail in Halifax; its weight is seven pounds twelve ounces; its length ten inches and a half; it is seven inches broad at the top, and very near nine at the bottom; its centre about seven inches and a half; at the top are two holes made to fasten it to the block above mentioned. The axe thus fixed was drawn up to the top by means of a cord and pulley, and at the end of the cord was a pin, which being fixed either to the side of the scaffold, or some part below, kept it suspended, till either by pulling out the pin, or cutting the cord, it was suffered to fall, and the criminal's head was instantly separated from his body. This proceeding has been differently related. Harrison tells us, that every man present took hold of the rope, or put forth his arm as near to it as he could, in token that he was willing to see true justice executed, and that the pin was pulled out in this manner; but if tlie offender was apprehended for stealing an ox, sheep, horse, &c. the end of the rope was fastened to the beast, which being driven, pulled out the pin." `[Wright, in an extract from a work entitled "a Tour through the whole Island of Great Britain," has a story " of a countrywoman who was riding by the Gibbet, on her hampers to the market, just at the execution of a criminal, when the axe chopt his neck through with such force, that the head jumpt into one of her hampers, or (as others say) seized her apron with the teeth, and there stuck for some time." It is useless employing words about this affair, but the circumstance may serve to shew with what apathy the country people regarded this mode of punishment; their minds were evidently hardened by such exhibitions, and the fact developes the inadequacy of such awful administrations of justice to produce that proper moral, and salutary effect which might have been anticipaled;— such scenes, oft repeated, appear to harden, rather than soften— to slupify, rather than awaken the sensibilities of man's nature.]`
+"5thly. When brought to the gibbet, he was to have his head cut off from his body. This gibbet stood a little way out of the town, towards the West end, on an ascent still distinguished by the name of the Gibbet Hill, and which at that time formed the principal Western entrance to the town; where, to this day, is to be seen a square platform of earth, considerably raised above the level of the road, walled about, and ascended by a flight of stone steps; on the summit of this hill were placed two upright pieces of timber, five yards in height, joined at the top by a transverse beam; within these was a square block of wood, which Harrison, in his *Description of England*, vol. i. p. 185. Lond. 1587, says, was of the length of four feet and a half, which rose up and down, between the said uprights, by means of grooves cut for that purpose; to the lower end of this sliding block an iron axe was fastened, which is yet to be seen at the jail in Halifax; its weight is seven pounds twelve ounces; its length ten inches and a half; it is seven inches broad at the top, and very near nine at the bottom; its centre about seven inches and a half; at the top are two holes made to fasten it to the block above mentioned. The axe thus fixed was drawn up to the top by means of a cord and pulley, and at the end of the cord was a pin, which being fixed either to the side of the scaffold, or some part below, kept it suspended, till either by pulling out the pin, or cutting the cord, it was suffered to fall, and the criminal's head was instantly separated from his body. This proceeding has been differently related. Harrison tells us, that every man present took hold of the rope, or put forth his arm as near to it as he could, in token that he was willing to see true justice executed, and that the pin was pulled out in this manner; but if tlie offender was apprehended for stealing an ox, sheep, horse, &c. the end of the rope was fastened to the beast, which being driven, pulled out the pin." `[Wright, in an extract from a work entitled "a Tour through the whole Island of Great Britain," has a story "of a countrywoman who was riding by the Gibbet, on her hampers to the market, just at the execution of a criminal, when the axe chopt his neck through with such force, that the head jumpt into one of her hampers, or (as others say) seized her apron with the teeth, and there stuck for some time." It is useless employing words about this affair, but the circumstance may serve to shew with what apathy the country people regarded this mode of punishment; their minds were evidently hardened by such exhibitions, and the fact developes the inadequacy of such awful administrations of justice to produce that proper moral, and salutary effect which might have been anticipaled;— such scenes, oft repeated, appear to harden, rather than soften— to slupify, rather than awaken the sensibilities of man's nature.]`
 
 Taylor, in his book before alluded to, asserts, that the line was cut, and that no man might cut it but the owner of the stolen goods, which if he did, he had all again; but if he would not cut it, he lost all; the goods were employed to some charitable uses, and the thief escaped. Camden says, if the execution was not done by a beast, the bailiff, or his servant, cut the rope; this last in all probability, was the fact, and is so represented in Bentley's account. The time of the execution was known by the jurors (if they could properly be so called who were not sworn) holding up one of their hands; for it seems they were under the necessity of being present at the execution of those whom they had found guilty, doubtless to give it the greater appearance of justice, and accordingly, "the bailiff, jurors, and the minister chosen by the prisoner, were always on the scaffold with him." Wright adds, "that the fourth psalm was played round the scaffold, on the bagpipes; after which, the minister prayed with him a while, till he underwent the fatal stroke."
 
@@ -1110,7 +1339,7 @@ pp131-
 
 THE GIBBET.
 
-Under date of the year 1360, is to be found a reference to the bmoiis Halifax Gibbet Law. We read that at a Court, held in the beginning of this year, of Isabel, Countess of Warren — widow of the last Earl of Warren — it was found by an inquest, "that, if any tenant of the Lordship shall have been beheaded for theft, or other cause, the said tenant ought not to lose his inheritance, notwithstanding any lease made, the meantime, by the steward." According to the law of the realm, felonies were punishable by loss of lands not entailed, and of goods and chattels, real and personal. Thus it would appear that the custom of our country leaned to the side of mercy in this respect, though such mercy, one would think, would have been to the prejudice, rather than otherwise, of the Lady of the Manor. The words, "or other cause," have exercised Mr. Watson's mind, and they certainly require explanation, because the prerogative of "infangthief," enjoyed by the Lords of the Liberty, applied only to *thieves* and *robbers* taken within the Liberty. Watson has, once and for all, disposed of Wright's (Midgley's) notion, that this custom of having and using the gibbet was part and parcel of forest law; whereas, it was really a privilege, not unseldom granted by the Crown to a powerful subject. Much nonsense has been written about the "Forest of Hardwick," to which this privilege of *infang-thief* was erroneously supposed by Bentley and Wright— presumably led by Midgley — to have appertained. The very name Hardwick — as Watson truly observes— is not to be met with in any ancient record, and the *forest* itself was only a forest by courtesy, for, legally, none but the King had the right to possess a forest. The latter was a royal franchise, and differs from a chase in this respect, that while a chase means a preserve for game belonging to a subject, a forest is a tract of ground held for a similar purpose by the King. The so-called "Forest of Hardwick" is only known in the Wakefield Court Rolls, as the "Free Chase," and, sometimes, by courtesy, "Forest of Sowerby-shire." But the Gibbet Law —the privilege of *infangtheif*— derived its origin from neither chase, nor forest. The peculiarity about the Halifax Gibbet Law lies in the circumstance of its protracted survival here until the middle of the seventeenth century ; long after such summary and antique law had disappeared from all other places, where, as in our own town, it had prevailed in feudal times. This long continuance is accounted for by Watson on the ground, that the clothiers of the parish found the gibbet a useful aid to the protection and safe-guarding of their cloth. This reason hardly seems to explain the fact, but I am, at present, unable to suggest a better. Watson's notion finds, however, some countenance in the sixteenth century romance of *Thomas, of Reading*, written by Thomas Deloney, a celebrated ballad writer. In this racy narrative, Hodgskins, of Hallux, and his fellow clothiers, are represented as having obtained the valuable privilege of the gibbet from the Crown, for the purpose of punishing those who filched their cloth from the tenters. Of so meek and mild a mood, according to this story, were our Halifax forefathers, that none, among them all, could be found to play the stern and severe part of hangman. At last, however, a "feat friar" came to the rescue of the tender consciences of the townsfolk, by the timely invention of a "gin," which was capable of cutting off the heads of "valiant rogues," without the direct intervention of human hands. Dismissing this pretty fabie with a smile, I think that the custom of the gibbet ought to have an attraction for the student of the history of our criminal law. Justice Stephens in his *History of the Criminal Law*, has instanced the procedure, in the seventeenth century, in the trial of criminals under the Gibbet Law, as a legal curiosity, displaying "at every point, traces of the earliest form of our judicial institutions," and, quoting Sir F. Palgrave, "the last vestige of the law of *infang-thief*." "The townships," Stephens continues, "are represented each by four men, who are brought up by the constable, who represented and succeeded to the reeve. The bailiff charges them to inquire, much as a justice might have charged the inquest in Bracton's day." According to Bentley and Wright, *duce* Midgley, the four jurors summoned from each town were called *frith burghers*. This term never occurs, to my knowledge, in any original local documents, and the *frithborh*, from which it is derived, was unknown by that name in Yorkshire and the north, where this Anglo-Saxon institution, more familiar to us under the name of Frank-pledge, was denominated *tenmantutale*. Really, the representation of the townships by the constable and four men of each township, seems to have had no connection with the Frank-pledge, at *frith borh* system, as imagined by Midgley and his followers; but to have been founded upon the assize of Clarendon (A.D. 1166), by which it was ordained that, for the administration of justice, "in every county, and every hundred, inquiry shall be made by twelve of the most lawful men of the hundred, and by four of the most lawful men of every township, concerning robbers, murderers," and other male-factors. The idea that the Gibbet Law was a forest law, and yet, as such, was executed through the machinery of *frith-burghers*, shows what a mist of mental confusion befogged the author of the "Gibbet Law book," and those writers who have followed him in his will-o'-the-wisp wandering through the mazes of the probably mythical "Forest of Hardwick."
+Under date of the year 1360, is to be found a reference to the bmoiis Halifax Gibbet Law. We read that at a Court, held in the beginning of this year, of Isabel, Countess of Warren — widow of the last Earl of Warren — it was found by an inquest, "that, if any tenant of the Lordship shall have been beheaded for theft, or other cause, the said tenant ought not to lose his inheritance, notwithstanding any lease made, the meantime, by the steward." According to the law of the realm, felonies were punishable by loss of lands not entailed, and of goods and chattels, real and personal. Thus it would appear that the custom of our country leaned to the side of mercy in this respect, though such mercy, one would think, would have been to the prejudice, rather than otherwise, of the Lady of the Manor. The words, "or other cause," have exercised Mr. Watson's mind, and they certainly require explanation, because the prerogative of "infangthief," enjoyed by the Lords of the Liberty, applied only to *thieves* and *robbers* taken within the Liberty. Watson has, once and for all, disposed of Wright's (Midgley's) notion, that this custom of having and using the gibbet was part and parcel of forest law; whereas, it was really a privilege, not unseldom granted by the Crown to a powerful subject. Much nonsense has been written about the "Forest of Hardwick," to which this privilege of *infang-thief* was erroneously supposed by Bentley and Wright— presumably led by Midgley — to have appertained. The very name Hardwick — as Watson truly observes— is not to be met with in any ancient record, and the *forest* itself was only a forest by courtesy, for, legally, none but the King had the right to possess a forest. The latter was a royal franchise, and differs from a chase in this respect, that while a chase means a preserve for game belonging to a subject, a forest is a tract of ground held for a similar purpose by the King. The so-called "Forest of Hardwick" is only known in the Wakefield Court Rolls, as the "Free Chase," and, sometimes, by courtesy, "Forest of Sowerby-shire." But the Gibbet Law —the privilege of *infangtheif*— derived its origin from neither chase, nor forest. The peculiarity about the Halifax Gibbet Law lies in the circumstance of its protracted survival here until the middle of the seventeenth century; long after such summary and antique law had disappeared from all other places, where, as in our own town, it had prevailed in feudal times. This long continuance is accounted for by Watson on the ground, that the clothiers of the parish found the gibbet a useful aid to the protection and safe-guarding of their cloth. This reason hardly seems to explain the fact, but I am, at present, unable to suggest a better. Watson's notion finds, however, some countenance in the sixteenth century romance of *Thomas, of Reading*, written by Thomas Deloney, a celebrated ballad writer. In this racy narrative, Hodgskins, of Hallux, and his fellow clothiers, are represented as having obtained the valuable privilege of the gibbet from the Crown, for the purpose of punishing those who filched their cloth from the tenters. Of so meek and mild a mood, according to this story, were our Halifax forefathers, that none, among them all, could be found to play the stern and severe part of hangman. At last, however, a "feat friar" came to the rescue of the tender consciences of the townsfolk, by the timely invention of a "gin," which was capable of cutting off the heads of "valiant rogues," without the direct intervention of human hands. Dismissing this pretty fabie with a smile, I think that the custom of the gibbet ought to have an attraction for the student of the history of our criminal law. Justice Stephens in his *History of the Criminal Law*, has instanced the procedure, in the seventeenth century, in the trial of criminals under the Gibbet Law, as a legal curiosity, displaying "at every point, traces of the earliest form of our judicial institutions," and, quoting Sir F. Palgrave, "the last vestige of the law of *infang-thief*." "The townships," Stephens continues, "are represented each by four men, who are brought up by the constable, who represented and succeeded to the reeve. The bailiff charges them to inquire, much as a justice might have charged the inquest in Bracton's day." According to Bentley and Wright, *duce* Midgley, the four jurors summoned from each town were called *frith burghers*. This term never occurs, to my knowledge, in any original local documents, and the *frithborh*, from which it is derived, was unknown by that name in Yorkshire and the north, where this Anglo-Saxon institution, more familiar to us under the name of Frank-pledge, was denominated *tenmantutale*. Really, the representation of the townships by the constable and four men of each township, seems to have had no connection with the Frank-pledge, at *frith borh* system, as imagined by Midgley and his followers; but to have been founded upon the assize of Clarendon (A.D. 1166), by which it was ordained that, for the administration of justice, "in every county, and every hundred, inquiry shall be made by twelve of the most lawful men of the hundred, and by four of the most lawful men of every township, concerning robbers, murderers," and other male-factors. The idea that the Gibbet Law was a forest law, and yet, as such, was executed through the machinery of *frith-burghers*, shows what a mist of mental confusion befogged the author of the "Gibbet Law book," and those writers who have followed him in his will-o'-the-wisp wandering through the mazes of the probably mythical "Forest of Hardwick."
 
 TO DO - lots of other gibbet references
 
