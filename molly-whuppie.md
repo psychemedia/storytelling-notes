@@ -425,7 +425,7 @@ So when the Troll had been gone a little while, the daughter began to sharpen a 
 
 "Yes it is," said she.
 
-"But it isn't sharp," aud the lad. "Just let me sharpen it for you, and then you'll find it easier work to kill me."
+"But it isn't sharp," said the lad. "Just let me sharpen it for you, and then you'll find it easier work to kill me."
 
 So she let him have the knife, and he began to rub and sharpen it on the gnndstone.
 

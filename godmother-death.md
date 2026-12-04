@@ -220,7 +220,7 @@ His son, whose name was Josef, was a stupid fellow. One day as he was going to c
 
 "Oh, pretty well, thank you. I can live along for a while on what my father saved. When that's gone, I don't know what I'll do."
 
-"Tut! Tut! "said Death. "That's no way to talk. If you only knew it, I'm your godmother who held you at your christening. I helped your father to wealth and fame and now I'll help you. I tell you what I'll do: I'll apprentice you to a successful doctor and I'll see to it that soon you'll know more than he knows."
+"Tut! Tut!" said Death. "That's no way to talk. If you only knew it, I'm your godmother who held you at your christening. I helped your father to wealth and fame and now I'll help you. I tell you what I'll do: I'll apprentice you to a successful doctor and I'll see to it that soon you'll know more than he knows."
 
 Death rubbed some salve over Josef's ears and led him to a doctor. "I wish you to take this youth as an apprentice," she said. "He's a likely lad and will do you credit. Teach him all you know."
 

@@ -68,7 +68,7 @@ Matholwch surrendered, offered his son Gwern, Bendigeifren's nephew, to be king 
 
 Matholwch, once again, completely out of ideas, turned to Branwen. Was there anything that would placate him?
 
-"You know what they say of him,"said Branwen. "'No ship can carry him, no can could give him shelter.' There has never been a house big enough that he could enter", she said, "so make him a house he might fit in".
+"You know what they say of him," said Branwen. "'No ship can carry him, no can could give him shelter.' There has never been a house big enough that he could enter", she said, "so make him a house he might fit in".
 
 And so the house was built.
 
