@@ -12,7 +12,7 @@ Published Friday, 26 August 1735
 
 ? alias John James, Black Jack?
 
-Day the four Malefadtors wereexeo on the new Gallows atKenningtonCommon Thomas Gray alias Mackray for robbing Highway Jofeph Emerfon and John alias Black Jack for entering Mr Hales’s Peckam wounding him and his M Henry Sellon a Miller for the Highway On Tuesday Night the aforesaid made a defperate Attempt to break the (aid of which the following is an exadt Account About half an Hour after Eleven o’Clock urnkey and Watch were walking Black Jack called out to them what a Clock was? To which being anfwc ie faid Lord have Mercy upon us retii all Things then being very quiet the Turnkey ...
+Day the four Malefadtors wereexeo on the new Gallows atKenningtonCommon Thomas Gray alias Mackray for robbing Highway Jofeph Emerfon and John alias Black Jack for entering Mr Hales's Peckam wounding him and his M Henry Sellon a Miller for the Highway On Tuesday Night the aforesaid made a defperate Attempt to break the (aid of which the following is an exadt Account About half an Hour after Eleven o'Clock urnkey and Watch were walking Black Jack called out to them what a Clock was? To which being anfwc ie faid Lord have Mercy upon us retii all Things then being very quiet the Turnkey ...
 
 https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000189%2F17350828&page=1&article=004&stringtohighlight=john+james+black+jack+highway
 Derby Mercury

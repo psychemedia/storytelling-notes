@@ -771,58 +771,58 @@ The fairest among them all.
 
 She set her eyes on Matty Grove
 And Matty Grove on she.
-“How much wil you take, little Matty Grove,
-To spend this night with me?”
+"How much wil you take, little Matty Grove,
+To spend this night with me?"
 
-“To spend this night with you,” said he,
-“Would cause no end of war.
+"To spend this night with you," said he,
+"Would cause no end of war.
 For I know you to be Lord Banner's wife
-By the gold rings that you wear.”
+By the gold rings that you wear."
 
-“So what if I be Lord Banner's wife?
+"So what if I be Lord Banner's wife?
 Lord Banner is not at home.
 He's gone down to London town,
-To fetch young Henry's throne.”
+To fetch young Henry's throne."
 
 A little footpage was a-standing by,
 He took to his heel and run.
 He run till he come to the waterside,
 Then bent his breast and swum.
 
-“What news do you bring, my little footpage?
+"What news do you bring, my little footpage?
 Is my castle burning down?
 Or is my lady brought to bed
-Of a daughter or a son?”
+Of a daughter or a son?"
 
-“Your castle is not burning down,
+"Your castle is not burning down,
 You have nor daughter nor son.
 Litle Matty Grove is in bed with your wife,
-They lie as they was one.”
+They lie as they was one."
 
 They weren't in bed but an hour or more,
 Nor yet fell fast asleep,
 When up there stepped Lord Banner himself,
 And stood at their bed feet.
 
-“How do you like my blankets, sir?
+"How do you like my blankets, sir?
 How do you like my sheets?
 How do you like my gay young wife
-That lies in your arms asleep?”
+That lies in your arms asleep?"
 
-“Right well do I like your blankets, sir,
+"Right well do I like your blankets, sir,
 Right well do I like your sheets.
 Better do I like your gay young wife,
-That lies in my arms asleep.”
+That lies in my arms asleep."
 
-“Arise and dress, little Matty Groves
+"Arise and dress, little Matty Groves
 As fast as ever you can.
 It'll never be said in the morning sun,
 That I killed a naked man.
 
-“By my side hang two broadswords,
+"By my side hang two broadswords,
 They cost so deep in purse,
 And you shall have the better one
-And I shall have the worst.”
+And I shall have the worst."
 
 Little Matty had the very first blow,
 He struck and hit the floor.
@@ -831,23 +831,23 @@ And Matty struck no more.
 
 He took his lady by the hand
 And set her on his knee.
-“Come, tell to me which you love best,
-Little Matty Grove or me.”
+"Come, tell to me which you love best,
+Little Matty Grove or me."
 
-“Right well do I like your cheek,” said she,
-“Right well do I like your chin.
+"Right well do I like your cheek," said she,
+"Right well do I like your chin.
 Better do I like little Matty Grove
-Than you and all your kin.”
+Than you and all your kin."
 
 He took his lady by the hand
 And led her through the hall.
 He took her to the uppermost rom
 And slew her befor them all.
 
-“Go bury these lovers in one grave,
+"Go bury these lovers in one grave,
 Bury them soft within,
 But lay my lady on the top,
-For she's of a nobler kin.”
+For she's of a nobler kin."
 
 
 
@@ -858,14 +858,14 @@ Lord Darnell's wife came into church, the gospel for to hear.
 And when the meeting it was done, she cast her eyes about,
 And there she saw little Matty Groves, walking in the crowd.
 
-“Come home with me, little Matty Groves, come home with me tonight.
-Come home with me, little Matty Groves, and sleep with me till light.”
+"Come home with me, little Matty Groves, come home with me tonight.
+Come home with me, little Matty Groves, and sleep with me till light."
 
-“O I can't come home, I won't come home and sleep with you tonight,
-By the rings on your fingers I can tell you are Lord Darnell's wife.”
+"O I can't come home, I won't come home and sleep with you tonight,
+By the rings on your fingers I can tell you are Lord Darnell's wife."
 
-“What if I am Lord Darnell's wife? Lord Darnell's not at home.
-For he is out in the far cornfields, bringing the yearlings home.”
+"What if I am Lord Darnell's wife? Lord Darnell's not at home.
+For he is out in the far cornfields, bringing the yearlings home."
 
 And a servant who was standing by and hearing what was said,
 He swore Lord Darnell he would know before the sun would set.
@@ -876,38 +876,38 @@ And when he came to the broad mill stream, he took off his shoes and swam.
 Little Matty Groves, he lay down and took a little sleep.
 When he awoke, Lord Darnell he was standing at his feet.
 
-Saying “How do you like my feather bed? And how do you like my sheets?
-How do you like my lady who lies in your arms asleep?”
+Saying "How do you like my feather bed? And how do you like my sheets?
+How do you like my lady who lies in your arms asleep?"
 
-“O well I like your feather bed, and well I like your sheets.
-But better I like your lady gay who lies in my arms asleep.”
+"O well I like your feather bed, and well I like your sheets.
+But better I like your lady gay who lies in my arms asleep."
 
-“Well, get up, get up,” Lord Darnell cried, “get up as quick as you can!
-It'll never be said in fair England that I slew a naked man.”
+"Well, get up, get up," Lord Darnell cried, "get up as quick as you can!
+It'll never be said in fair England that I slew a naked man."
 
-“O I can't get up, I won't get up, I can't get up for my life.
-For you have two long beaten swords and I not a pocket-knife.”
+"O I can't get up, I won't get up, I can't get up for my life.
+For you have two long beaten swords and I not a pocket-knife."
 
-“Well it's true I have two beaten swords, and they cost me deep in the purse.
-But you will have the better of them and I will have the worse.”
+"Well it's true I have two beaten swords, and they cost me deep in the purse.
+But you will have the better of them and I will have the worse."
 
-“And you will strike the very first blow, and strike it like a man.
-I will strike the very next blow, and I'll kill you if I can.”
+"And you will strike the very first blow, and strike it like a man.
+I will strike the very next blow, and I'll kill you if I can."
 
 So Matty struck the very first blow, and he hurt Lord Darnell sore.
 Lord Darnell struck the very next blow, and Matty struck no more.
 
 And then Lord Darnell he took his wife and he sat her on his knee,
-Saying, “Who do you like the best of us, Matty Groves or me?”
+Saying, "Who do you like the best of us, Matty Groves or me?"
 
 And then up spoke his own dear wife, never heard to speak so free.
-“I'd rather a kiss from dead Matty's lips than you and your finery.”
+"I'd rather a kiss from dead Matty's lips than you and your finery."
 
 Lord Darnell he jumped up and loudly he did bawl,
 He struck his wife right through the heart and pinned her against the wall.
 
-“A grave, a grave!” Lord Darnell cried, “to put these lovers in.
-But bury my lady at the top for she was of noble kin.”
+"A grave, a grave!" Lord Darnell cried, "to put these lovers in.
+But bury my lady at the top for she was of noble kin."
 
 
 
@@ -924,11 +924,11 @@ LITTLE MUSGRAVE AND LADY BARNARD
 
 (Child, No. 8 i)
 
-For American texts, see Barry-Eckstorm- Smyth, p. 150; Brown, p. 9; Campbell and Sharp, No. 20; Cox, No. 15; Davis, No. 23; Mackenzie, Quest, pp, 14, 88; Mackenzie, Ballads, No. 8; Pound, Ballads, No. 15; Shearin, p. 3; Shearin and Combs, p. 8; Reed Smith, No. 7; Reed Smith, Ballads, No. 7; Wyman and Brockway, Songs, pp. 22, 62; Journal, XXIII, 371 (Mackenzie); XXV, 182 (Mackenzie) ; XXX, 309 (Kittredge); XLII, 265 (Henry, the same text). Mrs. Helen Hartness Flanders, Bulletin of the FolkS ong S ociety of the Northeast, No. 3, p. 6; another version by the same in the Springfield (Mass.) Sunday Union and Republican, July 26, 1931, p. 3 E (reviewed in Bulletin of the Folk-Song Society of the Northeast, No. 3, p. 21); also Bulletin, No. 4, p. 12; Fuson, p. 52. In regard to B Mrs. Eckstorm writes that “this Musgrave text is one of the noteworthy texts. I should call it one of the four most important ones ever found in this country.”
+For American texts, see Barry-Eckstorm- Smyth, p. 150; Brown, p. 9; Campbell and Sharp, No. 20; Cox, No. 15; Davis, No. 23; Mackenzie, Quest, pp, 14, 88; Mackenzie, Ballads, No. 8; Pound, Ballads, No. 15; Shearin, p. 3; Shearin and Combs, p. 8; Reed Smith, No. 7; Reed Smith, Ballads, No. 7; Wyman and Brockway, Songs, pp. 22, 62; Journal, XXIII, 371 (Mackenzie); XXV, 182 (Mackenzie) ; XXX, 309 (Kittredge); XLII, 265 (Henry, the same text). Mrs. Helen Hartness Flanders, Bulletin of the FolkS ong S ociety of the Northeast, No. 3, p. 6; another version by the same in the Springfield (Mass.) Sunday Union and Republican, July 26, 1931, p. 3 E (reviewed in Bulletin of the Folk-Song Society of the Northeast, No. 3, p. 21); also Bulletin, No. 4, p. 12; Fuson, p. 52. In regard to B Mrs. Eckstorm writes that "this Musgrave text is one of the noteworthy texts. I should call it one of the four most important ones ever found in this country."
 
 A
 
-“Little Matty Groves.” Recorded by Mrs. Henry from the singing of “Uncle” Sam Harmon, Cade's Cove,Blount County, Tennessee, August, 1928. “Uncle” Sam gives the assurance that he “can sing all night and nary repeat.”
+"Little Matty Groves." Recorded by Mrs. Henry from the singing of "Uncle" Sam Harmon, Cade's Cove,Blount County, Tennessee, August, 1928. "Uncle" Sam gives the assurance that he "can sing all night and nary repeat."
 
 1. First come down was a raving white; Next come down was a pilot;
 
@@ -938,9 +938,9 @@ She was the fairest of all.
 
 2. Litde Matty Groves was standing by; On him she cast her eye:
 
-“You are the darling of my heart And the beauty of my eye, eye.
+"You are the darling of my heart And the beauty of my eye, eye.
 
-And the beauty of my eye.”
+And the beauty of my eye."
 
 75
 
@@ -948,7 +948,7 @@ And the beauty of my eye.”
 
 He caught her in his arms.
 
-Little foot “Spade was standing by And he tuk to his heels and he run, run.
+Little foot "Spade was standing by And he tuk to his heels and he run, run.
 
 And he tuk to his heels and he run.
 
@@ -966,16 +966,16 @@ And he buckled up his shoes and he run.
 
 And he dingle at the ring and it rung.
 
-“What news, what news,” 'igh Donald, he says,  
-“What news you brung to me, me.
+"What news, what news," 'igh Donald, he says,  
+"What news you brung to me, me.
 
-What news you brung to me?”
+What news you brung to me?"
 
-6. “No news, no news,” little foot-spade said,  
-“Only little Matty Groves in the bed with your gaily dee.” “That's a lie,” 'igh Donald said, “a lie, I take it to be,  
+6. "No news, no news," little foot-spade said,  
+"Only little Matty Groves in the bed with your gaily dee." "That's a lie," 'igh Donald said, "a lie, I take it to be,  
 And if there air green tree in all of these wood,  
 A hang man you will be, be,  
-A hang man you will be.”
+A hang man you will be."
 
 7. He placed his men all in a row.
 
@@ -989,60 +989,60 @@ That knowed little Matty Groves well.
 
 8. He wound his horn unto his mouth And blowed both loud and shrill.
 
-“What's that, what's that,” little Matty Groves says,  
-“That blows so loud and shrill, shrill.
+"What's that, what's that," little Matty Groves says,  
+"That blows so loud and shrill, shrill.
 
-That blows so loud and shrill?”
+That blows so loud and shrill?"
 
-9. “Lie down, lie down,” 'igh Donald's wife says,  
-“And keep the cold from me.
+9. "Lie down, lie down," 'igh Donald's wife says,  
+"And keep the cold from me.
 
 It's nothing but my father's little shepherd boy Driving his sheep from the fold, fold.
 
-Driving his sheep from the fold.”
+Driving his sheep from the fold."
 
 74
 
 Little M us grave and Lady Barnard
 
-10. “How do you like my curtains?” he says, “And how do you like my sheet?
+10. "How do you like my curtains?" he says, "And how do you like my sheet?
 
 And how do you like my gaily dee,  
 That's in your arms asleep, sleep,  
-That's in your arms asleep?”
+That's in your arms asleep?"
 
-11. “Very well I like your curtains,” he says, “And very well I like your sheet;
+11. "Very well I like your curtains," he says, "And very well I like your sheet;
 
 Much better do I like your gaily dee.
 
 That's in my arms asleep, sleep.
 
-That's in my arms asleep.”
+That's in my arms asleep."
 
-12. “Rise up, rise up,” 'igh Donald, he says, “Some clothing to put on.
+12. "Rise up, rise up," 'igh Donald, he says, "Some clothing to put on.
 
 It never shall be said in old England That I slew you a naked man, man,  
-That 1 slew you a naked man.”
+That 1 slew you a naked man."
 
-13. “How can I rise,” little Matty Groves says, “How can I rise for my life?
+13. "How can I rise," little Matty Groves says, "How can I rise for my life?
 
 And you have two good swords And I not as much as a knife, knife.
 
-And I not as much as a knife.”
+And I not as much as a knife."
 
-14. “I know 1 have two good swords;
+14. "I know 1 have two good swords;
 
 They cost me deep in the purse.
 
 You may have the very best one And I will take the worst, worst.
 
-And 1 will take the worst.”
+And 1 will take the worst."
 
-1 5 . “You may have the very first lick And strike it like a man
+1 5 . "You may have the very first lick And strike it like a man
 
 And I will take the very next lick And I'll kill you if I can, can.
 
-And I'll kill you if I can.”
+And I'll kill you if I can."
 
 16. The very first lick little Matty Groves struck. He struck him on the head.
 
@@ -1054,13 +1054,13 @@ He killed little Matty Groves dead.
 
 17. He tuk his wife by the hand And pulled her down on his knee.
 
-“How do you like my ruby lips?
+"How do you like my ruby lips?
 
 How do you like my chin, chin?
 
-How do you like my chin?”
+How do you like my chin?"
 
-18. “Well do I like your ruby lips.
+18. "Well do I like your ruby lips.
 
 Well do I like your chin.
 
@@ -1418,7 +1418,7 @@ Besides I sing Musgrave^
 
 And for Chevy Chase no lark comes near me.
 
-But the oldest copy of it extant is this of the folio MS. unhappily much mutilated. The oldest entire copy is to be found in "Wit BestorM," 1658, p. 174, which is reprinted from a reprint of that work by Prof. Child, in his collection, and elsewhere. That same version appears in Dryden's "Miscellany Poems," and from it in Ritson's " Ancient Songs and Ballads." A more diffuse version, called "Lord Barnaby," is given by Jamieson in his "Popular Ballads and Songs," in which apparently Little Musgrave turns out to be the son of the injured, revengeful lord. Another has been published by the Percy Society in their "Scottish Traditional Versions of Ancient Ballads." There is yet another in the Bagford Collection (I. No. 36) in the British Museum, a later, emasculate thing,  
+But the oldest copy of it extant is this of the folio MS. unhappily much mutilated. The oldest entire copy is to be found in "Wit BestorM," 1658, p. 174, which is reprinted from a reprint of that work by Prof. Child, in his collection, and elsewhere. That same version appears in Dryden's "Miscellany Poems," and from it in Ritson's "Ancient Songs and Ballads." A more diffuse version, called "Lord Barnaby," is given by Jamieson in his "Popular Ballads and Songs," in which apparently Little Musgrave turns out to be the son of the injured, revengeful lord. Another has been published by the Percy Society in their "Scottish Traditional Versions of Ancient Ballads." There is yet another in the Bagford Collection (I. No. 36) in the British Museum, a later, emasculate thing,  
 > Percy's title. — F. See an intire Copy in Dryden's Misc. Vol. 3, peg. 312. — P.
 
 Page n0
@@ -1434,7 +1434,7 @@ This is certainly one of the most effective ballads in our language.
 
 Lord Barnard is told thatlltUe Hoagrave iB deeping with his wife.
 
-* " ffor this same night att [Bucklesfeildbeny] 2 litle Musgreue is in bed with thy wife.*'
+* "ffor this same night att [Bucklesfeildbeny] 2 litle Musgreue is in bed with thy wife.*'
 
 "K it be trew, thou Htle foote page,  
 this tale thou hast told to mee, then all my lands in Bucklefeildbcrry 6 Be freely giue to thee :
@@ -1503,15 +1503,15 @@ LORD BARNABD AMD THE LITTLE MUSGRAYE.
 "But if this be a lye, thou litle foot page,  
 this tale thou hast told to mee, then on the highest tree in Bucklesfeild-beny 10 all hanged that thou shaJt bee."
 
-Saies, " vpp & rise, my merrymen all,  
+Saies, "vpp & rise, my merrymen all,  
 & saddle me my good steede, for I must ride to Bucklesfeildberry ; 14 god wott I had neuer more need! "
 
-He bids hia men " Up and to
+He bids hia men "Up and to
 
 BackleefeildImry."
 
 But some they whistled, and some th6 sunge,  
-& some they thus cold say, " when euer as Jjord Bametts home blowes, IS away, Musg^rue, away! "
+& some they thus cold say, "when euer as Jjord Bametts home blowes, IS away, Musg^rue, away! "
 
 "Mie thinkes I heare the throstlecocke,  
 me thinkes I heare the lay.  
@@ -1546,7 +1546,7 @@ and finds the lovers.
 38
 
 And first he puld the conering downc,  
-& then puld downe the sheete, saies, " how now? how now? litle Masgpreue,  
+& then puld downe the sheete, saies, "how now? how now? litle Masgpreue,  
 dost find my gay lady sweet? "
 
 ** I find her sweete," sales litle Mosgreaef ** the more is my greefe & paine ;** *

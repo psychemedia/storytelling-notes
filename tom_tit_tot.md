@@ -1639,7 +1639,7 @@ P. I am a mnihn- that tlo wnnt a service. Qn. O, thon'rt a Norfolk womuu (cry th
 When once a ^M;;lii)f: ni < nr f /ur yoUf  
 And I a red-facod eliuld.y hoy.
 
-In the Gothic translation of the Gospels, Luke viii. 54, "Maid, arise*" is rendered " Maur, urrcis."
+In the Gothic translation of the Gospels, Luke viii. 54, "Maid, arise*" is rendered "Maur, urrcis."
 
 Bat the gal, she ssjs to herself, Well, if they'll oome agin, 111 ate 'em now." And she set to work and ate *eni all, first and last.
 
@@ -1808,7 +1808,7 @@ As the 8qmre*0 tale ends, the last hoftr of the three years anires, and with it 
 
 devil denies this, grins horribly, and reminds her that she lias but two guesses left. "Perhaps my lord's name is lieclzebub?" Again the devil grins, and says that Bt^elzebnb is only a sort of cousin of his. Then, as he was about to seizo Duffy, she said, "Perhaps you'll admit thai your name is Terrytop?" Whereupon the devil departed in fire and smoke, all his knitting suddenly turned to adies, and the socks and suit spun by him fell from the sqoire, leaving him nothing bnt his shirt and his shoes.
 
-Henderson, in his Folklore of the Northern Cbtmties,^ quotes from AVilkie's MS. cuUuction of Border Customs, " in the old days, when spinning was the constant employment of women, and the spinningwheel had its presiding genius or fairy." A woman had one fair daughter who loved play bettor than work, and for punishment was given seven heeds of lint to spin into yarn in three days. Her nnskilled hands delayed the tai&, and after a night of weeping she wandered into the fields, where she espied a long-lipped woman "drawing out the thread *' as she sat in the sun. When the old woman heard what troubled the girl she offered to spin the lint, and, taking it mth her, vanished. The girl fell asleep, and was startled by the
+Henderson, in his Folklore of the Northern Cbtmties,^ quotes from AVilkie's MS. cuUuction of Border Customs, "in the old days, when spinning was the constant employment of women, and the spinningwheel had its presiding genius or fairy." A woman had one fair daughter who loved play bettor than work, and for punishment was given seven heeds of lint to spin into yarn in three days. Her nnskilled hands delayed the tai&, and after a night of weeping she wandered into the fields, where she espied a long-lipped woman "drawing out the thread *' as she sat in the sun. When the old woman heard what troubled the girl she offered to spin the lint, and, taking it mth her, vanished. The girl fell asleep, and was startled by the
 
 • mkhre aoe. Edition 1879, pp. 2a8— 2C1.
 
@@ -1862,7 +1862,7 @@ In another Lower Austrian variant from Modling a witch gives a girl fine dresses
 
 A mumber of closely corresponding stories from neighbouring districts could be cited, but it suffices to say that abstracts of them are given in the notes to Veranloken's collection of folktales from Austria and Bohemia, from which the foregoing are quoted.* In some of these stories the devil in disguise, as in the variant from Cornwall, takes the place of witch or fairy, granting certain favours on the condition that his name is found out within a given time, usually seven years. In the majority of cases he is outwitted. Probably some of the stories are echoes of the many medieval legends of the "stupid beast," as Pope Gregory the Great called him, the gullibility of the devil being the main featnre in the popular conceptions of him in the ^liiUlle Aues. In connexion with thif, the Austrian talc just cited, in which Kruisimugeli bursts through a hole in the wall, which could never be blocked up again, reminds ns oT one of the legends of a charch-hmlding devil given by Qrimm. The fiend had bargained for the soul of the first who should enter, so a wolf was driven through the door, when the devil in a rage flies up through the roof, and leaves a gap that no mason can fill up.f
 
-The Magyar variant of Rumpestiltskin bears the title of "The Lazy Spinning Girl, who became a Queen. " A woman, angry with her daughter for tli-liking spinning, chased her from home. As they ran, a prince passed by in his carriage, and, hearing what was the matter, offered to take the girl to his mother. This done, he put her into a large shed filled with flax, and told her that he would marry her if she spun all of it within a month. For three weeks she sat
+The Magyar variant of Rumpestiltskin bears the title of "The Lazy Spinning Girl, who became a Queen." A woman, angry with her daughter for tli-liking spinning, chased her from home. As they ran, a prince passed by in his carriage, and, hearing what was the matter, offered to take the girl to his mother. This done, he put her into a large shed filled with flax, and told her that he would marry her if she spun all of it within a month. For three weeks she sat
 
 * Ih the Land of Murrrfif. (Swan SonneiuBchcia and Co, 1884.)
 
@@ -1933,7 +1933,7 @@ X An admirnblc summary is given by Dr. Tylor in the chapter on "Images and Maine
 
 briefly, with the superstitions clastering around names among barbaric and fjnasi-civilized peoples.
 
-1. The belief in the interdependence of iiamei and penona ia evidenced in the mjstical ideaa of ancient peoples concerning the names of their deities. To the Mohammedan, "Allah" is but an epithet of the "great name" known only to apostles and prophets, who work miracles through it; deep reverence for the name "Vuhwch," or "Jehovah," led the Jews to «nl)!«titutc "Adonal" in its placo, in obedience to a supposed comiaiuui in [jcviticus, xxiv. IG. It £,'cnorally appeals simitly ns "the nnnie " ^^lien reforrcJ to in Uubbinical writings. A rather doubtfnl tradition says, that " Jehovah " was uttered bnt once a year by the high priest on the Day of Atonement, when he entered the Holy of Holies, and, according to Maimonides, it was spoken for the last time by Simon the Jast. Henceforth, says the Talmnd, he who attempts to prononnce it shall have no part in the world to come. Jewish legend tells how Solomon, beginning to titter the sacred name, made heaven and earth qnakc; and the wonders wrought by tJcsus are ascribed by an old Jewish >vrit«'r, author of Trtldoth Jesu, to his having abstracted the InefTabb^ Xanic and concealed it in his thigh. Vedic literature shows the inijiortant part played by the mystic word "Ora" in the development of Brahmanism. The real name of the Chinese sage is so sacred that it is a statutable offence to prononnce it. Gommisstoner Yeh, in a conversation with Mr. Wingrove Cooke, said, <'Tien means properly only the material heaven, bnt it also means 8hang-Te, supreme mler, Qod; for as it is not lawfnl to nse his name lightly, we name him by his dwelling-place, which is in Tien." ^ Cognate ideas acconnt for the llonian practice of keeping the name of the tntel.nry deity of the city secret, the divulging of which is said to have cost Valerius Soranns his life. riiny,t quoting an earlier author, says that it was a practice with the Romans, when besieging a town, to win the support of ita tutelary deity by offering him a place in their Pantheon; and,
+1. The belief in the interdependence of iiamei and penona ia evidenced in the mjstical ideaa of ancient peoples concerning the names of their deities. To the Mohammedan, "Allah" is but an epithet of the "great name" known only to apostles and prophets, who work miracles through it; deep reverence for the name "Vuhwch," or "Jehovah," led the Jews to «nl)!«titutc "Adonal" in its placo, in obedience to a supposed comiaiuui in [jcviticus, xxiv. IG. It £,'cnorally appeals simitly ns "the nnnie " ^^lien reforrcJ to in Uubbinical writings. A rather doubtfnl tradition says, that "Jehovah" was uttered bnt once a year by the high priest on the Day of Atonement, when he entered the Holy of Holies, and, according to Maimonides, it was spoken for the last time by Simon the Jast. Henceforth, says the Talmnd, he who attempts to prononnce it shall have no part in the world to come. Jewish legend tells how Solomon, beginning to titter the sacred name, made heaven and earth qnakc; and the wonders wrought by tJcsus are ascribed by an old Jewish >vrit«'r, author of Trtldoth Jesu, to his having abstracted the InefTabb^ Xanic and concealed it in his thigh. Vedic literature shows the inijiortant part played by the mystic word "Ora" in the development of Brahmanism. The real name of the Chinese sage is so sacred that it is a statutable offence to prononnce it. Gommisstoner Yeh, in a conversation with Mr. Wingrove Cooke, said, <'Tien means properly only the material heaven, bnt it also means 8hang-Te, supreme mler, Qod; for as it is not lawfnl to nse his name lightly, we name him by his dwelling-place, which is in Tien." ^ Cognate ideas acconnt for the llonian practice of keeping the name of the tntel.nry deity of the city secret, the divulging of which is said to have cost Valerius Soranns his life. riiny,t quoting an earlier author, says that it was a practice with the Romans, when besieging a town, to win the support of ita tutelary deity by offering him a place in their Pantheon; and,
 
 t xxfiii, 4,
 
@@ -1979,7 +1979,7 @@ ii Theal'a At^jffir Folklore, 201.
 CallawajT, Belijfimts ^ifstem of th€ Amatulvs, p. 316i
 
 
-in like manner a Hindoo wife speaks of her husband as "He," 'Swnmy,' or "the Mnster," avoiding mention of his name. Dorinan says that the New Mexican tribes never made known their ow n nanie>^ or those of friends to a stranger, lest these should be used in sorcery. Among the Ojibways husbands and wives never told each others' names, and the children were wanied that if they repeated their own names they would stop growing. Dobrizhoffer records that the Abipones of Paraguay would knock at his door at night, and when asked who was there, would not answer, lest enemy or sorcerer overheard their name. There must be like origin for the relactance of which Gregor speaks in his Folklore of the A^urth-/\<ist of Scotland when folk " calling at a house of the better c]a>> of l'U=>iue.---? with the master or mistress had a very strong dislike to tell their names to the servant who admitted them." The same author says that ^ in Buckie there are certain family names that fishermen will not pronounce;'* the folk in the Tillage of Goull speaking of "spitting out the bad name." If such a name is mentioned in their hearing, they s]jit or, in the vernacular, "chiff." One bearing the dreaded name is called a "chifferoot." If there is occasion to speak of anyone with such a name a circuudncution is n:?(?d, a^ "The man it diz 80 in f^o," or The laad it lives at such and such a place." If po-sible the men bearing these names of reprobation ore not taken as hired men in the boats during the herring-fishing season; or, when hired before their names were known, have been refused their wages if the season has been a failure. " Te hmna hid sic a fishin* this year is ye hid the last," said a woman to the daughter of a famous fisher. "Na, na, faht wye cud we? We wis m a chifferoot's *oose, we cudnae hae a fushin*. " In some of the villages on the east coast of Aberdeenshire it was accounted unlucky to meet any one of the name of Why to vlit'ii going to sea. Lives would be lost, or the catch of fish would be poor.f In fine, for these illustrations may be cited to wcarincsH, wherever the name is regarded as a part of the person or thing which it represents, there is no Ihnit to the application. Such confusion eould not be more perfectly illustrated than in an anecdote which Dr.
+in like manner a Hindoo wife speaks of her husband as "He," 'Swnmy,' or "the Mnster," avoiding mention of his name. Dorinan says that the New Mexican tribes never made known their ow n nanie>^ or those of friends to a stranger, lest these should be used in sorcery. Among the Ojibways husbands and wives never told each others' names, and the children were wanied that if they repeated their own names they would stop growing. Dobrizhoffer records that the Abipones of Paraguay would knock at his door at night, and when asked who was there, would not answer, lest enemy or sorcerer overheard their name. There must be like origin for the relactance of which Gregor speaks in his Folklore of the A^urth-/\<ist of Scotland when folk " calling at a house of the better c]a>> of l'U=>iue.---? with the master or mistress had a very strong dislike to tell their names to the servant who admitted them." The same author says that ^ in Buckie there are certain family names that fishermen will not pronounce;'* the folk in the Tillage of Goull speaking of "spitting out the bad name." If such a name is mentioned in their hearing, they s]jit or, in the vernacular, "chiff." One bearing the dreaded name is called a "chifferoot." If there is occasion to speak of anyone with such a name a circuudncution is n:?(?d, a^ "The man it diz 80 in f^o," or The laad it lives at such and such a place." If po-sible the men bearing these names of reprobation ore not taken as hired men in the boats during the herring-fishing season; or, when hired before their names were known, have been refused their wages if the season has been a failure. "Te hmna hid sic a fishin* this year is ye hid the last," said a woman to the daughter of a famous fisher. "Na, na, faht wye cud we? We wis m a chifferoot's *oose, we cudnae hae a fushin*." In some of the villages on the east coast of Aberdeenshire it was accounted unlucky to meet any one of the name of Why to vlit'ii going to sea. Lives would be lost, or the catch of fish would be poor.f In fine, for these illustrations may be cited to wcarincsH, wherever the name is regarded as a part of the person or thing which it represents, there is no Ihnit to the application. Such confusion eould not be more perfectly illustrated than in an anecdote which Dr.
 
 • P. 80, t Pp. 200, 201.
 
@@ -2015,11 +2015,11 @@ Z>. And what is your name
 
 W. •« Is me name?"
 
-D. (rather impatiently): "Yes, I asked you what is year name?" W. (hesitatingly) " Dey does caal uae Sal." A «WeU,8alwbatr*'
+D. (rather impatiently): "Yes, I asked you what is year name?" W. (hesitatingly) "Dey does caal uae Sal." A «WeU,8alwbatr*'
 
 W, (aanringly, bat with a soqtieknu ride-gUmoe at a neighbour who Is
 
-intently taking all in): " Dcy does alius caal me Sal." />. fretting despemte): " Oh, boUieratifmi will yon tell me yoor proper name
+intently taking all in): "Dcy does alius caal me Sal." />. fretting despemte): "Oh, boUieratifmi will yon tell me yoor proper name
 
 or not?"
 
@@ -2031,11 +2031,11 @@ BIBLIOGRAPHY OF RUMPELSTILTSKIN.
 
 Britain (Suffolk). Tom Tit Tot, *Ipswich Journal*, 15 Jan. 1876.
 
-  "   (Cornwall). Duffy and the Devil. *Popular Romances of the West of England.* B. Hunt. p. 289.
+  "(Cornwall). Duffy and the Devil. *Popular Romances of the West of England.* B. Hunt. p. 289.
 
-  "   (The Border). Habetrot. Henderson's *Folklore of the Northern Counties*, p. 258.
+  "(The Border). Habetrot. Henderson's *Folklore of the Northern Counties*, p. 258.
 
-  " (Annandale). Whuppity Stoorie. Chambers' Popular Rhymes of Scotland, p, 76.
+  "(Annandale). Whuppity Stoorie. Chambers' Popular Rhymes of Scotland, p, 76.
   
 Ireland. — The Idle Girl and her Aunts. Kennedy's *Fireside Storiee*,
 
@@ -2154,7 +2154,7 @@ quarrel. I don't want any of your fine ladies who are only thinking of setting t
 
 "I begin to think you did not exaggerate,' answered the traveller.
 
-As we should say, " like ^vinking." ^ Your worship.
+As we should say, "like ^vinking." ^ Your worship.
 
 
 
@@ -2327,7 +2327,7 @@ The seven days passed away, and not one of them was at aU nearer telling the int
 
 and some cried to the devas and some sat still and wept, speaking only of the relations and friends they would leave behind. *
 
-Meantime, a student of an inferior sort, who waited on the others and learned between whiles, had contrived to escape, not being under such strict guard as his more important brethren. At night-time he took shelter under a leafy tree. As he lay there a bird and its young ones came to roost on the boughs above him. One of the young ones instead of going to sleep went on complainiag through the night, " Vva. so hungry! I'm so hungry \" At last the old bird began to console it, saying, "Cry not, my son; for to-morrow there will be plenty of food."
+Meantime, a student of an inferior sort, who waited on the others and learned between whiles, had contrived to escape, not being under such strict guard as his more important brethren. At night-time he took shelter under a leafy tree. As he lay there a bird and its young ones came to roost on the boughs above him. One of the young ones instead of going to sleep went on complainiag through the night, "Vva. so hungry! I'm so hungry \" At last the old bird began to console it, saying, "Cry not, my son; for to-morrow there will be plenty of food."
 
 "And why should there be more food to-morrow than to-day?" asked the young bird.
 
@@ -2380,7 +2380,7 @@ They had long outstripped all the rest. But all this time the Baron had taken no
 
 "But the ransom? You spoke of a ransom just now," interposed the Baron, hastily; "what, about that?"
 
-"All in good time," replied the Wilder Jager — "give a fellow time to speak. The only mode of ransom is this — let the Baroness guess my name. I give her three guesses of three words each, and an interval of a month. But if she doesn't succeed, remember, she is mine! this day month I appear and claim her. If, in the meantime, she thinks she has made the guess, and wants to satisfy herself as to its correctness " — and he laughed a ghastly laugh of scorn, as if to impress the Baron with the hopelessness of the idea — "she has only to come to the ilex grove on the border of this forest which marks the frontier between your territory and mine. If she stands there, beside the centre tree, and blows this horn — see what a pretty little gold horn it is, that I have had studded with diamonds and rubies — ^just fit for her pretty little fingers!" he added, with a grin of scorn — "at sound of her voice I shall be with her on the instant."
+"All in good time," replied the Wilder Jager — "give a fellow time to speak. The only mode of ransom is this — let the Baroness guess my name. I give her three guesses of three words each, and an interval of a month. But if she doesn't succeed, remember, she is mine! this day month I appear and claim her. If, in the meantime, she thinks she has made the guess, and wants to satisfy herself as to its correctness" — and he laughed a ghastly laugh of scorn, as if to impress the Baron with the hopelessness of the idea — "she has only to come to the ilex grove on the border of this forest which marks the frontier between your territory and mine. If she stands there, beside the centre tree, and blows this horn — see what a pretty little gold horn it is, that I have had studded with diamonds and rubies — ^just fit for her pretty little fingers!" he added, with a grin of scorn — "at sound of her voice I shall be with her on the instant."
 
 The Baron was not one to have tolerated such talk from any human being soever, but he felt the necessity of vanquishing his temper this time — a more difficult matter ordinarily than vanquishing a foe — for a dearer life than his own was at stake; and if he could not altogether save the Baroness from the power of the Wilder Jager, he could take
 

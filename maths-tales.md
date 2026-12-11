@@ -17,3 +17,7 @@ Pizza paradox  ( https://en.wikipedia.org/wiki/Missing_dollar_riddle ) $30 share
 3 [25], 2, 25
 
 Cf. nasruddin wants to buy shirt 10 coins, goes to pay, changes mind, wants trousers (costs 15), hands over 5, shopkeeper? I gave the trousers back and they were 10, so 10 and 5 is 15. But you didn't pay for the trousers. Why would I pay for them? I didn't want them?
+
+
+Rotating debt - man steals to pay of debts in a cycle, originally heard from Holly
+https://userpage.fu-berlin.de/~roehrigw/fisher/stamp3.html
