@@ -13,6 +13,20 @@ All are interesting in the context of my "process", which seeks to find stories,
 
 The book reports may include some details that perhaps formed the part of the official record, now brought to a wider audience through the publication process. Book publications often trigger re-interest, and "history remembered" reports based on the book but potentially also by the memory of the news publication itself from its own reporting, and (potentially) its internal culture. And then the popular discussion and tellings of the tale begin again.
 
+
+---
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700313&page=3
+Leeds Intelligencer
+
+Published Tuesday, 13 March 1770
+
+*LEEDS, March 13.*
+
+ON Thursday last, a pedlar woman, with a child on her back played the following trick upon a farmer and his wife near Horsforth. She first began with telling 'em their fortunes, and actually wrought 'em to such a pitch, that they lent her ten guineas, on promise she made 'em of transforming 'em into twenty the morning after; but she gave them a strict charge, not to examine them till the time appointed. This last charge, they implicitly complied with; but, on examination the morning after they were miserably disappointed to find the gipsy decamped, and their guineas metamorphosed into halfpence, and even that was better change than they had any to expert.
+
+
 ## Protecting the Integrity of the Coin of the Realm
 
 Acts of William III, 1696 / 1697
@@ -108,7 +122,69 @@ In the Reign of the ſame Prince, the Earl of *Morton*, Regent of *Scotland*, pa
 The Ways to *Halifax* uſed to be exceedingly bad, and, except at the Weſt Entrance, almoſt inacceſſible; but of late Years they have been much mended; and ſeveral Acts of Parliament have paſſed very lately, which will greatly increaſe the Conveniences of the People thereabouts, as well as improve its Commerce and Communication all around it, to *Lancaſter*, as well as to *Leeds*, *Doncaſter*, and all the great trading Towns, even to the City of *York* itſelf.
 ```
 
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17640612&page=2
+Leeds Intelligencer
+
+Published Tuesday, 12 June 1764
+
+WHEREAS a very dishonest and injurious Custom, has prevailed of late amongst most WORSTED SPINNERS, in the Counties of York and Lancaster, of Reeling short and false YARN, to the inconceivable Loss and Damage of the Perfons employing them : *This is to Certify*, That if after the second Day of July next, any Spinner of Worsted Yarn shall Reel upon a Reel that is not Thirty-six Inches at both Ends upon the Round, or delivers less than Eighty Threads in a Lea, and seven Leas in the Hank or Skein, and less than a full Hank about, the Masters are unanimously come to a Resolution of prosecuting them to the utmost Rigour of the Law, which enacts, That on Information made upon Oath before a Justice of Peace, every Person convicted of Reeling short or false Yarn, is liable lo be sent to the House of Correction, and kept to hard Labour for fourteen Days, and to be publickly whipped at the next Market-Town; and on being convicted of a Second Offence, the Offender is liable to be committed to the Houfe ot Correction, there to be kept to hard Labour, for any Time not exceeding three Months, and not less than one Month, and to be publickly whipped at ihe Market-Place twice, or oftner, if to the Justices it shall appear reasonable : And in Order to prevent any continuing in so base a Practice, thro' the weak Connivance of any, proper Persons are appointed in different Parts of the Country, to receive Informations, and bring all Offenders to Justice, at the joint Expence of the Manufacturers.
+
+Any Persons qualified for Inspectors, are desired to attend the Meeting of the Committee with their Proposals, at the Talbot in Halifax, on the Twenty-ninth Instant.
+
 ## An Open Secret Uncovered
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17661209&page=2
+Leeds Intelligencer
+
+Published Tuesday, 9 December 1766
+
+By letters from the West of England we learn, that the cloathing business was never known under so great a stagnation as at present, many thousands of poor being idle, from want of employment; and many of the most considerable Clothiers having such quantities of cloth by them, that nothing but relieving the necessities of some of the poor, by keeping them at work, would prevail on them some little time longer to carry on their business.
+
+...
+
+*A method to prevent diminishing of the Coin, and for saving the Government the Trouble of calling in and re-coining the Money.*
+
+ALL the Statutes concerning Coinage be repealed : An Ordinance made, allowing a certain and limited decrease of weight in gold and silver money, according its age : A guinea that is not diminilhed more than a grain and a half in ten years; two grains in twenty; three grains in thirty years, &c. should be allowed as good current coin : And when any piece shall be found diminished more than the allowed proportion in regard to its age, such piece shall be cut in two, or into a piece of leather and beat double, by the person to whom it shall be offered; and then delivered to be sold as defective money, according to its weight, and to be melted down.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17661209&page=3
+Leeds Intelligencer
+
+Published Tuesday, 9 December 1766
+
+LEEDS, December 9.
+
+We hear from Huddersfield, that the grand Cloth-Hall or Market-House, built there at the sole expence of Sir John Ramsden, Bart. is now open'd: 'Tis imagin'd it will contain two thousand Clothiers, and does great honour to that town and neighbourhood, as well as to the worthy proprietor.
+
+...
+
+*Our correspondent at Halifax complains loudly of the great want of a Magistrate in or near that town, to see that the market, which, he says, is most abominably abused, be properly regulated, there having hot been above two or three loads of corn at a time in the market for some weeks past; that the granaries of the forestallers, ingrossers, &c. in that neighbourhood, are all full, which keeps the prices too high for the poor to purchase, so that their numerous families may be said to be actually starving in the midst of plenty.*
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17680112&page=3
+Leeds Intelligencer
+
+Published Tuesday, 12 January 1768
+
+*The following Address will be presented to the Honourable House of Commons, at their next meeting.*
+
+T*o the Honourable the Commons of Great Britain in Parliament assembled.*
+
+*The humble Petition of the Merchants and Manttfaliurers of Broad-Cloth, Stuffs, and other Woollen Goods, Inhabitants of the Parishes of Leeds, Wakefield, Bradford, Birstall, Dewsbury, Calverley, Guiseley, and Otley, in the County of York, on behalf of themselves and many thousand others employed in the said Manufactures,*
+
+Sheweth,
+
+THAT having observed his Majesty's paternal attention to the distresses of the poorer sort of his people, occasioned by the high price of corn, in his Majesty's late speech to his parliament, the speedy provision for their immediate relief, by the two acts passed in the presenf session of parliament for that purpose; and that this honourable house hath appointed a committee to consider of the several acts passed in the last session of parliament, relating to corn and provisions, your petitioners feel themfelves engaged, by all the ties of gratitude to his Majesty and his parliament, and of duty to them-selves, to the labouring poor their servants, and to their country, humbly to lay before this honourable house, the circumstances, their sentiments, and their requests.
+
+That for more than eighteen months past, the general demand for their manufactures hath been, and still is so much decreased, that your petitioners have not been, nor are now able thereby, or by any other means whatever, to find employment for the great number of hands usally employed by them in prior times.
+
+That the consequences of the decrease of demand for their manufactures, concurring with the very high price of corn and provisions of all kinds, have been, and yet continue to be most affectingly unhappy, as well to the labouring people of all ages, and both sexes, the servants of your petitioners, as to your petitioners the manufacturers themselves; to the labouring hand, as well in those calamities, which are necessarily consequent of inadequate employment, as by the many deaths which in the present, and near the end of the last year have, in the opinion of the physicians, been occasioned amongst this class of people, by the want, or by the meanness of their food, which their necessities have reduced them to, to the manufacturers in that general poverty, which hath disabled very great numbers from making punctual payment of their debts, and involved many in a state of insolvency.
+
+And, that in the course of their reflections on those interesting subjects, the decay of trade, the high price of provisions, and their respective causes and remedies, they have adopted opinions, that the abolition, or an improved regulation of the bounties on exported corn, and a restraint upon the practice of enlarging of farms, may tend to the lowering the price of corn, and provisions; that the lowering the price of corn and provisions to a reasonable rate, and the encouraging the growth, and effectually preventing the exportation of wool will greatly tend to the advantage of the woollen manufacturer; and that the revival of trade and manufactures, and that only, will enable the poor to support themselves.
+
+Youur petitioners therefore most humbly pray this honourable house will grant to your petitioners, and all the numerous labouring poor dependent on them for employment, such relief, as they in their great wisdom and compassionate regard shall seem meet. And your petitions, as in duty bound, shall ever prey, &c.
 
 ```{admonition} TO DO
 :class: dropdown
@@ -160,9 +236,116 @@ I am your's, E. C.
 
 ```
 
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691003&page=2
+
+Leeds Intelligencer
+
+Published Tuesday, 3 October 1769
+
+WHEREAS the GOLD COIN of this Kingdom hath of late been greatly diminished in the West-Riding of Yorkshire, and Borders of Lancashire, and Persons on that Account have been committed to York Castle and numbers are fled out of the Country, for fear of being apprehended
+
+*This is to give NOTICE,*
+
+That a Meeting will held at the House of Mr. John Day, bearing the Sign of the Sun in Bradford, on Thursday the 12th Day instant, at Two the Afternoon, in order to consider of the most effectual Means to bring to Justice all such Offenders, and to endeavour to prevent the like Practices for the future; when and where it is expected that all Gentlemen, Merchants, Traders, and others in the Riding, who chuse to discourage such Practices, will attend.
+
+
+
+Great Comet of 1769 ; C/1769 P1 (Messier);; first observed  8 August 1769
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690905&page=1&article=001&stringtohighlight=comet
+Leeds Intelligencer
+
+Published Tuesday, 5 September 1769
+
+For some nights past a Comet has appeared in the hemisphere of a livid blue colour, situate to the right of the Pleiades a little below Taurus. As there is none expected at this time, it gives rise to various conjectures; and it is hoped that gentlemen Astronomers will give a fuller account of its dimensions, situation, and progress. It was distinctly seen last night at twelve o'clock, and seems to increase in magnitude.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690912&page=1&article=001&stringtohighlight=comet
+Leeds Intelligencer
+
+Published Tuesday, 12 September 1769
+
+Yesterdayin the morning Mr. Dunn, Teacher of the Mathematicks, observed the comet 12 degrees from Aldeberan, and four degrees and a third from Bellatrixt in the left shoulder of Orion. It rises at midnight nearly East, is South at Sun-rising, and appears with a tail, whose utmost length is 30 degrees in opposition the sun. Mr. Dunn remarks as follows, from his own observations:
+
+"It is highly probable that the body of this comet is as large as the moon; that is is descending to its perihelion, with a humid atrnosphere surrounding it 5000 miles high; that its tail is a lucid vapour 30 million of miles in length; that it is now nearly the same distance from the sun as our earth is, and 40 million of miles at this time from our earth itself, and would have made a near appulse to the earth, had it come a month later, but now will pass at too great a distance from us to produce any effect on the tides of the ocean, nor will the earth be in the way of its tail; that as the comet proceeds towards its perihelion, the matter which forms the tail comes from the comet, is left behind it in free space, and in the heavens. That it is highly probable the planet Venus will receive a brush from this comet."
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690919&page=1&article=001&stringtohighlight=comet
+Leeds Intelligencer
+
+Published Tuesday, 19 September 1769
+
+`[p1]`
+
+On Saturday last in the morning, the Comet was 16 degrees and six minutes from Betelgeuse in Orion's right shoulder, 12 degrees and five minutes from Procyon, refraction included, the brighter part of the tail 21 degrees, reaching to the middle star in Orion's Belt, and the whole visible extent of the tail more than 32 degrees : The rarer part is much affected with the approach of twilight and an unfavourable state of the air, but the body of the Comet receives additional lustre as it approaches towards the Sun, and as a Comet it appears remarkably well defined, and doth not seem to carry any thing with it that may be destructive to any part of the planetary system. It continues its course through the heavens nearly in the arch of a great circle. August 29th it was nine degrees 13 minutes from Aldebaran, 24 degrees 25 minutes from the middle star in Orion's Belt, refraction included, and the length of the tail then 17 degrees reaching Mencar in the Jaw of the Whale, since which time it has been gradually increasing. From these and the above numbers, the path of the Comet and tail may easily by represented on a celestial globe. It appears before Sun-rising to all of the habitable world, and may not be thought ominous to any particular nation.
+
+Mr Dunn concludes it is now within the sphere of the Earth's orbit, but without that of the Planet Venus, in its way towards the Sun, and that proper observations of may furnish corrections of the fearful notions which persons are apt to entertain concerning those stupendous bodies.
+
+This day it passeth the Equator, South of Procyon.
+
+[p3]
+
+The Comet continues its former course through the heavens, at the rate of about five degrees and a quarter per day. Yesterday morning, before the beginning of twilight, it was observed to be a little south of the Equator, and its tail more than 42 deg. stretching through the girdle of Orion. At this time the distance of the Comet from the sun is 57,000000 miles, the Comet's distance from our earth 40,000000 miles, the Comet's distance from its Perihelion, 70,000000 miles, the length of its whole tail 10,000000 miles; that it moves now per day 4,500,000 miles, that it will move in its Perihelion per day 8,000000, and in its Perihelion will be 35 times as hot as the heat of the sun at the equinoctial line on our earth.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690926&page=2&article=002&stringtohighlight=comet
+
+Leeds Intelligencer
+
+Published Tuesday, 26 September 1769
+
+The comet was observed at the Royal Mathematical school in Christ's hospital, for the last time, on Wednesday morning, Sept. 13, between four and five, when its tail measured full forty one degrees. Its distance from the Great Dogstar, Syrius, was twenty-five degrees forty minutes, and from the Little Dog-star, Procyon, thirteen degrees and half, lying near the tail of the Monoceros, or Unicorn. Its daily motion, which has been every day increasing, was then between six and seven degrees; a velocity so great! that, supposing it to be but half the distance from the sun which our earth is, it moves at no less a rate than three thousand miles per minute, or with five hundred times the swiftness of a cannon ball, when it first leaves the mouth of the cannon. It is now very near its perrihelion, and, in respect to our earth, so near the sun, as to be no longer visible, but is expected to make its appearance again in about a fortnight, when it will be in the South-west, soon after sun-set, much brighter than before, and likely to continue with us a considerable time.
+
+The diameter of the circle round the moon, or lunar rainbow, as it is called, observed last Saturday night, and Sunday morning, about one o'clock, measured forty-two degrees, which is something more than the length of the tail of the comet.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691003&page=3
+
+Leeds Intelligencer
+
+Published Tuesday, 3 October 1769
+
+The Comet is expected to make its appearance again about the 4th or 5th October; it will be seen in the west quarter, and at first will appear after sun-set.
+
 ### The Arrests Begin
 
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690905&page=3&article=005&stringtohighlight=gold
+Leeds Intelligencer
+
+Published Tuesday, 5 September 1769
+
+LEEDS, *September 5*.
+
+WE hear from Halifax, that one day last week, two persons were apprehended in that neighbourhood on suspicion of being concerned in the iniquitous practice of clipping, filing, or otherways mutilating the current gold coin of this kingdom; one of whom, was acquitted for want of proof; but some clippings being found upon the other, he was detain'd, and we hope, will meet with his deserts.— *What a pity it is, the whole Country don't join in endeavouring to extirpate those general pests of society!*
+
+...
+
+The Comet was distincly observed about one o'clock yesterday morning, by great numbers of people, in this town and neighbourhood, without the assistance of glasses; it appeared in the south-east part of the hemisphere. 
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690912&page=3&article=005&stringtohighlight=gold
+Leeds Intelligencer
+
+Published Tuesday, 12 September 1769
+
+LEEDS, *September 12*
+
+...
+
+The neighbourhood of Halifax seems to teem with villains; for not only three more of them have been committed to York Castle since our last, on suspicion of mutilating the current gold coin of this kingdom; but we were informed last night, that upwards of twenty more of those iniquitous rascals are secured there, by the resolution and activity of the Gentlemen in that town.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691017&page=3
+
+Leeds Intelligencer
+
+Published Tuesday, 17 October 1769
+
+On Saturday last, two more of those iniquitous villains the clippers and filers of the Gold Coin of this Kingdom, were apprehended at Halifax; one of them is well known by the name of *King David*, the securing of whom, 'tis said, may probably be the means of extirpating so detestable a race of mortals from this part of the county.
+
+---
+
 A series of arrests are announced, and the committal of several men — and women — from the environs of Halifax to York Castle. There crime? Debasing the minted coins of the realm and counterfeiting further coins. Which is to say, *coining*.
+
+
+
 
 ```{admonition} Saturday last, Were Apprehended, October 1769
 :class: dropdown
@@ -190,6 +373,8 @@ James Shaw, of Bradshaw, (who, we hear, was so dextrous, that he could clip and 
 William Roberts, of Baucup, charged with using unfair practices in paying and receiving the current coin of this kingdom, was on Wednesday se'nnight committed to Lancaster Castle.
 ```
 
+
+
 As well as the newspaper reports, a public handbill announced the committals — and an escape.
 
 ```{admonition} Coiners Committed to York Castle (handbill), October 1769
@@ -205,7 +390,7 @@ Also on Friday was committed to York Castle, John Sutclyffe, of Erringden, in th
 
 Also on Saturday last, in the evening, ——— Oldfield, of Midgley, was committed to York Castle, for clipping, coining, &c. &c.
 
-Last night, in the evening, the wife of John Pickles, commonly called Jack of Matts, alias Jack of Packet Well, was conducted thro' this town (Halifax) on her way to York Castle, on horseback, with her hands ty'd, and coining tools in a bag by her side. As she passed thro' the bottom of the town, the man who led the horse danced, and the mob hooted her over the bridge. This woman has been the most noted vender and procurer in these parts.
+Last night, in the evening, `[Mary Pickles]` the wife of John Pickles, commonly called Jack of Matts, alias Jack of Packet Well, was conducted thro' this town (Halifax) on her way to York Castle, on horseback, with her hands ty'd, and coining tools in a bag by her side. As she passed thro' the bottom of the town, the man who led the horse danced, and the mob hooted her over the bridge. This woman has been the most noted vender and procurer in these parts.
 
 At the time she was taken, her husband made his escape; she likewise declared, shou'd her husband be taken and suffer the law, she wou'd, (thro' her information,) hang forty coiners.
 
@@ -220,6 +405,21 @@ When every Golden Son shall Quake with Fear,
 See Tyburn gorged with protracted Food,  
 And honor'd with the Weight of Royal Blood. `[Alluding to some of the COINERS being called KINGS.]`
 ```
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691031&page=4&article=007&stringtohighlight=gold
+Leeds Intelligencer
+
+Published Tuesday, 31 October 1769
+
+A REAL GRIEVANCE
+
+AMONG the grievances which have filled the Petitions lately sent to the throne, it is wonderful that the Scarcity of silver for change, is not made one. This is a grievance really felt by every man, not only the shop-keeping part of the people, who are often obliged, much against their inclinations, to turn away their customers for want of silver to give change; but by journeymen whose masters are necessiatated to pay them at ale-houses where silver is with difficulty provided, and where they spend part of their whole week's wages, instead of purchasing with it necessary food for their distressed wives and children! Is not this grievance of vast concern, the dreadful consequences of which are very alarming to every human heart?
+
+Many reasons have been assigned for the scarcity of silver for coinage; but the grievance is yet unremoved. If there is real scarcity, it were much to be wished, that copper coin was made of the same value with silver, and lead pewter to supply the place of copper, as in antient times; or, if this would not be agreeable and sufficient, gold can be found, which is not to be doubted; the grievance might be removed at once, by adopting the hint given in this paper some time since, the making gold six-shilling pieces, and so up to twenty shillings, and to have the value marked with figures, in the same manner as two pences, three-pences, &c.
+
+I am yours, &e.
+
+*An aggrieved tradesman.*
 
 ### A Cruel Murder
 
@@ -726,14 +926,53 @@ A few days ago, a most horrid and barbarous murder was committed on the body of 
 
 ```
 
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17710205&page=3&article=014&stringtohighlight=abraham+ingham
+Leeds Intelligencer
 
-https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F9900043%2F17710101&page=50
+Published Tuesday, 5 February 1771
 
-Lady's Magazine for January 1771
+LEEDS, February 5.
 
-*Leeds, Jan. 8.* A few days ago a horrid murder was committed on the body of a labouring man at Heptonstall in the parish of Halifax, who accidentally fell in company with some persons (supposed to be coiners) in that neighbourhood : and in their talk, the poor sufferer unfortunately said, he knew who were the murderers of Mr. Dighton, the late supervisor of excise at Halifax, and would certainly give information against them, which declaration so enraged his companions, that they resolved to destroy him; to effect which, they immediately threw him down against the fire, and thrust his head upon it; while that was doing, one of them heated the tongs red hot, clasped them fast about the poor creature's neck, and kept them there; but their inhumanity not being yet satiated, in order to put the finishing stroke to their barbarity, they actually filled his breeches with burning coals, by which, and other such like treatment, the poor fellow died in the greatest agonies. The perpetrators of this shocking act immediately fled.
+...
+
+A few days ago, Mary Newall, of Heptonstall in the parish of Halifax, was committed to York-Castle, charged with being concerned in the murder of Abraham Ingham, mentionted in this paper on the 8th ult.
 
 
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17681011&page=3&article=013&stringtohighlight=abraham+ingham
+Leeds Intelligencer
+
+Published Tuesday, 11 October 1768
+
+*Leeds, October 11.*
+
+At the general quaarter sessions for the West-Riding, held last week, at the Moot Hall in this town, ... Abraham Ingham and James Hepworth, for petty larcenys, were order'd to be whipp'd.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000863%2F17710316&page=2&article=003&stringtohighlight=abraham+ingham
+Newcastle Chronicle
+
+Published Saturday, 16 March 1771
+
+Last Saturday the assizes were opened at York by the Hon. Sir Henry Gould, before whom the following prisoners in the castle are to take their trials, viz. ... Mary Newell, charged with murdering Abraham Ingham; ...
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17710319&page=3&article=011&stringtohighlight=ingham
+Leeds Intelligencer
+
+Published Tuesday, 19 March 1771
+
+We hear from York, ... Mary Newell, of Heptonstall, charged with being concerned in the murder of Abraham Ingham, was acquitted. ...
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000085%2F17710323&page=2&article=008&stringtohighlight=mary+newell
+
+Newcastle Courant
+
+Published Saturday, 23 March 1771
+
+*York, March 19.*
+
+...
+
+The same day, the assizes for this county ended at the Crown End, when ... James Jagger and John Greenwood, who surrendered for the murder at Heptonstall, Mary Newell, ... were all acquitted.
 
 
 https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000239%2F17710618&page=1&article=003&stringtohighlight=coiners
@@ -877,6 +1116,19 @@ On Thursday the assizes ended at Warwick, when Mr. James Duckworth, a very emine
 
 ```
 
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730810&page=3
+Leeds Intelligencer
+
+Published Tuesday, 10 August 1773
+
+LEEDS, August 10.
+
+A Report yet prevails, that the Government are determined to make a thorough enquiry into the state of the silver, as they already have of the gold coin kingdom, and, so far as may be consistent With the good of trade and the community, to make a reformation therein. If this proves true, and the silver currency that is either light in weight, or of base metal, be proscribed, are the hoarders of that coin acting consistently with their own interest, in depriving trade of the present use of it?
+
+...
+
+A letter from Halifax says, "As a prelude to what the inhabitants in this town and neighbourhood are to expect the approaching winter from the rascals who are now prevented from diminishing the gold coin, they have in the course of eight or ten days past, robbed two or three houses of their poultry, &c. A Gentleman's house of 24 gallons of beer, and all the victuals they could come at; from a hosier, a barrel of beer; and a sheep from a butcher."
+
 ```{admonition} TO DO
 :class: dropdown
 In *Derby Mercury*, [Friday, 13 August 1773](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000189%2F17730813&page=1&article=003&stringtohighlight=robert+pickles).
@@ -920,6 +1172,17 @@ ANIMADVERSIONS
 
 THE coin of this kingdom will ever be in a state of the most absurd and disgraceful imperfection, without immediate and entire new coinage of the gold, silver and copper, upon an improved plan, for the honour and interest of the Nation, Sovereign and Minister. A point of such national importance merits their particular attention without further delay, and at any expence; no expenditures should be spared to attain a certain degree of perfection. Judicious Monarchs and able Minsters ought never to do things by halves, as such a defect always tends to their discredit and detriment, exciting the public censure, reproaches, and ridicule. The principal employments in the Mint should be given only to persons of merit and knowledge, particularly in that art, bu study and and `[sic]` experience, who constantly attend the duties of their Offices, and think of useful improvements without converting their employments into *sinecures*, and turning their thoughts only to the salaries, totally ignorant of, and inattentive to the first principles of the business. The choice and continuance of such inept and inert men in office are a discredit and detriment to the Nation, Sovereign, and Minister, who should indicate a due spirit and resolution by an immediate dismission. T.
 ```
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17740308&page=3&article=005&stringtohighlight=gold
+Leeds Intelligencer
+
+Published Tuesday, 8 March 1774
+
+LEEDS, *March 8*.
+
+We hear from the neighbourhood of Halifax, that the clippers and coiners have begun to  operate on the guineas of George the 2d. and older reigns, reducing them to about twenty shillings and two-pence; it is therefore to be wished, that merchants, tradesmen and others, would be careful to take no guineas on any account, which upon examination appear to be unlawfully diminished in the least degree, as experience shews there is nothing will deter these abandoned miscreants from pursuing their vile practices, but the impossibility of passing them on the public.
+
 
 ```{admonition} TO DO
 :class: dropdown
@@ -981,9 +1244,9 @@ In *Manchester Mercury*, [Tuesday, 17 May 1774](https://www.britishnewspaperarch
 
 LONDON, May 10.
 
-*Diary of the Proceedings of the Houfe of Commons, May 9.*
+*Diary of the Proceedings of the House of Commons, May 9.*
 
-The Order of (he Day, for the House to go into Committee of the whole House, to take into Consideration the State of the Gold Coin, being read, the several Papers ordered to be laid before the House being referred to the Committee, Lord North desired that Mr. Chamberlayne, Solicitor of the Mint, might be called to the Bar, in order to be examined.
+The Order of the Day, for the House to go into Committee of the whole House, to take into Consideration the State of the Gold Coin, being read, the several Papers ordered to be laid before the House being referred to the Committee, Lord North desired that Mr. Chamberlayne, Solicitor of the Mint, might be called to the Bar, in order to be examined.
 
 The Purport of Mr. Chamberlayne's Evidence was, that in about two Years after his coming into Office, he had frequent Complaints of the Diminution of the Gold Coin; that in the Year 1757, for the first Time, he had Notice from the Bank of their Suspicions of one Wood; that accordingly Wood was apprehended in Bed, by which Means they got into Possession of all his Papers; that by them it appeared he had several Accomplices placed in different Situations, having had a Salesman at Smithfield, and others, besides two Houses himself, one at Islingion and another at Birmingham; that by drawing Bills from the Country, discounting and making Provision for them in diminished Money, they had effected their Schemes; that it appeared within the Space of one Year, they had circulated above 100,000l. of clipped and filed Money. He instanced another Person, who on Capital of 100l. had cleared 1000l. within the Year, by the same Methods. He next proceeded to Yorkshire, where, in a Variety of Instances, he shewed those Practices were out of the Power ot Detection; observing, that at one Time there were no less than 83 Clippers and Coiners in the several Prisons in the County of York, and on his advising with the Attorney and Solicitor General, and informing them that the Evidence to be produced was that of Accomplices, they wished that before he got down, the Offenders might make their Escape.
 
@@ -1005,7 +1268,7 @@ It it most certainly attended with great Inconveniences, but the Art of milling,
 
 Mr. Dempster disapproved of the Compensation, and quoted his Lordlhip's own Words against him, relative to the Act of last Year, and observed, that the Deficiency on 4,000,000l. amounted to 250,000l. as stated by his Lordship, must be drawn from the Sinking Fund, and would consequently be a Tax on the People at large.
 
-Mr. Pultney observed, that to avoid the Frauds the Proclamation would probably give Birth to, the best Means to defeat them would be to call in all the light Gold throughout England in one Day, and authorise proper Perfons, such as Juftices ot the Peace, &c. to take an Account of, and make Returns accordingly. He approved highly of Lord North's Proposition for making up all Deficiencies by Weight in future, by an Allowance of so much per Grain.
+Mr. Pultney observed, that to avoid the Frauds the Proclamation would probably give Birth to, the best Means to defeat them would be to call in all the light Gold throughout England in one Day, and authorise proper Persons, such as Justices ot the Peace, &c. to take an Account of, and make Returns accordingly. He approved highly of Lord North's Proposition for making up all Deficiencies by Weight in future, by an Allowance of so much per Grain.
 
 Mr. Jenkinson and Mr. Stanley replied to Mr. Pulteney, and observed, it was a Matter of too much Delicacy and Importance, to suddenly taken up, or hastily decided on.
 
@@ -1014,6 +1277,8 @@ Governor Johnstone differed from Mr. Dempster, and said, the public Faith was pl
 Sir John Glynn said, that a Coinage of Seven Shilling Pieces was much wanting till one of Silver took Place.
 
 Most of the fore-mentioned Gentlemen got into Conversation on the Fluctuation of Exchange, the Price of Gold and Silver, the Difference between the Market and Mint Price both, the extraordinary Turn the French and Dutch Exchange in our Favour, the Fall in the Price of Silver, &c. Subjects, which as they did not be properly acquainted with, so they of Course bewildered them selves in attempting to discuss and explain.— The Question was at length put on each Resolution and agreed to, the Committee broke up a little after Nine, and the House adjourned to this Day.
+```
+
 
 ```{admonition} TO DO
 :class: dropdown
@@ -1055,6 +1320,20 @@ Robert Thomas, alias Tommis, for assaulting William Deighton (late Supervisor of
 
 ```
 
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17740809&page=3
+
+Leeds Intelligencer
+
+Published Tuesday, 9 August 1774
+
+LEEDS, August 9.
+
+On Saturday last, Robert Tommis, for being concerned in the murder and robbery of Mr. Dighton, supervisor at Halifax, was executed at York, and yesterday his body was hung in chains on Beacon-Hill near Halifax, pursuant to his sentence.—He has impeached several accomplices.
+
+TH: I further heard is said ?Leeds Mercury same date, that the when hung in chans, the right hand was turned to point towards where the murder ocurred.
+
+
 ```{admonition} TO DO
 :class: dropdown
 In *Oxford Journal*, [Saturday, 13 August 1774](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000073%2F17740813&page=3&article=005&stringtohighlight=hartley+coiner).
@@ -1076,7 +1355,50 @@ That very night being on a Thursday in October, 1769, Isaac Hartley sent the han
 
 ```
 
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17740208&page=2
+Leeds Intelligencer
+
+Published Tuesday, 8 February 1774
+
+Royd, 5th February, 1774.
+
+WHEREAS the TENTERS belonging to Mr. JAMES HOYLE, or his Dressers, have six several Times been robb'd within the Course of the last Year; in order to prevent or effectually punish any future Attempts of the same Kind, he has procured a Number of large Steel Traps, sufficient to break the Leg or Thigh of the strongest Man living; and that no honest Man may run the hazard of his Life or Limbs, by inadvertently passing thro' any of the following Tenter-Grounds, public Notice is hereby given, that these dangerous Traps will every Night be set at all the under-mentioned Places, viz. In both the Tenter-Crofts at Royd — At Joseph Riley's — William Wolstenholme's — Frank Fawcett's — Joseph Sutcliffe's — and Ely Whiteley's, all in Soyland — and at James Riley's, in Rishworth.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17741206&page=4
+Leeds Intelligencer
+
+Published Tuesday, 6 December 1774
+
+*To the PRINTER of the Leeds Intelligencer.*
+
+*Halifax, Nov. 28, 1772*. 
+SIR,
+
+IT is with considerable concern that the author of these lines observes the frequent and almost daily robberies committed in this parish, and that stealing pieces from off the tenters is almost daily practiced, by which the persons you employ in that necessary branch of business are greatly diftressed. They cannot, as they plead, take off the goods every night without doing them some visible damage, and are forced either to watch them all night in the cold, or run the dreadful hazard of looting in a single hour, the profits of their labours for many months. In order to put a stop to so great an evil, the author of these lines begs leave to submit the following hints to consideration, to be improved upon, or neglected as shall be thought fit: one of the principal causes of this evil, and the most obvious is, that all the persons who of late years were employed in the iniquitous practice of coining, and who had contracted a habit of idleness and extravagance, are let loose upon the country, whilst their trade is quite ruin'd; 'tis extremely probable they now betake themselves to the stripping of tenters; that if a quondam coiner is seen in a neighbourhood or in an ale-house in an evening, you are almost sure to hear of a piece or two being taken off the tenters. Another great encouragement to this evil is the want of search warrants, they are usually either denied or granted with such restrictions as render them quite useless. Another great encouragement to theft in general, is the great expence which a person is put to by prosecuting a thief, so that a person chooses rather to fright a thief out his house or tenter close, than apprehend him.
+
+Another great encouragement to theft is the want or great scarcity of Justices of the Peace in this parish. How almost next to impossible is it for one Justice, living in a remote coiner of the parish, to keep it all under proper regulations, when it is allowed to contain above 40,000 inhabitants? In farming countries you will find a justice of the peace for every 2 or 3000 persons. —— A further cause of this evil, is the corrupt education of the rising age, occasioned by the great number of country alehouses, in which young persons are allowed, without controul, to spend the sabbath-day : A landlord may boast more customers on a Sunday, than the parson has hearers, nor does he care how they come by their money, so they spend it freely with him; hence it comes to pass, that more tenters are cut on the Saturday and Sunday nights, than in all the week besides.
+
+I only add, that the impossibility of a person's swearing to a piece so soon as the head is torn off, which may be done in a moment, gives great encouragement to the thief.
+
+Now in order to remedy this evil, is it not adviseable that there be more Justices of the Peace in this parish? also that the constables in every township should be always provided with proper warrants to impress into the army or navy, all such as the consent of the township do not follow any visible way of getting their living; and to commit such to the House of Correction as are unfit for the army or navy. Would it not aiso be expedient that general search warrants be more frequent? at least till this growing evil be put a stop to; provided security be given that no improper use be made of them. And it could be accomplished, that all who have been guilty of coining be transported by the justices at their quarter sessions. 'Tis further submitted to merchants and manufacturers, whether it would not be expedient to procure an act of parliament to make it felony for any person to take off or deface the weavers or manufacturers marks, woven in the head of the piece; and, to render the expence of prosecution as moderate as possible, that the justices be empowered to transport all such persons, as shall offer to sale any piece of wooilen goods, which wants the head, and its marks. And if some encouragment were given to the informer, whom such goods were offered to sale, the offender might hereby be brought to justice. Should inspectors of stalls of woollen goods to examine the marks in all fairs and markets be appointed, it might have a good effect, for marks being preserved it would be easy to discover stolen goods by an advertisement, as it is to find a horse by that means.`[line missing]` fairs and markets, are the receivers of stolen goods, the stripping of tenters being most frequent when some great fair for cloth is near at hand.—The thief being often let slip thro' dread of the expences of prosecution, is it not advisable some way should be taken to indemnify him, or at least to moderate his expence?—These thoughts on this important subject are submitted to your cool and deliberate consideration, by
+
+Gentlemen, your most humble Servant,
+
+*A well-wisher to every Honest Trader.*
+
+P. S. Since I wrote the above one more origin of so many thefts occurs to me, i. e. the uncontroul'd liberty given to night hunting, and night fishing, from which the transition is easy to the robbing of gardens and hen-roosts, and so to the tenters.
+
 ### 1775
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17750221&page=3
+Leeds Intelligencer
+
+Published Tuesday, 21 February 1775
+
+A number of counterfeit guineas are now circulating in Manchester; they are extremely well executed, only the G in *Gratia* is badly made; they are dated 1774, and weigh five penny weights eight grains, in air, tho' their intrinsic value is no more than nine shillings and six-pence.
 
 ```{admonition} TO DO
 :class: dropdown
