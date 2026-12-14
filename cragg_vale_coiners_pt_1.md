@@ -9,6 +9,8 @@ H. Ling Roth, John Lister & J. Lawson Russell, 1906), then another news retrospe
 
 TO DO rev fox tales in timeline
 
+ack. An Ungovernable People, ed. John Brewer and John Styles, ch. 5 'Our traitorous money makers', pp. 172-249, John Styles, 1983
+
 All are interesting in the context of my "process", which seeks to find stories, and tellings of them, as they might have been told. The original stories were known to the participants and their families. The communities would have had their own commonly known, and either popularly — or quietly — discussed versions. The authorities another. THe new at the time would have fed all those audiences, as well as an audience of folk who perhaps only new the tale through the reporting. (The authorities would also have an understanding from their own private or secret reports, not generally known, which may have overlapped with some of the knowledge of the participants, but may also have included the misapprehension of spies.) For author writing 100 or so years after an event, their would still have been reports available from people who remembered being told of the tale from people who remember it from the time. (If you 20 in 1770 and pass the tale on to a twenty year old when you're seventy in 120, the seventy year old will be able to pass it on in 1870).
 
 The book reports may include some details that perhaps formed the part of the official record, now brought to a wider audience through the publication process. Book publications often trigger re-interest, and "history remembered" reports based on the book but potentially also by the memory of the news publication itself from its own reporting, and (potentially) its internal culture. And then the popular discussion and tellings of the tale begin again.
@@ -16,6 +18,37 @@ The book reports may include some details that perhaps formed the part of the of
 
 ---
 
+not to say there wasn't theft from tenters before then
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690103&page=1&article=007&stringtohighlight=tenter
+Leeds Intelligencer
+
+Published Tuesday, 3 January 1769
+
+STOLEN
+
+*In the Night betwixt the 2d and 3d of December of the Tenters of Mr. Priestley, of White-Windows in Sowerby,
+
+One Piece of White Kersey,
+
+30 Inches wide, of a good Sort, with a single Thread of red Listing upon each Selvage,
+
+ALSO,
+
+Off the Tenters of Mr. Stansfield, of Fieldhouse, in Sowerby,
+
+One Piece of White Kersey, Of a very coarse Sort, but the uncommon Breadth of 38 Inches, with a single Thread of Listing upon each; Selvage.
+
+We therefore promise to pay the Sum of TEN POUNDS each, and also TEN POUNDS more, being Subscription-Money, making in all the Sum of THIRTY POUNDS, to any Accomplice, or any other Person or Persons, who shall give Information of the Offender or Offenders, so that he or they may be convicted of the said Offences; and all Shopkeepers, Dyers, and Others, are desired to take particular Notice, and if any such Goods, either Whole or Part, come to their Hands, to stop the same, and secure the Person that brings them; and we also promise to pay all Charges of so stopping the said Goods, and securing the Offender or Offenders, over and above the said Sum of Thirty Pounds. As Witness our Hands the 10th Day of December, 1768. GEORGE STANSFIELD. JOHN PRIESTLEY.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690221&page=3&article=005&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 21 February 1769
+
+*LEEDS, February 21*.
+
+WE hear from Rochdale, that one Crosley, from the neighbourhood of Halifax, was last week committed to Lancaster goal, by Richard Townley, Esq; on suspicion coining.— 'Tis hoped that by the securing of this fellow, a nest of notorious clippers and coiner's will be brought to justice.
 
 https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700313&page=3
 Leeds Intelligencer
@@ -26,6 +59,109 @@ Published Tuesday, 13 March 1770
 
 ON Thursday last, a pedlar woman, with a child on her back played the following trick upon a farmer and his wife near Horsforth. She first began with telling 'em their fortunes, and actually wrought 'em to such a pitch, that they lent her ten guineas, on promise she made 'em of transforming 'em into twenty the morning after; but she gave them a strict charge, not to examine them till the time appointed. This last charge, they implicitly complied with; but, on examination the morning after they were miserably disappointed to find the gipsy decamped, and their guineas metamorphosed into halfpence, and even that was better change than they had any to expert.
 
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17650507&page=3&article=015&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 7 May 1765
+
+LEEDES, May 7.
+
+On Friday last, one Lister, a Shalloon-Maker, in the Neighbourhood of Halifax, was apprehended on Suspicion of coining : and, we hear, that strict Search is making after some of his Accomplices.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17680202&page=3
+Leeds Intelligencer
+
+Published Tuesday, 2 February 1768
+
+Leeds, *February 2*.
+
+...
+
+Last Friday, a person well known in the neighbourhood of Kighley, in this county, was apprehended at Sheffield, on suspicion of uttering counterfeit guineas and moidores.
+
+On Saturday night last as a person who lives at Little-Woodhouse near this town, was returning from the market, he observed a man very assiduoufly digging a hole in a field which he pass'd through; and, tho' he shrewdly suspec'ted some sinister practices, he thought it not prudent to take any notice of him at that time; but yesterday morning, having mentioned the affair to some of his neighbours, they all agreed that the fellow must have intended to bury some child in the hole he was digging; accordingly a number of people gathered themselves together, repaired to the place, and on digging up the earth, (the hole having beef, filled up again,) they discovered a box, which confirming their suspicions, some of the company advised the sending for the sexton of one of the churches in this town, to examine its contents; but during the interval, one of the company having more courage than any of the rest, ventured to open the box, which to their great surprize, contained a favourite lap-dog.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17680209&page=3&article=013&stringtohighlight=stell
+Leeds Intelligencer
+
+Published Tuesday, 9 February 1768
+
+Leeds, *February 9*.
+
+The person mentioned in our last to have been apprehended at Sheffield, on suspicion of coining, was committed to York Castle, on Saturday last, by the name of Joseph Stell, of Kighley, in order to take his trial at the ensuing Assizes. He seems in high spirits, tho' several pieces of copper, the size of, and supposed to be intended for moidores, were found upon him, and many implements for *button-making, or some other purpose*, were, upon searching, found in his house : 'Tis said he has several accomplices.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17680308&page=3&article=013&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 8 March 1768
+
+Leeds, *March 8*.
+
+...
+
+Last Wednesday the assizes for this county was opened by the Hon. Henry Bathurst, Esq. one of the Justices of tbe Court of Common-Pleas, before whom the following prisoners were to take their trials, viz. ... Joseph Stell, for counterfeiting the gold coin of this kingdom, and also for having in his possession in his dwelling-house in Kighley, a puncheon and other utensils for graining, milling, or marking money upon the edges; ...
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17680315&page=3&article=011&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 15 March 1768
+
+... Joseph Stell, for suspicion of coining, order'd to remain in gaol till next assizes.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17680719&page=3&article=013&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 19 July 1768
+
+Leeds, *July 19*.
+
+...
+
+On Saturday last the Assizes were opened at York, before the Hon Sir Henry Gould, Knt. one of the Justices of the Common-Pleas, and the Hon. Sir Joseph Yates, Knt. one of the Justices of the Court of Kings-Bench, (Sir George Strickland, Bart. High Sheriff,) before whom the following prisoners are to take their trials, viz. Joseph Stell, against whom two bills of indictment were found at the last assizes for counterfeiting the gold coin of this kingdom. — George Barlow and John Dawber, on suspicion of robbing Thomas Brookes of Fixby near Halifax, butcher, of 13 guineas in gold, at the house of Mr. Thomas Dawson, Inn-holder in Wakefield, on the 27th of March last.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17680726&page=3&article=016&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 26 July 1768
+
+*Leeds, July 26.*
+
+AT the Assizes held at York last week, Joseph Stell, was found guilty of counterfeiting the gold coin of this kingdom, and received sentence of death.
+
+
+
+Help to identify rogue coins, or Come on do better - fix this, or helping set rates...
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17680809&page=3&article=014&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 9 August 1768
+
+As counterfeit guineas are new circulating, of which there are various kinds; in one, dated 1757, it is to be observed that the laurel round the head is indented, and the drapery on the fore part of the neck runs higher than in the current coin. The R in *Georgius* and *Gratia* is short in the first stroke. There are points between each letter of the words *Et* and *REX*; the *H* for *Hiberniae* and the *B* for *Bruns*, are wanting. On the Hanover quarter of the arms there are two lions wanting on the left, and two in the place or one on the right. The letters in general are badly executed. They weigh in air 101 1-half grains, in water 94 1-half, and are worth about 11s. 1d.
+
+...
+
+LEEDS, *August 9*.
+
+Mr. Joseph Stell, who was found guilty at the last assizes at York, of counterfeiting the current gold coin of the kingdom, was executed on Saturday night last, about six o'clock, pursuant to his sentence.
+
+
+Some years later
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17720818&page=3&article=009&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 18 August 1772
+
+Leeds, August 18.
+
+...
+
+Last week a Grant passed the Great Seal unto Anthony Eyre, Sir William Horton, Bart, and Mary Cooke, Executors of Anthony Cooke, deceased, who was the mortgagee of Joseph Stell, of Keiqhley, in the county of York, of the lands, messuages, tenements, &c. of the said Joseph Stell, which were forfeited to the Crown by reason of treason, on his conviction for diminishing the current coin of the kingdom.
 
 ## Protecting the Integrity of the Coin of the Realm
 
@@ -64,7 +200,7 @@ In the Courſe of our Road among the Houſes, we found at every one of them a li
 
 Again, as the Dying-houſes, Scouring-ſhops, and Places where they uſe this Water, emit it ting'd with the Drugs of the Dying-vat, and with the Oil, the Soap, the Tallow, and other Ingredients uſed by the Clothiers in Dreſſing and Scouring, &c. the Lands thro' which it paſſes, which otherwiſe would be exceeding barren, are enrich'd by it to a Degree beyond Imagination.
 
-Then, as every Clothier mult neceſſarily keep one Horſe, at leaſt, to fetch home his Wooll and his Proviſions from the Market, to carry his Yarn to the Spinners, his Manufacture to the Fulling-mill, and, when finiſhed, to the Market to be fold, and the like; ſo every one generally keeps a Cow or two for his Family. By this means, the ſmall Pieces of incloſed Land about each Houſe are occupied; and by being thus fed, are ſtill farther improved from the Dung of the Cattle. As for Corn, they ſcarce ſow enough to feed their Cocks and Hens.
+Then, as every Clothier muſt neceſſarily keep one Horſe, at leaſt, to fetch home his Wooll and his Proviſions from the Market, to carry his Yarn to the Spinners, his Manufacture to the Fulling-mill, and, when finiſhed, to the Market to be fold, and the like; ſo every one generally keeps a Cow or two for his Family. By this means, the ſmall Pieces of incloſed Land about each Houſe are occupied; and by being thus fed, are ſtill farther improved from the Dung of the Cattle. As for Corn, they ſcarce ſow enough to feed their Cocks and Hens.
 
 Such, it ſeems, has been the Bounty of Nature. to this Country, that two Things eſſential to Life, and more particularly to the Buſineſs followed here, are found in it, and in ſuch a Situation, as is not to be met with in any Part of England, if in ths World beſide : I mean, Coals and running Water on the Tops of the higheſt Hills. I doubt not but there are both Springs and Coals lower in theſe Hills; but were they to fetch them thence, 'tis probable the Pits would be too full of Water: 'tis eaſy, however, to fetch them from the upper Pits, the Horſes going up light, and coming down loaden. Ths Place then ſeems to been deſigned by Providence for the very Purpoſes to which it is now allotted, for carrying on a Manufacture, which can no-where be ſo eaſily ſupplied with the Conveniencies neceſſary for it. Nor is the Induſtry of the People wanting to ſecond theſe Advantages. Tho' we met few People without Doors, yet within we ſaw the Houſes full of luſty Fellows, ſome at the Dye-vat, ſome at the Loom, others dreſſing the Cloths; the Women and. Children carding, or ſpinning; all imployed from the youngeſt to the oldeſt, ſcarce any thing above four Years old, but its Hands were ſufficient for its own Support. Not a Beggar to be ſeen, not an idle Perſon, except here and there in an Alms-houſe, built for thoſe that are antient and paſt working. The People in general live long; they enjoy a good Air, and under ſuch Circumſtances hard Labour is naturally attended with the Bleſſing of Health, if not Riches.
 
@@ -136,6 +272,26 @@ Any Persons qualified for Inspectors, are desired to attend the Meeting of the C
 ## An Open Secret Uncovered
 
 
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17660520&page=3&article=003&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 20 May 1766
+
+Leeds, *May 20*.
+
+...
+
+We hear from Pontefract, that one day last week, three men were apprehended at that place, and committed to the house of correction at Wakefield, on suspicion of coining.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17660701&page=3&article=004&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 1 July 1766
+
+Leeds, *July 1*.
+
+A few days ago as some boys were playing, at Hull in this County, and throwing up a farthing upon the tiles of a shop, it happened to stick near the easing of the roOof, and by climbing up for it they found four compleat moulds secreted upon the wall-head, for coining of money; two for guineas, viz. of King George I. and of George II. with a full coat, one for half a guinea, and one for half a crown, they were cast in lead, and all seemed to have been used.
+
 https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17661209&page=2
 Leeds Intelligencer
 
@@ -162,6 +318,110 @@ We hear from Huddersfield, that the grand Cloth-Hall or Market-House, built ther
 ...
 
 *Our correspondent at Halifax complains loudly of the great want of a Magistrate in or near that town, to see that the market, which, he says, is most abominably abused, be properly regulated, there having hot been above two or three loads of corn at a time in the market for some weeks past; that the granaries of the forestallers, ingrossers, &c. in that neighbourhood, are all full, which keeps the prices too high for the poor to purchase, so that their numerous families may be said to be actually starving in the midst of plenty.*
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17670721&page=1&article=004&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 21 July 1767
+
+*From the Act 8 and 9 W. III. c. 26. s. 6, 9.*
+
+"If any person shall take, receive, pay, or put off any counterfeit milled money, or any milled money whatsoever unlawfully diniinished, and not cut in pieces, at or for a lower rate or value, than the same by it denomination doth or shall import, or was coined or counterfeited for; he shall be guilty of felony, and suffer death as in case of felony. Prosecutions to be in three months."
+
+
+
+---
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17670303&page=3&article=019&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 3 March 1767
+
+*London, Feb. 28.*
+
+...
+
+Tuesday a woman, bought an old chair at a Broker's, and upon ripping the top off, to have it new covered, found concealed in One corner, twenty-one guineas-all Q. Anne's coin, and a bank note, value 200l. both tied up in a canvas bag; she gave for the chair eighteen-pence. She has a large family to maintan.
+
+--
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17671006&page=2&article=009&stringtohighlight=gueft
+Leeds Intelligencer
+
+Published Tuesday, 6 October 1767
+
+London, *Oct. 1*.
+
+...
+
+
+From the second part of the Sessions Paper it appears, that William Guest, condemned last Sessions at the Old Bailey for filing a guinea and a half guinea, has been a Teller at the Bank between two and three years. On the 4th of July he paid thirty guineas to Mr. Still, a servant to Mr. Corner, a Dyer, on the Bankside, Southwark, and was observed to take some money out of a bag in the drawer, and put it among the rest. Mr. Leach, another Teller, followed Mr. Still out, and desired that the money might be retold. Three of the guineas, which appeared to be filed, were carried to Mr. Race, the Cashier and found to be three shillings and a penny short. On telling over Mr. Guest's money at night, forty guineas were found in a bag by themfelves fresher on the edges than the rest and were sealed up till the trial. On searching the house, a vice, files, and other things were found in a chest of drawers, together with two parcels of gold dust, besides what was loose. One of the Coiners at ihe Tower deposed, that money might be edged with such an instrument as was found, and that the money discovered was not done at the Mint. It was urged in behalf of the prisoner that the instrument produced might be ued in the making of optical and mathematical instruments, and in clock work, for milling the screw for regulating the pendulum. There were several perions to his character.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17671013&page=4&article=023&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 13 October 1767
+
+*Trial of William Guest for High Treason in filing, impairing, &c. the current Coin of this kingdom.*
+
+JOHN Leach, a Teller at the Bank, deposed that Mr. Gueſt had been there between two and three years; that he had ſeen him pick new guineas from the old ones; that this being Mr Gueſt's frequent practice, it had created a ſuſpicion in his (Mr. Leach's) mind, which ſuſpicions he communicated to ſome others; that on the 4th of July Mr. Gueſt paid fome money to Richard Still, ſervant to Mr. Corner, a Dyer, on the Bank-ſide; that ſeeing Mr. Gueſt take fome money out of the drawer, and put it among the reſt on the table, when he had paid the man, Mr. Leach followed him out, and begged the favour of the man to walk into the Pay-Office, and let him tell the money over, which he did, and out of thirty guineas, three of them ſeemed to be newly filed; that the man ſaying this was all the gold he had ahout him, Mr. Leach carried the three guineas to Mr. Rohert Bell, who looked at them : Mr. Leach deſired the ſaid Mr. Bell would carry them up to Mr. Race the Caſhier, but did not go up with him then; that theſe guineas appeared to him, as if the right milling had been taken off, and then filed. Being aſked whether it was not common to take ſome money out of the drawer in their payments at the Bank, Mr. Leach replied, that it was ſome-times, but very ſeldom done there; that this was not the whole of the money, but part; that it was mixed with the money upon the table; that they put their guineas in one drawer, the ſilver in another, moidores in another, and ports in another; that Mr. Race weighed the three guineas in his preſence, which together weighed fifteen pennyweights, nine grains; whereas the weight ſhould have been ſixteen penny weights, four grains and a quarter, which made a difference of nineteen grains and a quarter, that is, three ſhillings and a penny, according to the ſtandard : One of the guineas (a George II.) weighed five penny weights, three grains and nine ſixteenths; two of his preſent Majeſty wanted about ten-pence, the other thirteen or fourteen-pence.
+
+Richard Still depoſed to the guineas being paid, and taken from him, in the manner above related.
+ 
+Mr. Bell, a Teller at the Bank, confirmed their being brought to him, and carried by him to Mr. Race, who having looked at the edges, cloſed them in a paper, and wrote 4th of July on them, then bid him carry them to Mr. Leach, and deſire him to keep them in his cuſtody, which was done.
+
+Mr. Race, the chief Caſhier, depoſed to the guineas being brought him by the laſt evidence, with his delivery of them to Mr. Bell again, who teſtified to his own re-delivery of them to Mr. Leach, and the latter to their having been in his cuſtody ever ſince.
+
+Mr. Thompſon, one of the Caſhiers, depoſes to the manner ot locking up the Tellers bags every night, and that having received orders from Mr. Race to inſpect into Mr. Gueſt's bag of the 4th of July, and one or two of the Tellers to be preſent with him, the bag was accordingly examined in the preſence of Mr. Lucas and Mr. Kemp, who told the money over, when the whole ſum was 1800l. 16s. 6d. in ſeveral bags, that is to ſay, thirteen bags in all; that there was one bag, in which were forty guineas which ſeemed freſher than the others upon the edges; that theſe guineas were compared and examined with caution and deliberation; ſealed up by Mr. Kemp and himſelf; not opened till that morning, and kept locked up by the two keys of the Caſhier and Teller.
+
+Mr. Lucas and Mr. Kemp, both Tellers in the Bank, confirmed the teſtimony of the preceding witneſs, with the appearance of the forty guineas on the edges, and their deficiency in weight, which Mr. Kemp ſays, was from 8d. to 14d. one with the other, and that there was a deficiency in every one of them.
+
+Mr. Sewallis, belonging to the Bank, depoſes to having ſearched the houſe of Mr. Gueſt, in July laſt, that in a two-pair-of-ſtairs room was a mahogany neſt of drawers, the top of which was forced open in the preſence of Mr. Hull, Mr. Humberton, and the Lord Mayor's Officer, and there they found a vice, files, and other things.
+
+Mr Humberton ſwears that he is a ſervant in the Bank; that he was preſent at the ſearch of Mr. Gueſt's houſe; aſked him at the Bank for the keys of his book-caſe and a cupboard, telling him he was going to ſearch his houſe, there being warrants out againſt him; that Mr. Gueſt replied, he did not know what authority any body had to ſearch his houſe, and refuſed to deliver his keys; and that he found all the things there above depoſed, which had continued under ſeal till before the Grand Jury, the day before the trial came on, and that they were then under the ſeals of the Grand Jury. [*Among theſe things was a bag with 100 guineas, and two bags of gold filings, weighing four pounds eleven ounces and nineteen penny weights. The cheſt of drawers in which they were found, is deſcribed at large in the ſeſſions Paper, and is of very curiius contrivance. On the teeth of one of the files was ſome yellow ſtuff.*]
+
+Joſeph Nichols depoſed, that he is one of the Moniers at the Mint, where he has been employed twenty years, apprenticeſhip and all; that one of the tools produced was capable of milling money round the edges ; and having looked at the three guineas paid Still, the 100 guineas, and the tony guineas, found in Mr. Gueft 's bags, ſaid they had all artificial edges, and appeared to be freſh filed, which might be done with the inſtrument before produced, and was not done at the Mint at the Tower. Mr Chamberlaine produced three guineas, on which Mr. Nichol put edges in his preſence, with the inſtrument found in the priſoner's room, and ſaid they were quite plain before. Being compared by Mr. Nichols, with the others found in the priſoner's drawer, the latter ſaid they were fo near alike, that he believed them all to be done with the ſame tool. Humberton depofes to taking three fmall parcels of filings out of thole found in Mr. Gueft's room, and delivering them to Mr, Chamberlaine, who delivered the ſame to Mr. Lucas, which lall again ſwears to having received, affayed them, and found them agreeable to the ſtandard, and thinks they might come from the filing of our guineas.
+ 
+Samuel Lee, a Teller at the Bank, thinks it was the latter end of March the priſoner had a bar of gold, between five and ſix inches long, under two inches wide, and better than halg an inch deep; that he aſked the priſoner how he came by it, who ſaid, he had it from Holland. To this Lee ſaid, he thought it was not like a regular bar of gold, it had a deal of copper on the back. Gueſt replied, it muſt be filed off and that all bars of gold were ſo. – Mr. Lee being asked whether he had ſeen any bars of gold before, ſaid he had ſcores of times, but never any with ſuch a ſcum.
+ 
+Thomas Troughton, a Jeweller, depoſes to having ſold two ingots of gold for Mr. Snell, one about forty-eight ounces, the other about forty-ſix ounces, which appeared like bars of gold that came from abroad, and that he underſtood them as ſuch. The firſt of theſe was ſold the 12th of June laſt; the other about ſix months ago. Says they were about a foot long, and had no appearance of copper or filing.
+
+Eſther Collins, ſervant to Mr. Gueſt, ſwears to having looked once into his book-caſe, in his abſence, when open, and to have ſeen there a glaſs cup with ſome yellow duſt in it, and by the cup was a file like that produced in Court.
+ 
+Priſoner, in his defence, ſaid he was innocent of the matter laid to his charge.
+
+Robert Fratley, Optical Inſtrument-maker; John Hunter, converſant in the Mathematick and Clock way; George Hodgſon, Clock-maker, all for the priſoner, depoſe, that the inſtrument produced as above in Court, is fit for milling many other things beſides guineas; and the ſecond ſaid it was the greateſt improvement he had ever ſeen.
+ 
+Mr. Gueſt is ordered to be executed on Wedneſday next.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17671103&page=3&article=010&stringtohighlight=gueft
+
+Leeds Intelligencer
+
+Published Tuesday, 3 November 1767
+
+London, *October 31*.
+
+...
+
+Wednesday morning Sir Robert Darling and Sir James Esdaile, Knights late Sheriffs of this city, went to the tower, where they received one hundred guineas in gold, which were then all cut asunder; and also near five pounds weight of gold dust, late the property of the unfortunate Mr. Guest, which, with the curious machine and sundry tools for filing, were found in his apartments in Broad-street buildings. The gold dust and money, being the Sheriff's property, were afterwards sold to Mr. Alderman Plumb, of Foster-lane, when the filed guineas sold for only about four pounds loss; so that it may be supposed the gains or profits made upon these filings amounted to about four per cent. The above machinery and tools were delivered by the Sheriffs into the hands of the officers of the mint.
+
+--
+
+In the capital - use your eyes
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17671201&page=3&article=009&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 1 December 1767
+
+LONDON, November 28.
+
+The practice of sweating, clipping, and filing money, is become so notorious, that a gentleman, within these few days, paying into his banker's hands 200l. had nineteen guineas returned, being deficient in weight from eighteen-pence to three shillings a guinea. It is wished gentlemen would use their eyes when they receive money, and think it no breach of good manners, or good nature, to refuse deficient coin, and especially note those, if anywise suspected persons, of whom they take it.
+
 
 https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17680112&page=3
 Leeds Intelligencer
@@ -190,14 +450,95 @@ Youur petitioners therefore most humbly pray this honourable house will grant to
 :class: dropdown
 In *Leeds Intelligencer*, [Tuesday, 23 February 1768](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17680223&page=3).
 
-MR. NTELLIGENCER,
+MR. INTELLIGENCER,
 
 I am credibly informed that there are a set of villains who have long infected the trading part of this county, and gain a very competent livehood by clipping and filing the current gold coin of every denomination in this kingdom, which they so strangely mutilate, that a guinea which has gone thro' the operation of their hands, is not worth above 18s. and other sorts of gold in proportion; some of them indeed arce grown so barefaced in their villainy, as to say, that by giving cash for a 20l. bill for nothing, and getting it turned again into cash at a moderate premium, they can put 30 or 40s. in their pockets; Is it not therefore very astonishing, that people should for the sake of getting a bill turned into cash gratis, take gold of these miscreants, so shamefully defaced and mangled that they don't in reality receive more than 17, or at the most 18l. for a bill of 20l. value? Yet they do this in the face of the sun; with their eyes open; and what is worse, they suffer both the deceit and the deceiver to pass with impunity!—— Can such people be looked upon in any other light than as abettors in the villainy? Surely not : would it not be infinitely more serviceable to the community to apprehend the utterers of such base and mutilated money upon its being first offer'd them? as by that means, this scandalous practice might certainly be put a stop to, and the villains themselves as certainly found out.
 
 I am, your's, &c., PHILO PATRIAE
 ```
 
-October, 1769, West Yorkshire.
+
+Reads almost like trade press for the coiners, whilst ostensibly being anti- them..
+
+
+How to do QA on where the excise might look for contraband?!
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17680315&page=4&article=012&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 15 March 1768
+
+*Extract of a letter from Southton, Feb. 29.*
+
+:The following affair, which happened in a neighbouring island, may be depended on as a fact: — A few days ago a person went to one of the officers of the customs at Cowes, and told him he could give him a good information, if he would engage to keep his name secret; this the officer promised; and accordingly the man told him, that one day the preceding week, a certain farmer, (mentioning his name and place of abode) had found on the sea-shore a large copper chest, with engraved directions on it, in which was a considernble quantity of gold coin, such as joannes's, moidores, guineas, &c. and also a quantity of jewels, together with watches, gold, silver, and pinchbeck, likewise a number of writings. The officer, well pleased with the information, communicated the affair to one or two of his brethren, as some assistance was necessary, nor was any time lost in repairing to tbe appointed place, where arrived, they proceeded to search, telling the farmer they had received information of his having in his custody a great quantity of copperas, the duty on which the King had been defrauded of. No hole, corner, cupboard, or drawer, but what was peeped into, though all to no purpose, till at last they discovered a large box, this they concluded must be the repository of the treasure they were in search of therefore broke it open; but to their great surprize and mortification, found the contents to be only— Sand!"
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690103&page=3&article=003&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 3 January 1769
+
+*London, Dec. 31*.
+
+...
+
+On Friday last the fum of 70,000l. or thereabouts, in new coined gold, was sent from the Mint to the Bank; and within a fortnight the like sum, in the same specie, will be delivered in from the same office. No coinage of silver can as yet take place, on account of the high price of that metal: For the same reason, there is yet no time fixed for coining any copper, only for Ireland, which is now executing on a contract with some Merchants.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690117&page=3&article=003&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 17 January 1769
+
+Wednesday morning the sum of 70,000l. in guineas newly coined, was delivered at the Bank from the Mint.
+
+
+--
+
+It's almost like they;re trying to recommned things to support a local economy, else get people minting nonsense thnogs that can be easily rejected
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690131&page=3&article=003&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 31 January 1769
+
+The want of silver may be well supplied by coining many pieces of gold, viz. 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, and  18 shilling pieces, with the figures 7, 8, 9, and so on, marked on the back, and indented to prevent rubbing out.
+
+--
+
+An issue with stock control?!
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690523&page=3&article=006&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 23 May 1769
+
+LEEDS, *May 23*.
+
+One day last week, a brass-founder in this town, bought at a hardware shop a parcel of old copper and brass metal; upon examining which, he was agreeably surprized to find a wedge of real standard gold, which weighed upwards of eight ounces, and appeared to have been melted down in a crucible; probably, by some of those villains, who, for want of better work, employ their time in diminishing the current coin of the Kingdom.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690627&page=2&article=002&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 27 June 1769
+
+To the PRINTER, &c.
+
+It is a very surprizing thing to me, Sir, that silver money should be very scarce in England, when that scarcity might be so easily avoided; the present reason of our having so little is, that a new coined shilling is absolutely worth more than twelve-pence when melted down, consequently, soon after they are delivered out from the Bank they are seen no more. The Bank, at this present time, have an immense quantity of them, but they dare not give them out, knowing the consequence; therefore we have now other silver circulating but a few old worn shillings, &c. that would not answer to any body to melt.
+
+Now, Sir, supposing the Government were to make a shilling only worth ten-pence, and all other pieces in the same proportion, it would then not be worth any body's while to melt them, neither to carry them abroad, therefore we should fairly have amongst us all that was coined, which, I dare say, would soon be a sufficient quantity, at the same time would be a saving to Government, as well as a convenience the people. I am yours, and a well wisher for the convenience this country.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690627&page=3&article=006&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 27 June 1769
+
+Leeds, *June 27*.
+
+LEEDS, June 27.
+
+The number of Sweaters and Filers of the Gold coin still continue to infest the Western part of this county, with impunity; and by various villainous ways and inventions, find means not only to get large sums into their hands, but also to circulate it again, after they have diminished it 20 per cent.— Two or three of these rascals, from the neighbourhood of Halifax, (one an honest Caledonian) applied to some dealers in bills in this town on Saturday, in order to put off their mutilated cash; but did not meet with success; they however, contrived to pay large sums to feveral tradesmen, who were either more careless, or more in want of money.— 'Tis greatly to be wished, that the dealers in bills in general, would join in subscription for prosecuting, and equally so, that the Government would lend assistance, bringing those audacious villains to condign punishment, and by that means *endeavour at least*, to put a stop to such iniquitous proceedings, for, if they are suffered to go on a few years in this public and daring manner, its supposed the current gold coin of the nation in general, will be reduced a fifth part.— We hear indeed, that many of the principal tradesmen have come to a resolution to discountenance as much as possible a practice so very injurious to trade, by refusing to take such gold as appears to have been fo diminished.
+
+The late seasonable falls of rain, will it's imagined, disappoint the attempts of the ingrossers to raise the price of grain, as oats and wheat were lower in our market last Tuesday than the preceding market-day; and, we hope to have the pleasure of informing our readers, of their falling, daily.
+
 
 ```{admonition} TO DO
 :class: dropdown
@@ -211,7 +552,54 @@ AT this time when all the manufacturing parts of the Kingdom are loudly complain
 A. R.
 ```
 
-TO DO response
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690725&page=4&article=011&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 25 July 1769
+
+*Reflections on the Principles of Trade in general. BY a Well-wisher to his King and Country.*
+
+FROM motives to acquire what may be thought *real or ideal* use (says our Author) springs the intercourse or trade between nations, as well as between individuals; and it seems to be self-evident, that the produce of the land, and industry in general, must supply all our wants, and consequently our trade.
+
+Land, to bring forth its increase, must be cultivated by man and beast; it is therefore the duty and interest of the State to rear both; and in their respective classes to nourish and cherish them.
+
+`[Missing]` and protected, indolence by every possible method rooted out.
+
+Whatever can contribute towards procuring from the land, and by industry, a produce wherewith other nations may be supplied, ought highly to be encouraged.
+
+Materials wanting in a country to employ its inhabitants ought by all means to be procured. Gold and silver, those token of riches (used as such, and otherwise of little use) are not near so estimable. The bartering of them for such materials is manifestly advantageous.
+
+These, we apprehend, are incontrovertible principles, on which wise government will found its resolutions.
+
+We think it necessary to observe, and point out as erroneous, though often insisted on, that the cheapness of provisions must render manufactures cheap, and that plenty of money conduces to the benefit of trade. We shall endeavour to prove that industry alone does both.
+
+The all wise Creator of all things, allows there should be rich and poor amongst mankind; and that they should be actuated by *real* or *ideal* wants: so that it is next to impossible for the rich to be without desires or wishes for greater acquisitions; or the poor to be without being necessiated to acquire what must supply his wants. If the rich curtail his desires or wishes, his riches serve, in proportion to his not using them, no more than ore in an unworked mine. If the poor by one day's labour can supply his real wants for two days, and sits idle the half of his time, he becomes, in such idle time, as a monk or a cripple to the community. If a thirst for acquisition move the rich, he industrioufly employs all his riches. If the scarcity of provisions compel the poor to work his whole time, assuredly, his industry, must make more manufactures than only working half of it. Hence we conclude, that gain is the first mover, and industry and the desire of supplying our wants, the intermediate movers of all intercourse or trade; We, however, must observe, that a government truly wise should always, as far as the general good allows, be solicitous to procure plenty of provissions, whereby both man and beast may be kept in good health and strength, as to encourage industry.
+
+The Author in some following sections, makes the following observations in the coin.
+
+We must beg leave to observe, that in Great Britain, the silver coin bearing a disproportion to gold more than in neighbouring states, of about five in the hundred, must, by that disproportion, become merchandize, as well for abroad, as for the manufacturers wherein silver is employed at home; more than if it remained in the mass uncoined. This might be remedied without injuring the public, or touching the present standard; only by enacting, that *sixty-five* should be cut out of one pound weight of standard silver, instead of *sixty-two*, which are now the number ordained by law. We must however remark, that whenever by any extraordinary demand for silver, a pound weight, bought even for *sixty-fve* shillings, can be sent abroad to advantage, or melted down for manufacturers, no prohibitory laws will hinder its exportation, or melting, and still becoming a merchandize.
+
+Coiners for gain, though at the risk of the gallows, have shewn what in a less degree ought to be done, circulating their shillings, whereby they profit from ten to fourteen in the hundred, and upwards: as out of a pound of standard silver they cut *sixty-eight* or *seventy-one* shillings. That these light shillings or counters are useful, though the public be so greatly imposed on, is evident. It must be presumed, that every thing is put in practice by government to detect and stop this manifest roguery. If so, can it on the one hand be supposed the public purse should bear the burthen of this fraud? yet, on the other, having no supply of legal shillings or counters, the utility of the illegal ones forces them, as it were, on the public. The power of the legislature to correct the erroneous proportion of five in the hundred, as above mentioned, is indubitable; but whether every private person possessed of those counters, or the public purse, should a recoinage of silver be obtained, be obliged to bear the loss, seems a difficulty; as it may be alledged, that every private person has it in his power to accept or refuse any coin, under the weight as law enacted, for each denomination. If the former, he does it in his own wrong, and must take the consequence. The individual, on the other hand, has to alledge the almost total want of lawful counters together with the impossibility or neglect of hindering those of inferior weight from being suffered to be current. Our idea is, that the use of the coin is for public utility, they are of public concern in all shapes. What seems self evident to us is, that, after a certain period, even those coins that have been issued from the mint under `[missing]` even filed, or sweated, should be called in at their nominal values, and recoined at the charge of the public. We are aware what a latitude such a resolution might give to the coiners of shillings, the filers, and sweaters of gold, but by taking proper measures beforehand, this evil might, we think, in a great degree be prevented.
+
+Another important subject, considered in this piece, is the bounty on grain.
+
+Nothing can be more evident, we apprehend, than that the superfluity of our grain being exported is *a clear profit to the kingdom*, as much as any other produce of our labour manufactures, in tin, or any commodities whatsoever.
+
+It behoves us, however, to have an eye forwards having a sufficiency of grain for food in this country, as we have laid down before; and our opinion is, that were the Legislature to enact, that the justices of the peace, at the Christmas quarter session, should have power to summon all growers of grain, or dealers therein, and upon oath to examine them as to the quantity then remaining; returns to be made to the Lords of his Majesty's Treasury, to be laid before Parliament; the Legislature would, upon such returns, be able to judge whether it would be necessary to enable his Majesty, with the advice of his council, to put a stop to any farther exportation at times as might be thought proper.
+
+Or whether the Legislature, upon duly weighing every thing in the several lights their ' wisdom would suggest to them, should not repeal the act, allowing the present bounty on the several sorts of grain at the now fixed prices, and reduce these prices as follow:
+
+On wheat from forty-eight to thirty-six, or thirty-two shillings.
+
+On barley from twenty-four to eighteen, or sixteen a quarter; and so in proportion for other grain. In short, diminish the present standard prices, under which the bounty is granted, one quarter, or one third.
+
+In our humble opinion, this last method would be, by much, the most simple and eligible, as consistent with our grand principle of *freedom in trade*, which would be cramped, if dependent on annual parliamentary deliberation.
+
+The advocates for not lowering the present stipulated prices, that command the bounties from the public purse, may alledge, that our ancestors deemed them necessary in the principle for granting any bounty all, we have,above hinted; we controverted not the wisdom of the principle for granting a bounty: for it mull have been, and ever will be, an encouragement to cultivation, and consequently it would be highly improper wholly to discontinue it; nevertheless, if it has answered one great end proposed, which was cultivation and improvement; and, that it is uncontrovertible the Cultivator has, by the improvements made by the encouragement of the bounty, a living profit at the reduced prices of thirty-two or thirty-six shillings, or eighteen, &c. as above-said, which, peradventure, when our ancestors enacted the law for granting the bounty, they understood Cultivators could not have. It seems clear, that there ought to be the proposed change and reduction of the bounty pricses as abovesaid.
+
+We shall end these reflexions with our most ardent wishes for the prosperity of our country, and our hopes that the doctrine have so often urged, 'of all possible protections and freedom in trade,' may, for the public weal, be ever the grand point in view, and the foundation of all the resolutions of the Legislature.
 
 ```{admonition} TO DO
 :class: dropdown
@@ -282,9 +670,21 @@ Mr Dunn concludes it is now within the sphere of the Earth's orbit, but without 
 
 This day it passeth the Equator, South of Procyon.
 
+[p2]
+
+It is said, in order to facilitate the transactions of business, orders will be immediately given for coining a number of ten penny pieces.
+
 [p3]
 
 The Comet continues its former course through the heavens, at the rate of about five degrees and a quarter per day. Yesterday morning, before the beginning of twilight, it was observed to be a little south of the Equator, and its tail more than 42 deg. stretching through the girdle of Orion. At this time the distance of the Comet from the sun is 57,000000 miles, the Comet's distance from our earth 40,000000 miles, the Comet's distance from its Perihelion, 70,000000 miles, the length of its whole tail 10,000000 miles; that it moves now per day 4,500,000 miles, that it will move in its Perihelion per day 8,000000, and in its Perihelion will be 35 times as hot as the heat of the sun at the equinoctial line on our earth.
+
+...
+
+LEEDS, *September 19*.
+
+On Wednesday last, about three o'clock in the morning, the Comet was observed, to be in the hind part the constellation monoceros; its tail passed under orion's girdle, and reached to a bright star in his left foot, called rigel, of a pale colour and rather towards its extremity.— This body will arrive at its perihelion about the autumnal equinox, and probably may be seen again in the fore end of next month.
+
+The Gentlemen of Halifax are taking such meafures, as, 'tis hoped, will prove efcectual, towards extirpating those notorious villains the Clippers and Filers of Gold Coin in that neighbourhood; several have been apprehended since our last; and its imagined, York-Castle might have been filled with them, by this time, had not numbers of them decamped on the first alarm.
 
 https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17690926&page=2&article=002&stringtohighlight=comet
 
@@ -421,6 +821,15 @@ I am yours, &e.
 
 *An aggrieved tradesman.*
 
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691107&page=3&article=006&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 7 November 1769
+
+In digging, a short time ago, for repairing the turnpike-road, near Eland-Hall, not far from Huddersfieid, in Yorkfhire, was found an Earthen Vessel, containing several hundreds of Roman coins, chiefly the Tyrants, many of which were sold to a tinker at 1s. 4d. per hundred. They were mostly the coins of Carausius Tetricus, the elder and younger, Victorinus, senior and junior, Clodius Gothicus, and also one the Emperor Gailientus. None of the reverses were curious or uncommon.
+
 ### A Cruel Murder
 
 Shortly after the initial arrests, reports of a terrible, and presumably associated, murder of the local excise man, William Deighton (also reported variously as *Dighton*, *Dyton*), started to circulate.
@@ -451,6 +860,28 @@ St. James's, November 14, 1969.
 Whereas it has been humbly represented to the King, That Mr. Dighton, one of His Majesty's Supervisors of Excise at Halifax in the County of York, was, in the Night of the 9th Instant, inhumanly shot and murdered within a few Yards of his own House by some malicious Person or Persons unknown: His Majesty, for the better discovering and bringing to Justice the Person or Persons concerned in the said Murder, is hereby pleased to promise his most gracious Pardon to any one, (except the Person who actually shot the said Mr. Dighton) who shall discover his or her Accomplice or Accomplices therein, so that he, she, or they may be apprehended and convicted thereof.
 
 And, as a farther Encouragement, His Majesty is hereby pleased to promise a Reward of ONE HUNDRED POUNDS to any of them, (except as before excepted) who shall make such Discovery as aforesaid; the said Reward to be paid by the Right Honorable the Lords Commissioners. of His Majesty's Treasury, upon Conviction of any one or more of the Offenders. WEYMOUTH.
+
+Not sure if they were thimking of Chrsitmas presents so far in advance, but this could have been handy?! conversion rates, times when the night will be dark..
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691114&page=4&article=020&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 14 November 1769
+
+This day is published, Price 10s.
+
+Neatly bound with Cases for Notes and Letters, and Embellished with the Cuts of three Celebrated Beauties in the Dress of the present Fashion, viz. 1. In the full Court-Dress; 2. In the Undress. 3. In the Jesuit. The
+
+Ladies complete Pocket-Book.
+
+For the Year 1770. containing
+
+I. A methodical Memorandum-Book, on fine Writing Paper, consisting of fifty-two double Pages, ruled for every Day: To which is prefixed an Index, pointing out all the Holidays and remarkable Days to be observed or noticed throughout the Year with Tables of the Sun's rising and setting, and Moon's Age.
+
+II. Tables of Expences or Wages, and for reducing foreign Coin, as 36s. Pieces and Moidorcs to Pounds Sterling, and the contrary.
+
+III. A chronological Remembrancer of remarkable Events of the World, and particular Occurences in each King's Reign.
+
 
 ### The Arrests Continue
 
@@ -524,7 +955,24 @@ Letters received from Hallifax `[sic]` in Yorkshire mention that four people are
 
 ```
 
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691128&page=3&article=005&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 28 November 1769
+
+LEEDS, *November 28*.
+
+...
+
+The four villains mentioned in our last week's paper have been apprehended near Halifax, on suspicion of being the murderers of Mr. Dighton, the supervisor, were Thursday conducted thro' this town for their new lodgings in York-Castle.
+
+We hear that the most honourable the Marquis of Rockingham, with several other Gentlemen were to meet at Halifax last night, to assist the Gentlemen and Merchants in that town and neighbourhood in concerting proper measures for the entire extirpation of that nest of villainy and pest of human society, the clippers and counterfeiters of the current gold coin this kingdom.
+
+---
+
 As well a reprint of the proclamation announcing in the Gazette a couple of weeks before, and following a meeting of local men of presumably good standing, notices identifying several other men wanted for coining also started to appear in the local papers.
+
+From the descriptions provided, we can start to imagine something of the colourful cast of characters involved in the coining activities.
 
 ```{admonition} Informations lodged against several Persons, November 1769
 :class: dropdown
@@ -555,7 +1003,7 @@ BENJAMJN SUTCLIFFE, late of Halifax, Stuff-weaver, (commonly called *Benjamin Nu
 
 ISAAC DEWHURST, late of Owle Nook, in Luddenden Dean, in the Township of Warley, and Parish of Halifax, about Thirty five or Thirty six Years of Age, and about five Feet eight Inches high, is a stout broad made Man, wears his own Hair, which is black, and is black complexion'd. When he went off, he had two Suits of Cloaths, the worst was of a light coloured drab Cloth, and the better was of a sad blue Colour.
 
-NATHAN HORSFALL, late of Saltonstal, in Warley, Butcher, aged about Thirty, and about five Feet seven Inches high, is broad Man, wears his own Hair, which is dark, brown, and bushy; he is of a fresh ruddy Complexion, and much marked with the Small Pox.
+NATHAN HORSFALL, late of Saltonstall, in Warley, Butcher, aged about Thirty, and about five Feet seven Inches high, is broad Man, wears his own Hair, which is dark, brown, and bushy; he is of a fresh ruddy Complexion, and much marked with the Small Pox.
 
 JOHN TATHAM, late of Wadsworth, in the said Parish of Halifax, Stuff-Weaver, aged about Twenty Four, and about five Feet ten Inches high, is slender made, and active, wears his own Hair, which is Flaxen colour'd, and curls, is of a fair Complexion, cherry cheek'd, and handsome; when he went off, he had on a blue worsted Shag Coat, and a Draw-boy Waistcoat, with mixed Colours of blue, white, and scarlet.
 
@@ -580,6 +1028,15 @@ Last Thursday were committed to the Castle, Robert Thomas, Wadsworth Banks, in t
 ```
 
 Around the same time, a subscription had been proposed for the support of Deighton's widow and family, although a question was raised as to whether the Crown should really be the one providing the pension.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691205&page=2&article=011&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 5 December 1769
+
+WHEREAS it has been maliciously reported and industrioufly propagated, That I Thomas Gumersal, of Leeds, Victualler, had absconded for being concerned with the several Persons that are now suspected of Coining and Counterfeiting the current Coin of this Kingdom; To vindicate myfelf, and to make proper Example of the Author or Authors of such an infamous Report, I do hereby promise a Reward of FIVE GUINEAS to any Person or Persons that will bring Proof of any one more Persons having published the said scandalous and false Assertion. As Witness my Hand this 4th of Dec. 1769. THOMAS GUMERSAL.
 
 ```{admonition} At a meeting of the Nobility and Gentry, December 1769
 :class: dropdown
@@ -656,6 +1113,23 @@ Also *Resolved,* That the thanks of this company be given to the Right Honourabl
 
 TO DO
 
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691219&page=2&article=011&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 19 December 1769
+
+WHEREAS the Practice of Clipping the Gold Coin of this Kingdom hath for a considerable Time last past been carried on in the Parish of Halifax, and Towns adjacent, and divers other Places within the West-Riding the Counly of York;
+
+And Whereas there is great Reason to believe, that Numbers of Persons have been drawn in to the Commission of the said Offence, not knowing at the Time, that by the Laws of this Realm, the same is declared to be HIGH TREASON, and afterwards having come to the Knowledge of the Consequence of their Offence, have nevertheless continued in the Practice thereof, from an Apprehension that they could not make a Discovery without convicting themselves;
+
+*It it therefore thought proper to give this public Notice,*
+
+That by an Act of Parliament past in the 7th Year the Reign of his late Majesty King William the Third, any Person guilty of Coining, Clipping, or Diminishing the current Coin of this Realm, who shall afterwards discover two or more who have committed either of the said Crimes, and give Information thereof to any One of his Majesty's Justices of the Peace, so as Two or more be convicted of the same, is thereby declared intitled to his MAJESTY'S PARDON for all his said Crimes which he may have committed before such Discovery, and if such Person be an Apprentice, he is thereby declared to be a freeman, and hath thereby Liberty to exercise any lawful Trade, or Mystery, with all Liberties and Privileges, and in as full and ample Manner as if he had served the full Time of his Apprenticeship, and moreover by the said Act intitled to the Reward of FORTY POUNDS for every Person convicted.
+
+WILLIAM CHAMBERLAYNE, Solicitor to his Majesty's Mint. White-Lion, Halifax, 14th Dec. 1769.
+
+The Towns of Halifax, Leeds, and Bradford, have offered a Reward of TEN GUINEAS for every Person convicted, over and above the Reward allowed by Act of Parliament.
+
 ```{admonition} New Commissioners of the Peace, December 1769
 :class: dropdown
 In *Leeds Intelligencer*, [Tuesday, 19 December 1769](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691219&page=3&article=005&stringtohighlight=murder).
@@ -695,7 +1169,7 @@ The act in question, that criminalised clipping and otherwise diminishing coins 
 
 ```{admonition} By an Act of the 6th and 7th of Wm. III, January 1770
 :class: dropdown
-In *Leeds Intelligencer*, [Tuesday, 2 January 1770](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700102&page=3&article=015&stringtohighlight=diminishers+of+the+coin).
+In *Leeds Intelligencer*, [Tuesday, 26 December 1769](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691226&page=2&article=013&stringtohighlight=coin), also [Tuesday, 2 January 1770](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700102&page=3&article=015&stringtohighlight=diminishers+of+the+coin).
 
 BY an Act of the 6th and 7th of Wm. III. to prevent counterfeiting and clipping the Coin of this Kingdom, *It is Enacted,* That for preventing the Clipping or Diminishing the current Coin of the Kingdom, if any Person shall buy or sell and knowingly have in his Custody, any Clippings or Filings of the current Coin, shall for every such Offence, forfeit such Clippings or Filings, and also 500l. and be branded in the cheek with the Letter R, and be imprisoned 'till the Payment of the 500l.
 
@@ -712,9 +1186,62 @@ That after the 1st of May 1695, every person who shall apprehend such Person or 
 That if ahy Person out of Prison shall after the said 1st of May, 1695, be guilty of Clipping Coining, Counterfeiting, Washing, Filing, or Otherwise diminishing the current Coin, and afterwards discover two or more Persons who then had or thereafter should commit any of the said Crimes, so as two or more of the Persons discovered should be convicted, such Discoverer should have the King's Pardon for all such crimes committed before such Discovery, and if the Discoverer be an Apprentice, he is thereby declared to be free, and may exercise any lawful Trade or Calling as fully as if he had served the whole time of his Apprenticeship.
 ```
 
+
+Boxing Day, and the family gathers round the telly to cheer on Steve Mcqueen in the Great Escape
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691226&page=3&article=017&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 26 December 1769
+
+*ESCAP'D from HALIFAX.*
+
+*Out of the Custody of Francis Simpson, of Bradford, on Saturday the 23d Day of Dec. Inslt.*
+
+JOSEPH HANSON, Deputy Constable of Halifax, charged with diminifhing the Cold Coin this Kingdom. —— He is a broad set Man, about five Feet six Inches high, of a dark Complexion, with a Mole upon one Cheek, dark Eyes and Eye-Brows, and some Pimple's on one side of his Face. Had on when he escaped, a brown Coat and Waistcoat, and a brown cut or bob Wig.
+
+Any Persoon who shall apprehend and deliver him to the Constables of Halifax, shall receive TWENTY GUINEAS, over and besides the Reward allowed by Act of Parliament.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700102&page=3&article=004&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 2 January 1770
+
+*LEEDS, January 2.*
+
+WE hear from Halifax, that on Saturday last, even more persons were apprehended at that place, on suspicion of clipping and counterfeiting the gold coin of this kingdom; and when they join their brethren in iniquity in York-Castle, 'tis said, there will not be less than 40 delinquents in that goal, who are to take their trials at the next assizes, for *these practices only*.
+
+One night last week, William Hartley, of Heptosftall, brother to the person now in York-Castle, who goes by the name *King David*, and who himfelf is commonly known by the name *Duke of Edinburgh*, made his escape in his shirt from a number of constables who had surrounded his house to secure him
+
+ On Sunday latt, Sir James Ibbetfon, Bart. High-Sheriff for this county, fetoff for London, attended by a great number Gentlemen, in order prefent his Majefty, the Petition Grievances, which, hear, is figned by fopwards of xiiOoo freeholders, and is yards in length. A few days ago was finifhed by Mr. Tobin of this tdwn, a molt curious bridge of one arch, fix 
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700109&page=3&article=005&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 9 January 1770
+
+*LEEDS, January 9.*
+
+We hear from Halifax, that since our last, four more persons have been apprehended near that place, on suspicion of clipping and counterfeiting the gold coin of this kingdom, viz. One Varley and his son of Luddenden Mill; and one Hill and one Sutcliffe of Greenland, the latter of whom found means make his escape from the persons set to guard him. And, we hear, that Thomas Sunderland, engraver and painter, (who has for some time last past wrought at Gawthorp-Hall,) has given information against a great number of persons whom he furnished with tools for clipping, coining, &c.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17691226&page=3&article=006&stringtohighlight=coin
+
+LEEDS, *December 26*.
+
+...
+
+On Tuesday last, one Bates, who kept a public house at Halifax, was committed to York Castle, charged on oath with coining  *Yellow Boys*\*; and since our last, upon information given by one of the associates, four other persons have been apprehended and committed the said prison, charged with the like iniquitous practice.
+
+\* *A cant term they have adopted for Guineas.*
+
+A number of counterfeit 5s. 3d. pieces are circulating in this neighbourhood, that are made of copper, and but slightly gilt.
+
+---
+
 Over the coming months, more names and descriptions would be added to the weekly (re)published list of people wanted for coining offences.
 
-```{admonition} Informations lodged against more Persons, March 1779
+```{admonition} Informations lodged against more Persons, March 1770
 :class: dropdown
 In *Leeds Intelligencer*, [Tuesday, 20 March 1770](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700320&page=4&article=016&stringtohighlight=diminifhing+the+gold).
 
@@ -745,10 +1272,33 @@ JOSHUA SHAW, late of Halifax, Innkeeper, about 30 years old, 5 feet 4 inches hig
 ```
 
 
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700123&page=3&article=005&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 23 January 1770
+
+Leeds, *January 23*.
+
+...
+
+On Saturday last, one Luke Dewhurst, was apprehended Halifax, on suspicion of diminishing the current gold coin of this Kingdom.
+
+
 ### York Spring Assizes, March 1770
 
 ?? when was Easter TO DO April 15th 1770
 
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700313&page=3&article=003&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 13 March 1770
+
+Orders are to be given for several tons of half-pence to be coined at the Tower, after which a stop will be put to the vile trash now circulating through the kingdom.
+
+
+---
 
 At the Spring Assizes in York, over two dozen men were charged *"on suspicion of clipping, diminishing and impairing the current gold coin of the Kingdom"*. Another four were charged with the murder of William Deighton. Over at the Lancaster Assizes, other men were also up on a charge of coining.
 
@@ -811,7 +1361,18 @@ LEEDS, *April 17*.
 We hear from York, that before the Judge left that place, he respited Varley; and all the others, are reprieved, except Hartley and Oldfield, who, we hear, are ordered be executed on Saturday next.
 ```
 
-```{admonition} Respited 'till His Majesty's Pleasure is Known, APril 1770
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700424&page=3&article=004&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 24 April 1770
+
+*Leeds, April 24.*
+
+...
+
+David Hartley and James Oldiield, the persons left by the Judge under sentence of death in York-Castle for coining, and who were to have suffered on Saturday last, are reprieved till next Saturday.
+
+```{admonition} Respited 'till His Majesty's Pleasure is Known, April 1770
 :class: dropdown
 In *Coventry Standard*, [Monday, 16 April 1770](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0004970%2F17700416&page=2&article=005&stringtohighlight=varley).
 
@@ -876,6 +1437,17 @@ And, as a farther Encouragement, His Majesty is also pleased to promise a Reward
 ```
 
 
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700417&page=1&article=001&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 17 April 1770
+
+London, *April 10*.
+
+...
+
+Last week as Mr Harding's men were ploughing in his grounds at Tottenham, the plough struck rather lower than common in the earth, and turned up a large quantity of broad pieces of gold of James I. and Charles I. quite fresh, as if just coined: some men dug afterwards with a pitchfork, and threw up at one stroke eighteen of the above pieces, also a horn with some silver at the bottom; the whole amounting to upwards of 70l. value.
+
 https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000239%2F17700515&page=4&article=004&stringtohighlight=fair+and
 Manchester Mercury
 
@@ -883,7 +1455,71 @@ Published Tuesday, 15 May 1770
 
 So great a Number od Persons, besides those formerly found out, are dicovered to have been found out, are discovered to have been concerned in coining his Majesty's current Money in and about York, and the Characters of many of them have been always so fair and unquestionable, that the Gentlemen of the Law are quite puzzled how to act in such embarrassed Circumstances.
 
+coded warnings?!
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700529&page=2&article=002&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 29 May 1770
+
+London, *May 24*.
+
+A few days ago some poor men were digging on Fountain-hill, near Leighton Buzzard, they found above forty pieces of gold and copper coin, being the Roman Denarii, the newest of which pieces must be above 1000 years old, by the inscriptions, which were very legible on many of them. There were also found five urns with human bones.
+
+---
+
+
+Imagine the coded message continuing, eg about a pickup point for a delivery or drop off!
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700626&page=3&article=005&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 26 June 1770
+
+AA few days ago William Varley, under sentence of death in York Castle for coining, received his Majesty's free pardon.
+
+A letter from Keswick, dated June 15, says "About a bushel of old silver coin was lately found near Keswick, when the people were plowing a field.—Last night there was a great fall of snow about Ambleside, Rydale and Threlkeld."
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700619&page=3&article=003&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 19 June 1770
+
+London, *June 16*.
+
+...
+
+The beginning of this month, a ploughman near Biggleswade, in Bedfordshire, ridging up the land, struck his plough-share against a pot of ancient gold coin, about five hundred, which turned out to be *Nobles* of Henry the Sixth. Several of them bear the small flower de luce on the reverse, and, probably, were stricken in the Royal mint at *Calis*. The *Noble* was first stricken by that magnanimous King, Edward the Third, to commemorate a great naval victory obtained by him over the French King, and it went current for six shillings and eight pence. The intrinsic value of it, as this time, is about seventeen shillings.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700710&page=3&article=003&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 10 July 1770
+
+*London, July 7.*
+
+...
+
+It is said, that a very large silver coinage is in agitation, with a recall of the old coin, and that the standard is to be moderately lowered, in such a proportion as may take away the motives now subsisting for exporting, or melting down the money, and, at the same time, not furnish temptation for illegal coinage, by private persons, of the same kind of specie.
+
+Another account says, that an order is given for the coining of 40 ton weight of halfpence, and ten ton of farthings.
+
 ### York Summer Assizes, August 1770
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700807&page=3&article=005&stringtohighlight=stealing+tenter
+Leeds Intelligencer
+
+Published Tuesday, 7 August 1770
+
+Leeds, August 7.
+
+...
+
+Yesterday a boy about 14 years of age, was apprehended,on suspicion of stealing seven yards of broad cloth, on Thursday night last, from the tenters of Mr Sechwell Dawson of this town, and this day, we hear, he will be committed to York-Castle.
+
+--
 
 At the Summer Assizes in York TO DO
 
@@ -904,6 +1540,27 @@ LEEDS, August 14. We hear from York, that the Assizes were not ended there yeste
 
 Matthew Normanton, Robert Thomas, and James Broadbent, on suspicion of being the murderers of the supervisor at Halifax, ... were severally acquitted.
 ```
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17700828&page=3&article=004&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 28 August 1770
+
+Leeds,August 28.
+
+...
+
+Thursday last the affizes ended at Newcastle, when George Tomlinson, for clipping the gold coin, received sentence of death, but was afterwards reprieved. [*This villain resided somee time at Quarry-Hill near this town, where he left a wife and several children in the greatest distress.*]
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17701023&page=3&article=006&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 23 October 1770
+
+*Extract of a letter from Addingham, Oct. 16.*
+
+"There was found very lately in a rock near this place, by a workman digging stones for the intended canal, a piece of roman gold coin, of very great antiquity, bearing the impression of the head of the Emperor Claudius, the 5th from Julius Caesar; on one side of the Emperor's head in very legible characters, CLAVDIVS CAES; there are various letters on the other side, which, the short time I had to inspect it, would not allow me to explain; the reverse bears the resnblance of female, not unlike some of our half-pence, with the inscription CONSTANTIAE on one side, and on the other AVGVSTI. ...
 
 ## Deighton's Killers Remain At Large
 
@@ -947,6 +1604,14 @@ Published Tuesday, 11 October 1768
 
 At the general quaarter sessions for the West-Riding, held last week, at the Moot Hall in this town, ... Abraham Ingham and James Hepworth, for petty larcenys, were order'd to be whipp'd.
 
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17701016&page=3&article=003&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 16 October 1770
+
+There are now coining at the Mint sixty tons of half pence, and sixteen tons of farthings, which are to be delivered out before Christmas.
+
 https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000863%2F17710316&page=2&article=003&stringtohighlight=abraham+ingham
 Newcastle Chronicle
 
@@ -988,7 +1653,259 @@ Some Persons having mistaken the Abstract given in the Papers of the late Act on
 
 From this Clause it appears, that any Person inadvertently taking any counterfeit Copper Coin, paying it away again, or offering it again in Payment, is no way affected by the said Clause, but only those who Purchase Coin at a lower Rate or Value than the same. which must be done with a *wilful* intent to Defraud; for as according the old Adage, "if there were no Receiver there would be no Thief." so, if the case there were no Purchasers there would be Coiners; and the Act, by this means, effectually puts a Stop to the original Cause of this Evil.
 
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17710423&page=2&article=005&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 23 April 1771
+
+It is said leave is given to bring in a Bill, to prevent the counterfeiting of copper coin.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17710430&page=3&article=009&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 30 April 1771
+
+London, April 27.
+
+The bill to prevent the counterfeiting Copper Coin which has passed the Lower House, sets forth the following particulars:
+
+"That the coining or counterfeiting any of the copper monies of this realm, being punishable only as a misdemeanor, the practice thereof hath of late years greatly prevailed, and is liable to increase, to the prejudice of trade, and the injury of his Majesty's subjects."
+
+"That after the 24th of June, 1771, any person that shall coin or counterfeit any of the copper monies of this realm, commonly called an halfpenny or farthing, every such person and his abettors shall be adjudged a felon; and also, that after the time limited as above, every person buying, selling, receiving, or paying any counterfeit copper money, not melted down or cut in pieces at or for a lower rate or value than the same by its denomination, doth or shall import, or was counterfeited, for every such person or perfons shall be adjudged guilty of felony."
+
+"It empowers Justices of the Peace to grant warrants to search for counterfeit copper money, and directs that the same and the tools antl implements used in counterfeiting the same, shali be produced in evidence against the persons prosecuted; and in case of no trial, then to be defaced or destroyed, or otherwise disposed of as shall be directed."
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17710507&page=1&article=003&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 7 May 1771
+
+Monday, by a Commission from his Majesty, several Bills received the Royal Assent; among which were,
+
+...
+
+The Bill to prevent the counterfeiting the copper coin of this realm.
+
+...
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17710514&page=3&article=009&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 14 May 1771
+
+London, May 11.
+
+A few days since, as a Farmer and his servants were ploughing up some fresh lands, in the parish of Hickling, near the Vale of Belvoir, in Rutlandshire, about ten miles from Nottingham, in which neighbourhood, Camden informs us, there was a Roman station, the plouglshare sruck upon an urn, or earthen pot, broke it in pieces, and scattered a great number of Roman coins, some copper, and many silver ones, several as antient as the Emperor Vespasian and Adrian.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17710611&page=2&article=007&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 11 June 1771
+
+*Abstract of an Act for the more effeclually preventing the counterfeiting the Copper Coin of this Realm.*
+
+THE practice of coining and counterfeiting the copper monies of this realm having of late greatly prevailed, it is hereby enacted, that if any person or persons, shall, from the 24th day of June 1771, make, coin, or counterfeit any of the copper monies of this realm, such offending person, or persons, and his, her, or their councellors, aiders, abettors and procurers, shall be adjudged guilty of felony. Any person, or persons, from the said 24th of June, buying, selling, taking, receiving, paying, or putting off, any counterfeit copper money shall be adjudged guilty of felony. It shall be lawful for any Justice of Peace, on complaint made before him upon oath, that there is cause to suspect that any one or more person or persons, is, or hath been concerned in counterfeiting the copper monies of this realm, by warrant under his hand, to cause every place belonging to such suspected person or persons, to be searched for tools, and implements of coinage; and if any such tools or implements shall be found hid, or in the custody of any such persons, that then whosoever discovers the same is authorised and required to seize and carry them to a Justice of Peace, who shall cause the same to be secured, and produced in evidence, against any person or persons who shall be prosecuted for any of the offences aforesaid; and after such times as they shall have been produced in evidence, they shall forthwith, by order of that Court, were such offender or offenders shall be tried, be defaced and destroyed.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17710625&page=3&article=013&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 25 June 1771
+
+Leeds, June 25.
+
+As two spectes of counterfeit guineas are now circulating, we shall describe them to the public. One sort is in imitation of George the Third's; the more resembling that of a fox than a man; the two A's in *Gratia* and X in *Rex* much smaller than the other letters; date 1760. The other sort is in imitation of George the Second's; the head rather better done than the other; the X in *Rex* also small, and dated 1760. Both the sorts are of gilded brass, and so light and miserably executed, that those the least conversant in gold coin cannot be deceived with them.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17710820&page=1&article=004&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 20 August 1771
+
+LONDON, Aug. 13.
+
+The state of the silver coin in England hath long been in a very disagreeable situation, and it will be highly imprudent to coin any more on the present plan; for whilst it is made of more value than it goes for, the Founders will find it their interest to melt it; and as they have so many opportunities of doing it without being detected, there will be no keeping it from the melting-pot, without altering the plan, so as not to make it worth their while. The rule observed in the gold, is a good precedent for the silver. In the reign of Queen Elizabeth, there were pieces of gold coined for pounds sterling, which went at that price till some time in the reign of James the First, when they were raised to 22s. There was then another species coined for pounds sterling, and the XX passed for 22s. and the former of Queen Elizabeth passed for 24s. after which the guineas went for 21s. and sometimes above; but a crown piece is just the same weight, and the other coin in proportion as in Queen Elizabeth's time, and never raised in the value, though the price of silver hath greatly fluctuated all along, and is now at a high price : so that a five shilling piece is worth near five fhillings and six-pence, as soon as it is coined; wherefore it is submitted to the consideration of those authoritatively concerned, whether it would not be prudent to regulate, by Proclamation, the crown and half crown pieces, in their currency, by the price of silver, and that the shillings and sixpences be made of an inferior value, either in fineness or weight. The Dutch money goes generally for more than it is worth, and ours for less, which draws great quantities of our silver to Holland, and other markets: so that we have hardly, indeed, by no means silver enough for our necessary expences and payments.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17711126&page=2&article=007&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 26 November 1771
+
+A correspondent observes, that the present great scarcity of silver which distresses all orders of the Community excessively, is a very severt reproach upon the government, because the remedy is as obvious as the evil complained of. Was a law instituted to lessen the value of our guinea to the medium price of gold over the rest of Europe, particularly to the medium price of gold in Holland, silver would soon abound in the kingdom. It is the currency of our silver sent abroad which creates this alarming want of it at home; and the Jews carry on an extensive traffic in the article, as they receive twenty *guineas* in Holland for every twent *pounds* in silver, which is transmitted from hence to the seven Provinces.
+
+The same correspondent observes, that our new crowns, half crowns, shillings, and sixpences, are scarcely out of the tower a week before they are thrown into an Israelitish melting pot; and were it not for the light King William's shillings, together with those coined at Birmingham, of about nine-pence value, there would not remain a single piece of silver in the kingdom — Our laws, as they now stand (says this correspondent) turn every thing into gold, in the midst of which, like Midas, we are exposed to distress, and, if the evil should encrease, we shall, like him also be in absolute danger of perishing.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17711210&page=3&article=008&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 10 December 1771
+
+LONDON, December 7.
+
+If Government should coin silver at the present price, (about 5s. 8 1/2d. per ounce,) there will be a loss of about 3 1/2d. per ounce, unless the silver be lowered in its standard.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17711231&page=3&article=007&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 31 December 1771
+
+The gang of Coiners, lately discovered at Birmingham, counterfeited all kinds of British gold coin in a very accurate manner, by means of various dies curiously cut. It is said they have circulated above ten thousand guineas, which they effected by means of the Drovers in various parts of England, who, it is asserted, were allowed a profit of three shillings in the guinea.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17720414&page=3&article=016&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 14 April 1772
+
+Leeds, April 14.
+
+...
+
+On Sunday last, Ely Stansfield and John Lister, were brought to this town, in a post-chaise and four, under a strong guard, from the neighbourhood of Halifax, and on being examined before Richard Wilson, Esq; our Recorder, are ordered to be committed to York-Castle, on suspicion of being concerned in that infamous practice of diminishing the current gold coin of this kingdom. — 'Tis strongly suspected there are several of those iniquitous Rascals lurking in this town and neighbourhood.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17720526&page=2&article=007&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 26 May 1772
+
+This day his Majesty went in state to the House of Peers, and gave the Royal assent to the following bills, viz.
+
+...
+
+The Bill to enable the Lords of the Treasury to order or allow, out of the money arising by the coinage duty, a certain sum for the expences of prosecuting offenders against the laws relating to coin, over and above the sum yearly allowed for that purpose.
+
+...
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17720616&page=3
+Leeds Intelligencer
+
+Published Tuesday, 16 June 1772
+
+'Tis said that in many places, but particularly about Halifax and Huddersfield, full weighted Guineas have been sold for twenty-two shillings a-piece, and some supposed counterfeits for twenty shillings or under. If, as some affirm, buying or selling the current coin, for either more or less than the currency, be illegal; I wish some of your readers, learned in the law, would, in a future paper, shew what the punishment is for each of those offences, and how the offenders are to be proceeded against. Such information might perhaps be some means either of deterring offenders from continuing the practice, or of bringing them to justice if they did; it would also render it more difficult for the coiners, to furnish themselves with gold.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17720630&page=3&article=007&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 30 June 1772
+
+London, June 27.
+
+...
+
+A Correspondent rematks, that the Governors of the Bank are in a very critical situation; they have long experienced to their great hazard what has been publickly complained of in every newspaper, as well as every Court of Justice, the universal practice of coining notes, and circulating a fictitious paper credit; and now the fatal effects of this practice have shewn themselves openly; the merchants and traders consulting only their private interest, censure the Governors of the Bank for their caution in parting with good guineas for waste paper.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17720721&page=3&article=009&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 21 July 1772
+
+Orders are given at the Tower for coining twelve tons more of halfpence, for the use of internal currency; they are to be ready for delivery by the middle of August.
+
+---
+
+The following seems to leave out some information regarding the price of silver, else a typo.
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17720908&page=3&article=009&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 8 September 1772
+
+The Author of Considerations on Money, Bullion, &c. lately published, accounts for the scarcity of silver in the following manner: "If our current money be defective in weight, or in fineness, so as to be in any considerable degree of less value as bullion, when melted down, than it passes for as money, the nation is, in many respects, injured; because that which is the standard of property, is short of measure; but on the other hand, if the standard coin is in any considerable degree of more value as bullion than as coin, no laws, however severe, can prevent its being melted down, and exported, in preference to bullion; consequently, in time, there must become a great scarcity, which is the case at present with regard to the coin of this nation, especially of our silver coin, of full weight. The present price of silver bullion (sterling) is from 5s. 5d. to 5s. 6d. per ounce: If calculated at 5s. 5d. the pound weight is worth 3l. 5s. the current price of silver bullion at market, or 5s. 5d. per ounce. Therefore, there is a loss upon the coinage of silver, taken at the lowest price of bullion, at present, of 3s. per pound weight, which is 5 per cent."— And speaking of Gold, he says, "The current price of gold bullion at market is 47l. 15s. therefore there is a loss upon the coinage of gold, taken at the lowest price of bullion, at present of 19s. 6d. per pound Weight, which is upwards of 2 per cent."
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17721110&page=1&article=004&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 10 November 1772
+
+The present scarcity of silver money is attended with the greatest disadvantages to the commercial part of the kingdom; and the longer a new coinage is postponed, the greater the loss must be to Government, when it shall become absolutely necessary : For if there be no fresh supplies, the coin will be daily growing higher. But this circumstance may not be attended to at present; for we are willing to put off the evil day as long as we can, hoping this necessity will not happen in our time.
+
+Before the new coinage was carried on in King William's time, it appears, by Mr. Lowndes's report, that silver was 6s. 5d. an ounce; and it is not improbable that it may rise in time to the same price again, if a new coinage is not undertaken.
+
+The loss on the coinage of silver at that time was 1s. 3d. per ounce, or 25 per cent, exclusive of the expence of coinage; the loss at present would be about six per cent.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17721201&page=1&article=003&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 1 December 1772
+
+London, Nov. 24.
+
+...
+
+We are informed that for this month past there have been vast quantities of gold melted every morning at the Tower, which is now coining into guineas, half-guineas, and quarter-guineas, and will be ready to be issued soon after Chriftmas. It is reported that pieces of gold of seven shillings value will be very soon coined.
+
 ### 1773
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730223&page=3&article=006&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 23 February 1773
+
+To the PRINTER.
+
+READING an article your paper last week, of a resolution taken by the principal inhabitants of the city of Worcester, cannot but applaud them as men of judgment and understanding, and friends to the community. It is well known there has been abundance of bad gold of every coin, as well as that diminshed by villains, long circulating in every part of this kingdom; then why of a sudden such a mighty stir about Portugal pieces in particular? Money in general is scarce enough, as the long list of bankrupts, and other obvious circumstances daily testify; if these things are consideeed, and good gold will not pass current, how in the name of wonder is trade to be carried on? The eye and weights will discover bad money, but it requires a little nicer penetration as times go, to distinguish a bad piece of paper. I would therefore recommend to the trading part of your readers, to be attentive to their own interests, and not be gulled by false appearances to admit fresh difficulties amongst them; let me advife them to lay hold of good gold whether our own or Portugal coin, when it is to be come at; for would not refusal afford a very good pretence, "Sir, you must wait for your cash 'till I can change my Ports.
+
+Your's, HINT.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730629&page=3
+Leeds Intelligencer
+
+Published Tuesday, 29 June 1773
+
+*To the PRINTER.*
+
+THERE are such a number of counterfeit guineas and half guineas now circulating in this country, (and the evil increases daily) that is absolutely necessary to put a stop to the circulation of them; therefore, if you think the following description of them be a sufficient caution, by inserting it in your paper you will be conferring a public benefit.
+
+I receive near 100,000l. a year, and find it is with the utmost difficulty that I can collect the above sum without taking some counterfeit ones, for which reason I have taken a great deal of pains in collecting the underneath description; and in my opinion the bad guineas are, in general, made out of clippings and filings of good ones. June 16, 1773. J. W.
+
+Gulielmus III's Guineas — The head very faint; the reverse exceeding rough, and by holding them in the shade appears of a very dark dull colour. — Date 1701.
+
+Jacobus II.'s Half guineas — The head very large, and the impression faint; reverse, cross bars very irregular — Date 1686.
+
+George II.'s Guineas — Both G's Georgius, and the G in gratia not regular, more like a C than G.— Date 1750. A glaring cast with them, very thick, and seems as if cut.
+
+George II.'s Half guineas — Both the head and reverse rough, and the letters unintelligible — Date 1720, or 1709 by mistake.
+
+George III.'s Guineas — Very broad letters: on the reverse very badly made, and the H wanting before rex, and the dots between the letters, on the reverse side, larger than on good guineas — Date 1766.
+
+George III.'s Guineas, another sort — The head faint, and thick in the middle, and very broad, yet the letters seem cut in two, as a diminished guinea — Date 1771.
+
+George III.'s Half guineas — The harp on the reverse side no cross bars on, but quite plain, the 17 in the date scarce legible — Date 1769.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730316&page=3&article=011&stringtohighlight=ripon+coining
+Leeds Intelligencer
+
+Published Tuesday, 16 March 1773
+
+Leeds, March 16.
+
+...
+
+We hear from York, that at the Assizes there, ..., John Horner, of Ripon, was found quilty of coining; and will ... suffer death.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730323&page=3&article=004&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 23 March 1773
+
+The Assizes ended at York on Saturday night last, when ... John Horner `[found guilty]` for coining, ... `[and is]` condemned; ... 'tis said the Judge would reprieve all but Horner before he left that place. Horber will certainly suffer.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730406&page=3&article=004&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 6 April 1773
+
+Last Saturday John Horner, for coining, ... [was] executed at York.
 
 ```{admonition} TO DO
 :class: dropdown
@@ -997,6 +1914,92 @@ In *Newcastle Courant*, [Saturday, 24 July 1773](https://www.britishnewspaperarc
 *York, July 20.* ... Last week the following persons from the West-riding were committed to the castle, viz. ... Thomas Greenwood, of Wadsworth Bank, charg'd with diminishing guineas: William Buck, of Settle, Anthony Eglin, of Horton in Ribblesdale, and James Hill, of Litton, all charged with uttering counterfeit guineas. And yesterday three men, two of them charged with diminishing and counterfeiting gold coin, and a woman, were committed the above prison.
 
 ```
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730713&page=2&article=002&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 13 July 1773
+
+London, July 8.
+
+...
+
+A Correspondent remarks, that if the late Act for regulating the circulation of the gold coin is strictly adhered to, as some people have already begun to do, the greatest part  of the guineas now current will be stopt; the Act only provides for a reasonable allowance being made for the wear, and it is an established rule in the gold trade, that a guinea will not lose, by fair wear, above 8d. in 100 years, and two thirds of the guineas now current in London, and almost all in the country, want above 1s.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730713&page=3&article=005&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 13 July 1773
+
+LEEDS, July 13.
+
+WE are very sorry to hear, upon good authority, that the current coin of this kingdom, is (in general) so very much diminished or debas'd, that few people will accept it in payment. This stoppage of the circulation of cash, has already had very bad effect upon all kinds of traffick, and is peculiarly oppressive upon shopkeepers and the laborious poor, the former not daring to take such money for the necessaries of life which they sell to the latter, and the latter not able to receive any other kind from their employers, as there is scarce any good money to be met with. This distressing circumstance has induced several very considerable manufacturers in this county and Lancashire, to give their makers notes for their work instead of cash, which they are to pay to the badgers and shopkeepers, till they amount to ten or fifteen pounds, when those notes will be accepted by the drawers, and discharged in London bills, with the allowance of discount.—This expedient is absolutely necessary at present for the sake of the poor, but the neccssity shews the very great distress brought upon the country by a set of desperate villains, who have daringly broke thro' the laws of their country; those laws which are so essential to the very existence of a commercial nation such as ours, for the sake of a little private gain, and to support their own idleness and extravagance. How incumbent then is it upon all the honest members of society, to unite together for the support of credit, and to use their most vigorous endeavours, to bring such attrocious offenders to justice, and that speedily too, before some worse consequences ensue, from the present grievous distresses occasioned by those miscrcants. Knaves will unite together for their preservation— Honest men, surely, ought to do the same for their own necessary defence and security.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730720&page=2&article=002&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 20 July 1773
+
+London, July 15.
+
+...
+
+As the new Act for the currency of Gold Coin does not express what shall be considered wear, it may be no useless piece of information to our readers to acquaint them, that the Bank receives no guineas which weigh less than five penny-weights, three grains. This estimating the real weight of a guinea to be five penny-weights, nine grains, and about nine sixteenths, is an allowance of about 1s. taking the price of gold at the coinage standard, three pounds seventeen shillings and six-pence per ounce.
+
+...
+
+A Writer, treating of the inconveniences arising from the act to prevent the diminishing of the gold coin, mentions the following: "Another inconvenience (says he) is, that all melters of gold will throw into the pot the standard guinea, under pretence of its being light, which they have now what they had not before, security in doing. For how is the fraud to be discovered? The apprentice and journeyman cannot say what they never saw, and if seen, handled not, was a good guinea. This fraud hath been practised by the working silversmiths with success and considerable profit many years with the silver, (one cause of the scarcity of that coin amongst us) and will be a strong inducement from the same s ecurity and emolument to the melters of gold to annihilate the gold coin, so that in the compass of a few years we shall have neither copper, silver, nor gold, pure and standard.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730706&page=2&article=002&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 6 July 1773
+
+... the Royal Assent was given to ...
+
+The Bill to prevent the counterfeiting or diminishing the Gold Coin of this Kingdom.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730720&page=3&article=003&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 20 July 1773
+
+London, July 17.
+
+Friday morning the Smithfield Salesmen were all provided with scales and weights, and refused to take any gold coin lighter than according to the proportion of one shilling in a guinea. This regulation occasioned great delay in bufiness, and many Butchers, not having enough current money about them, were obliged to leave the market without purchasing any cattle.
+
+A Correspondent remarks, that the practice of taking all guineas that do not want more than a shilling, and refusing all that want more than a shilling, is a very unequitable and improper regulation, and repugnant to the sense and spirtt of the late as well as all former Acts for regulating gold coin; for if the deficiency of a shilling be allowed in a new guinea as the reasonable allowance for wear, which the Act provides for, it cannot, with any degree of justice or propriety, be allowed as the reasonable allowance for an old guinea. Our Correspondent, therefore, submits to the Bank and Bankers, whether some such resolutions as the following should not be directly established among themselves, as more consistent with the statutes, and more reasonable in themselves than the present regulation: I. That no gold coin, either foreign or British, shall go current that has the appearance of being diminifhed by art, if it were but four-pence short of weight.— 2. That, as a reasonable allowance for wear which the statute provides for, all guineas of George II. and III. shall be taken that want only one shilling of weight, and all guineas of the Kings prior to George II. shall pass current that want one shilling and six-pence only.— 3. That all guineas of above one shilling and six-pence deficient must be cut and not pass current, though there be no appearance of their being diminished by art, they being deemed an illegal tender, as above the reasonable allowance.— 4. That the half guineas, quarters, and foreign coin, be taken in the same proportional allowance as to weight and time as the guineas.
+
+...
+
+It is with confidence said that the Bank has already cut to the amount of 125,000l. in guineas and half guineas; and, it is thought it will gain above a million by the act for preventing the diminishing of coin.
+
+
+
+THe following shows that racism is entrenched!
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730720&page=1&article=001&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 20 July 1773
+
+
+A Correspondcnt remarks, that the Act Parliament empowering Traders to consign all light guineas to the sheers, in order to be cut in two, ahthorise the old traffic of CLIPPING by Act of Parliament.
+
+If the Act of Parliament had determined that guineas wanting more than one shilling and other pieces in proportion should not pass in payment, the present confusion would have been in a great degree prevented.
+
+It has been said that the late Act for preventing the diminishing of the gold coin, would grrealty injure every tradesman in the kingdom; but that we can prove erroneous, for the makers of gold weights and scales have been so busy ever since the passing of the act, that they have been obliged to work night and day, and cannot procure half hands enough; from which it is supposed that there is not one this profession in London but what will make a fortune. *It is an ill wind that blows nobody profit.*
+
+We are assured that one of the principal causes of making the late Act to prevent the diminishing of the gold coin of this kingdom, arose from a number of Jews having sent over to France and Holland a number of full weight guineas and half guineas, which they procured to be filed there by their confederates, who usualiy filed off from 1s. 6d. to 2s. from the guineas, and from 9d. to 1s. from the half-guineas; the pieces were then sent back, and circulated in this country. And a corroborating proof is that our gold is so filed abroad, is, that it has been generally observed, that foreigners more commonly offer gold short of weight, than our own people.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730622&page=3&article=003&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 22 June 1773
+
+Thursday Lord North moved for leave to bring in a Bill to prevent the diminishing the current coin of the kingdom, and for cutting such light money as shall be paid into his Majesty's Treasury, and estimating the value thereof according to its weight, which was agreed to.
 
 ```{admonition} TO DO
 :class: dropdown
@@ -1082,6 +2085,39 @@ The public being thus left to themselves to determine what is a reasonable allow
 Now, Sir, let suppose, what will very probably be the case in many instances; that a tenant makes a tender of the payment of his rent chiefly in the guineas of Charles and James the Second, and that his landlord refuses to take such light money, what must follow? Will not a law-suit probably be the consequence? For how can Justices of the Peace, as the Act directs, settle such matters between landlord and tenant? Would not the tenant's tender of his rent, in such money, be legal tender? Does this Act, or any other Act now existing, say, it is not? And what may be the case between tenant and landlord, may be the case also in all other tenders of payment.—But though these light guineas of Charles and James the Second are not, by this Act, to be cut, yet, if a Guinea of George the Third's should be deficient in weight only one shilling, or less, it might be cut, because such deficiency could not arise from a reasonable wear of it. From hence it plainly appears, that some of our best and heaviest guineas, may, by this Act, be cut, whilst the worst and lightest may escape. In short, this Act will distress the public in general, be infinitely injurious and detrimental to trades people and shopkeepers, who cannot always spare time to weigh every piece of gold offered to them in payment, nor will they be always able to refuse light money, when they have weighed it, without disobliging, and perhaps losing their customers.
 ```
 
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730727&page=1&article=001&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 27 July 1773
+
+London, July 10.
+
+We are assured from Authority, that the several Receivers of the Public Revenue will have directions to cut and deface all unlawfully diminished Coin (pursuant to the late Act of Parliament) that shall hereafter be tendered to them in payment, and that all Gold Coin tendered to them which shall be under the weight herein after specified, is to be considered by them as Coin unlawfully diminifhed;
+
+Guineas coined prior to the 1st Geo. III. 5dwts. 3gr.  
+Half-guineas during the above period,  2dwts. 13gr.  
+Guineas coined during the reign of his present Majesty, prior to 1t. Jan. 1772  5dwts. 6gr.  
+Half-Guineas during the same period  2dwts. 14gr.  
+Quarter-guineas  1dwts. 7gr.  
+Guineas coined subsequent to the 1st Jan. 1772 5dwts. 8gr.  
+Half-guineas coined subsequent to the 1st Jan. 1772 2dwts. 14gr.
+
+And we are further assured, that for accelerating the construction of fuch diminished Coin, and to accommodate the holders of such as much as possible, the receivers will be empowered to accept all such cut money in payment, at the rate of 3l. 18s. per ounce; and that the Bank of England will purchase all such cut money at the rate aforesaid.
+
+...
+
+The Bankers have been employed for days in separating such guineas as are deficient in weight from those of full value; the former they put in bags, in order to reserve them till the calling in of the mutilated gold coinage takes place.
+
+...
+
+A prosecution is commenced against a tradesman in the city, for defacing a guinea of Charles the Second. It is imagined that the tradesman cannot defend his right of defacing the coin on the authority of an act of Parliament, which dues not mention the time when such powwr be exerted; or, if the act should be allowed to be valid notwithstanding this deficiency, it will be difficult for the defendant to prove that three shillings short of weight is beyond a reasonable wear since the time of Charles the Second.
+
+To prevent our gold and silver coin being melted down, or carried out of the kingdom, a Gentleman proposes the following scheme:— "Let all the gold and silver coin in this kingdom be called in, and a new coinage take place immediately; the guineas should pass for as at present. But their intrinsic value should be no more than 20s. or 20s. 6d, the shillings should have no more than 10d. or 11d. silver in them. This method, in my opinion, would prevent our coin either from being carried out of the kingdom, or melted down in it. The advantage from this new coinage would be very considerable, which should go to the public : the dye of the gold coin should also be somewhat different from the present; round the extremity should be a very narrow circle, about a line width, raised, besides being milled, so that the smallest diminishing would be perceived."
+
+---
+
 TO DO
 
 ```{admonition} TO DO
@@ -1116,6 +2152,50 @@ On Thursday the assizes ended at Warwick, when Mr. James Duckworth, a very emine
 
 ```
 
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730810&page=1&article=001&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 10 August 1773
+
+London, Aug. 3.
+
+In consequence of an order supposed to have been received from the Privy Council, the Bank now separate ail the guineas they take into three divisions: for the first, consisting of the coinage preceding George II. they allow six grains; for the second, being the guineas of George II three grains; for the third, being those of George III only one grain. In other words, their weight must now be under:
+
+All guineas preceding Geo. II. 5dw. 3gr.  
+—— Those of Geo. II. 5dw. 6gr.  
+—— Those of Geo. III. 5dw. 8gr.
+
+Thus the public must be distressed beyond measure, so far as their pride will not permit them to dispense with keeping cash at the Bank. But would every one be, as is high time now he should, the guardian of his own property, and like our brave ancestors of old keep his circulating coin in iron bound chests, neither the Bank nor the Government would dare to insult the people in the manner they have lately done, nor have it in their power to distress trade by introducing regulations which must finally end in the ruin of commerce.
+
+In the year 1695 the current coin of this kingdom was found to be in so bad a state, that it produced distress equal to that we experience at present, which caused much public enquiry to be made into the proper method to be pursued for amendment; by order of the Lords of the Treasury, Mr. Lowndes, their Secretary, delivered them a report of his opinion what measures were proper to be taken in carrying on a new coinage, which he thought would best be effected by *diminishing* the standard; but Mr.Locke publishing his disapprobation of Mr. Lowndes's plan, occasioned it to be dropped, and a new coinage was carried on upon the old standard, at a very great expence to government.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730810&page=2&article=002&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 10 August 1773
+
+London, Aug. 5.
+
+...
+
+The principal reason of the grain rising in the kingdom, is owing to the great stoppage made by the late Act regarding the Coin; for few people send the corn to the out-markets which are to supply London, &c. wherefore a little time will set all things to right again on that head. It is only to be lamented, that an Act had not passed some years ago; for, take away the cause, and the effect ceases : And it has been very common in the country, to sell full weight guineas at ninepence, and a shilling, premium.
+
+...
+
+A wag was saying, that the gold coin act was the best act of parliament that ever was passed for him, for says he, before I could never keep a guinea in my pocket, and now I am troubled to get rid them.
+
+...
+
+In 1732, when the broad pieces of 25s. and their parts were called in, his late Most Excellent Majesty King George the second did, by Warrant under his Sign Manual, authorize the Master of the Mint to pay for the said pieces at the rate of 4l. 1s. the ounce, and to coin the same with all convenient speed into the now current Gold Monies, which was accordingly done to the value of 723,416l. 25s 3d. Gold thus coined consisted chiefly of the *Sceptred* Pieces of James I, the *Laureats* of the same King, and those of his Son and grandson Charles the First and Second, with such as remained of the Common wealth pieces called the Cross and Harp. But several pieces of the *Angel* Gold, which Were worth more by the ounce than the premium allowed, were brought in; these were returned to the Importers by the Gentlemen of the Mint, who had the inspection of them, and who scorned to take any advantage of the ignorance of the people, by availing them, of their mistake.
+
+...
+
+The notices stuck up at the Bank, that all light guineas will be received at the rate of three pounds seventeen shillings and ten-pence half-penny the ounce, have raised the price of gold two shillings per ounce all over London. — To preserve our heavy guineas from the melting pot at home and abroad, government must yet do more; they must raise the price of gold to four pounds, to maintain the proportion which is necessary between gold and silver.
+
+
 https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730810&page=3
 Leeds Intelligencer
 
@@ -1129,6 +2209,26 @@ A Report yet prevails, that the Government are determined to make a thorough enq
 
 A letter from Halifax says, "As a prelude to what the inhabitants in this town and neighbourhood are to expect the approaching winter from the rascals who are now prevented from diminishing the gold coin, they have in the course of eight or ten days past, robbed two or three houses of their poultry, &c. A Gentleman's house of 24 gallons of beer, and all the victuals they could come at; from a hosier, a barrel of beer; and a sheep from a butcher."
 
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730810&page=4&article=026&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 10 August 1773
+
+*Authentic Information respecting the Cold Coin of this Realm.*
+
+The following is an exact copy of the orders issued last week by the Lords of the Treasury to the different Receivers of the Government Revenues throughout the kingdom.
+
+WHEREAS by an Act passed in the last session of parliament, it is declared lawful for any person, to whom any Gold money shall be tendered, any piece whereof shall be diminished, otherwise than by reasonable wearing, to cut, break, and deface such piece; these are therefore to order and direct you to put the said Act in execution, and to cut and deface every piece of gold coin of this realm that shall be tendered to you in payment in the course of your receipt, which shall be deficient in weight otherwise than by reasonable wearing; and as a doubt may rise upon some pieces of coin, whether the same have been unlawfully diminished, or arce only deficient through the fair wear thereof. You are in such case to take it for granted, that every piece of gold coin that is less weight than hereafter specified, has been unlawfully diminished, and accordingly are to deface it; but in every other case, where it manifestly appears that the gold coin offered you in payment, has been unlawfully diminished, you are hereby dircected to cut it, although the weight thereof may exceed the weight specified. And in order to accelerate the destruction of such diminimed gold coin, and to accommodate the holders thereof as far as the circumstances of the case will admit, you are hereby direded, until the 21st day of September next ensuing the date hereof, to accept and take all such cut money in paymentt by the weight thereof, after the rate of Three Pounds Seventeen Shillings and Ten-pence Half-penny per ounce if the owner of such money request the same— And the same shall be received from you again as cash, at the rate aforesaid.
+
+Guineas coined before Geo. III. | 5dwts. 3gr. | i.e. wanting 1s. 0d.  
+Half-guineas | 2dwts. 13gr. | 0s. 6d.  
+Geo. III guineas 5dwts. 6gr. | 0s. 6d.  
+Half-Guineas 2dwts. 14gr. | 0s. 3d.  
+1772 Guineas 5dwts. 8gr. | 0s. 2d.  
+Half-guineas 2dwts. 14gr. | 0s. 0d.
+
+
 ```{admonition} TO DO
 :class: dropdown
 In *Derby Mercury*, [Friday, 13 August 1773](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000189%2F17730813&page=1&article=003&stringtohighlight=robert+pickles).
@@ -1138,6 +2238,121 @@ In *Derby Mercury*, [Friday, 13 August 1773](https://www.britishnewspaperarchive
 On Friday last the Assizes for this County ended at the Crown End, ... Anthony Eglin, ... were all acquitted. ... William Buck, James Hill, Robert Pickles, Edmund Ogden, and Samuel Buck, were all discharged by Proclamation. A Bill of Indictment for High Treason, was found against Thomas Greenwood, but it appeared that two of his material Evidences could not attend, he was ordered to remain in Gail till the next Assizes to take his trial thereon.
 
 ```
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730817&page=1&article=001&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 17 August 1773
+
+As Administration has not yet published any thing in defence of the late Act for preventing the diminishing of the Gold Coin, permit me (says a Correspondent), to answer .an objection almost every where made to it, which is, "that the individual, who took the light Cold when current, and who had no concern in diminishing it, is unjustly compelled to bear the loss; that if all the diminifhed Gold had been called in, and the deficiency supplied out of the national revenues, the burthen would then have been borne more equally." Now I entirely agree with those who are for having public burthens as equal as possible; but give me leave to ask, what would have been the consequenccs of the measure above proposed? Would not those who have already diminished the Coin have had the greatest encouragement to lessen it yet more, when assured, by an Act of the Legislature, of receiving the original value of it at the Exchequer? Would not numbers, who never entertained a thought of the kind before, have been tempted to practice so easy a method of acquiring wealth, and would not this have caused the burthen to be more severely felt than it now is? The utmost that human wisdom can effect often only to choose the least of two evils; and would the discontented, if, in the present instance, this has not been done?
+
+
+
+The lightness of coin offers an interesting defence
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730817&page=4&article=008&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 17 August 1773
+
+To the PRINTER, &c.
+
+SIR,
+
+IF a man, by the law of England, steals the value of 40s. or above, out of a dwelling houfe, though such house is not broke, nor entered in the night, nor any person inhabiting the same, yet he shall die.
+
+A man was taken in this manner, that is, with the booty stolen on him, which was two guineas, and being carried before a Justice of Peace, and charged with the robbery, pleaded in his defence, that the money stolen did not amount in value to the sum of 40s. and in order convince the Justice of the reality of this assertion, produced his scales and weights, and desired the money in question might be weighed, but the Justice rejected the plea, observing that he was not satisfied that the prisoner's scales and weights were legal ones; and the prisoner was therefore committed for the purpose of taking his trial, which he soon after accordingly did at the Old Bailey, where the prisoner and his council once more attempted the like defence, but here also the unhappy prisoner again failed in his sanguine hopes of acquittal; for though his jury seemed to be inclined to allow the defence, yet, alas! the Judge in summing up the evidence in his charge to the jury, told them that they could not in point of law consider money as they might other goods, for the former are always estimated in the eye of the law to the intrinsic value for which they were coined, from their bearing the royal stamp, but as to the latter, though the prisoner had robbed an house of 20,000 pounds worth of furniture, plate, china, glass, &c. they might, if they thought proper, have found the prisoner guilty of having stolen furniture, &c. under the value of forty shillings; to that if a man steals two guineas, which he cannot make 40s. of, he will be hanged, though he must be indicted for stealing the value of 40s. This is one the instances, which I presume occasioned that eminent antiquary, Sir Henry Spelmar, to be so extremely severe in his censure of the law of England in respect to larceny, for he hath left the following observation, on this branch of our law:
+
+"That every thing rose in value except the life of man, and that that grew cheaper and cheaper every day."
+
+A LAWYER
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730824&page=2&article=002&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 24 August 1773
+
+London, Aug. 19.
+
+Since the establishment of Government securities, and the consequent increase of stockjobbing, our whole system of rule has been quite altered; the power of the Crown has been enlarged, and long strides made to despotism. People submit to every imposition of a Minister, who has their fortunes in his hands; they are afraid to resist an act of power, though never so oppressive, lest they should lessed the strength of their own securities in the public funds.
+
+A corrupt and tricking administration lays hold of every public distress to advance their own immediate interest. Common sense can easily point out a just and equitable method of redressing the mischiefs arising from the clipping, &c. of the gold coin. We would ask who receive the greatest advantages from the great circulation of coin in this kingdom? The Bank and Bankers! What a prodigious number of Bank notes have never, nor ever will be, brought to account? How many have been lost at Sea? How many perished in the flames? How many destroyed by various accidents? Some carefully hidden by avaricious or melancholy people, and will never see the light &c. &c. &c.
+
+It plainly from this that the Bank of England ought to have contributed greatly to the redressing this grievance arising from the gold coin. Those who gain so hugely ought to submit to some loss, and to cure an evil which arises from their own traffic.
+
+It is possible, notwithstanding that in a very short time the quantity of ready specie will be greatly reduced, and a circulation of forty shilling and five pound notes to remedy that inconvenience be introduced; this will render us still more dependent upon Government, and promote that plan of submission to Power which was projected about thirteen years ago, and has been daily carrying into execution ever since.
+
+A Correspondent says, the specie of this country is about fifteen millions, and one third of the gold coin is found deficient two shillings in a guniea upon an average; so that five hundred thousand pounds is levied upon the people without answering any public benefit, and is levied too by the most oppressive means, and like most other taxes, fall heaviest upon the industrious poor, and yet the friends of the Minister are continually boasting of their master's economy, and his backwardness in loading the people with taxes.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730907&page=3&article=006&stringtohighlight=coin
+
+Leeds Intelligencer
+
+Published Tuesday, 7 September 1773
+
+LEEDS, September 7.
+
+PRIVATE letters from London are received both at Liverpool and Chester, which mention,that the bankers have come to a resolution to take all old guineas, such as coined in the reigns of Charles II. James II. and William III. that don't want above eighteenpence, and do not appear to have been clipped or otherwise diminished; which is no more than the intent and meaning of ihe act, viz. allowing a *reasonable wear*.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730914&page=3&article=002&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 14 September 1773
+
+Londo, Sept. 11.
+
+...
+
+In the course of last week upwards of 300,000l worth of light gold coin was brought to the Bank.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17731012&page=4&article=008&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 12 October 1773
+
+To the PRINTER, &c.
+
+A GREAT deal has been written on the late Act for regulating the Coin. It is a great pity that people will take upon them to pronounce magisterially, and that in public too, upon matters that they do not at all understand. If these writers could be aware how much they have exposed themselves the many absurdities they have said and the many schemes they have proposed which are absolutely impracticable, they would (if they were capable of it) be ashamed of themfelves.
+
+The Act in itself is a wise and necessary law, and fitted for the present circumstances; I do not see how it could well be framed better to answer the good purposes intended by it, except the appointing places throughout the kingdom for receiving light gold coin at the Mint price, even so low as for a single guine; because it is certainly the duty of all Governors to consult the well-being of the poor or lower sort of people : As the case is now, a poor man who has a guinea that is too light (perhaps all the money he has) is obliged to sell it for what he can get to a Silversmith, which is in general little enough; thus the burden of the loss by light coin falls heaviest on the Poor, who really have not the value of their gold; the bullion-office that is open for any sum not under fifty guineas is of little or no advantage, for that price the Mint would naturally give which they offer, and I suppose the Refiners for a less sum. It would have cost but little to have kept a Clerk, for twelvemonth at least, in the Bullion-Office, to take in any light money at Mint price, even so low as half a guinea, and the relief to the Public, chiefly to the poorer sort, would have been great. This was an object worth attending to; I have known some Poor to suffer grievously for want of this.—So much for this Act, otherwise a good one.
+
+But, Sir, this act is only a present barrier against filing, coining, &e. People will soon again leave off weighing, as they have done before; another method must be thought on to prevent these evils in future: and what I have to propose is neither absurd nor impracticable, for it has long been practised in a neighbouring kingdom, from whence we are always ready to take any sort of fopperies, but from whence we are very backward to take any of their many wise regulations.
+
+In France no money passes current but that of the reigning King; consequently at every new reign all the money is brought in as bullion, and new money issued; little opportunity is thereby given for filing, coining, &c. for new money is not, in gold or filver, so easily defaced or counterfeited as old is; and therefore all our base shillings are counterfeited upon old. I could give many reasons to make this more evident; but I shall only say the thing is so secured in France, that they can and do venture and practice the payment large of large sums by weight. If we adopted this custom here, the Public would lose nothing at the new coinage, because the old coin would be received by weight at the Mint price; and private people, when the custom was once established, would lose little, because the coin in the required time would generally wear but little.
+
+Now when a new is coinage making, it certainly would be proper and right to consult convenience and advantage. For the payment of large sums it would be very convenient that a considerable quantity of five-guinea and two-guinea pieces were coined : and it would be a considerable advantage to all retail trade, or the common intercourse among us, which is a very mportant object, that a large number of seven shlling pieces, or thirds of a guinea were coined. The quarter guinea makes a fraction in Ireland, which is troublesome; this would not. Silver crowns and half crowns are convenient, but I do not know what to say to the present price of silver, as has now so long been above Mint price. I ahall therefore add no more.
+
+I am, SIR, Your very humble Servant, A. B.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17731026&page=2&article=002&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 26 October 1773
+
+Previous to the calling in of the silver coin, it is asserted that a large quantity of five-and-threepenny, seven shilling pieces, and half-guineas, will be coined, to prevent those difficulties which trade would lie under in giving change, as it is supposed that two-thirds at least of the silver coin now current is light and base.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17731207&page=4&article=019&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 7 December 1773
+
+*To the PRINTER.*
+
+SIR,
+
+THE following was about two years ago sent to a Ministerial Person, but no notice having been taken of it, it is now submitted to the Public.
+
+A pound troy of standard silver is at present coined into 62 shillings: but a pound of bullion, of equal fineness, will cost 66 shillings nearly, the difference being one-fifteenth and a half, or about 6 per cent. So that a coinage of silver at the present rate, seems to be only the furnishing cheaper materials for the crucible, and temptation for Jews and other dealers to export our coin. In Holland, for instance, our crown pieces, of full weight, yield about the same profit upon exportation, as when melted at home.
+
+It would therefore seem necessary that the value of bullion and of current silver be at *par*; which might be effected by coining the pound troy into 66 shillings; keeping to the same standard; for then a balance might be paid in bullion or coin indifferently. If indeed a Silversmith, or Merchant, wanted to purchase a quantity of bullion, he would have to pay something more, it being then considered as an article of commerce; but the great evil, the temptation to melt or export, would be taken away; and an advanced price of bullion to be manufactured, could have only the good effect of a tax upon luxury, or of encouraging the importation of as much of the precious metals as can be procured, in exchange for commodities.
+
+A pound of gold is valued at 47l. 19s. 6d.. If therefore this gold is paid for in coined silver, at3l. 2s. the pound in silver, we give 15 3-10ths of a pound of silver for the same weight of gold. But this is too much : for let the pound of gold be coined, as usual, into 44 1-half guineas, at 21s. each, and it will produce but 40l. 14s. 6d. So that in this purchase there is a loss of 25s. But if instead of 44 1-half guineas, there are coined 45, the loss will be only about 3s. 5d. nearly 1 10th of 3 1-half per cent, which, for the conveniency of having gold instead of silber, may well be allowed.
+
+The proportion of our fpecie is likewise inconvenient. If I am to pay 3s. out of a guinea, I must have 1Bs. returned me, which in the present scarcity of silver may be troublesome.
+
+But if our pieces were in a triple progression 1d. 3d. (in silver or bullion) 9d. in silver; then 1s. and 3s. in silver, 9s. and 27s. in gold; any sum might be paid in the smallest number of pieces. The gold coins might indeed go on to pieces of 4l. 1s., 12l. 3s. &c. But it is better to stop at 27s. as furnishing a narrow field for rogues to their exercise their art, and those species being sufficient for the largest sum as well as the smallest. In our copper coins, there is an useless waste of metal.
 
 ```{admonition} TO DO
 :class: dropdown
@@ -1149,6 +2364,48 @@ OnFriday the 17th instant, one William Sunderland, of Bradford, in this county, 
 
 ```
 
+Another perfect Christmas present
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17731207&page=1&article=008&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 7 December 1773
+
+FOR weighing GOLD COIN,
+
+and to prevent the ill Consequences attending the Use of imperfect Weights, and false Balances, at this Time imposed on the Public in all Parts of the Kingdom,
+
+SCALES and WEIGHTS for Gold Coin,
+
+Warranted of the True Standard,
+
+Are made in the most exact and accurate Manner,
+
+By CHARLES SOMMERS,
+
+*No. 1 Walbrook, near the Mansion House,LONDON.*
+
+Where all Sorts of SCALES, WEIGHTS, WRIGHTS, and STEEL-YARDS are made and sold on the most reasonable Terms, and all Orders forwarded with the greatest Punctuality and Dispatch.
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17731221&page=1&article=001&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 21 December 1773
+
+London, Nov. 14.
+
+...
+
+A new species of counterfeit shillings are now in circulation; they appear like those coined by William III. having a faint impression of the head, and the reverse entirely plain : they are made of a metal supposed to be a composition of tin ore and white copper: which very nearly resembles silver in every respect except being rather brighter and extremely brittle.
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17731228&page=3&article=005&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 28 December 1773
+
+LEEDS December 28.
+
+On Friday the 17th instant, one William Sunderland, of Bradford, in this county, was committed to the House of Correction at Wakefield, by Colonel Wickham, for uttering counterfeit silver coin. On his examination before the Colonel, he said that he received the silver from one Thomas Clayton, Turvin, near Halifax, who was the same day apprehended, when 16 counterfeit shillings were found upon him. A mittimus was thereupon made out for his commitment to York Castle, but on Monday night he found means to make his escape from the bailiff with his irons on, and has not since been heard. This Clayton, of Turvin, was one of those ralcals so often advertised in the papers some years ago, charged with counterfeiting and diminishing the gold coin of this realm.
 
 ### 1774
 
@@ -1342,6 +2599,24 @@ In *Oxford Journal*, [Saturday, 13 August 1774](https://www.britishnewspaperarch
 
 ```
 
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730803&page=4&article=006&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 3 August 1773
+
+To the PRINTER, &c.
+
+SIR,
+
+WERE there any new proofs wanting to shew that the ill-grounded clamours of a part of the people, and rhe wretched efforts of those who promise to derive to themselves particular advantages, by promoting an indiscriminate disapprobation of every measure of administration, right wrong, were the effects of nothing but ignorance heated faction; a stronger instance need not be adduced than the silly and unjustifiable censures heaped upon the Minister, respecting the act lately passed for remedying, or at least arresting, the encreasing evils arising from the iminshing and clipping the gold coin current in this country.
+
+To shew that those evils called aloud for redress, and were likely to grow into the first magnitude, it will be necessary to state a few facts not generally known, and from which, it may well be presumed, they principally originate.
+
+The greatest part, nay almost the whole of our gold comes from Portugal, and is brought from Falmouth to the Bank, where it is delivered out to those to whom it is consigned, on paying a premium for carriage, freight, and insurance. It is then taken home to the Merchants houses and weighed, and such pieces as will bring more than 1l. 16s. and so in proportion, as bullion, are either returned and sold to the Bank, or disposed of to Brokers at market price; which, on an average, produce a profit more than three per cent, to the owners or remitters. The remainder under the standard weight, being on an average about ten in a hundred, are paid away by tale, and consequently enter into circulation. Those usually want from three-pence to half a crown, but seldom more. What further operations they undergo the *Cognosunti* at this side of the water, I will not pretend to say; but from my own knowlege do venture to affirm this to be one grand source of our light six and thirties, &c. Another cause of the deficiency of the gold coin in general is, the exchange to Holland being constantly against us; of which the opulent Jews are well aware, and carry on accordingly a very profitable traffic to that country, by this means, both in respect to our new coined heavy guineas, and such part of the bullion as does not make its way to the Tower through the medium of the Bank. I shall not advert to other obvious causes, scarcely unknown any one, the frequent executions being sufficiently proof, that numbers of people live entirely by diminishing and clipping the current coin. This, however, I contend for, that the causes assigned in the foregoing part of this letter, the necessary wear on the old guineas, the premium of two and a half per cent, paid on the new ones at French and Flandrican Mints, and the *industry* of the Dutch, German, and Polish Jews, operate in a proportion of at least ten to one to any other whatever, in producing the evils the present act was intended to put a stop to.
+
+ the above, then, be a true and faithful ftate of the affair, what more effectual meafures could the Minister have adopted in fo preffing an exigency? Edmund will hardly fay, that his tnicht, if he pleased, have transferred the course of Exchange for all Europe from to Loudon. To attempt to fix a general price on gold bullion, would be, possible, more romantic ; neither could he have prohibited the importation it from Portugal, un- Icfs he meant to a paper, instead of a gold currency throughout the nation. O ! but replies every politician, his Lordship could have called in a!l the light guineas, and have the Crown by a tax on the people, to make good the deficiency. That is, in other words, give notice to every domeftic and foreign villain, concerned in this tramc, whether in the neighbourhood Halifax Hamburgh, or Dantzic, to immediately apply (with all possible diligence) to his former vocation, that he may be enabled to rob the English nation at the rate of ten, twenty per cent, and that in proportion to his dexterity and means property.—And to what purpose?—To lay a foundation for a return of the like evils in a few years, and that at a very enormous immediate expence to this country, already loaded with taxes every kind.
+
+*An Old Merchant.*
 
 ```{admonition} TO DO
 :class: dropdown
@@ -1502,6 +2777,14 @@ LEEDS, April 18.
 ON Saturday last, Matthew Normington, William Bean, and John Vicars, were executed at York, pursuant to their sentence.— They all confessed the crimes for which they suffered, and died true penitents.—Normington's body was hung in chains yesterday morning, near his accomplice, Robert Tommis, at Halifax.
 ```
 
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17730504&page=3&article=004&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 4 May 1773
+
+One Schofield, of Rochdale, was sent to Lancaster Castle last week, for having tools for clipping coin found in his possession.
+
+
 ```{admonition} TO DO
 :class: dropdown
 In *Oxford Journal*, [Saturday, 14 May 1774](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000073%2F17740514&page=1&article=001&stringtohighlight=king+david+coiner).
@@ -1540,6 +2823,14 @@ Most of the fore-mentioned Gentlemen got into conversation on the fluctuation of
 ```
 
 
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17731116&page=1&article=001&stringtohighlight=coin
+Leeds Intelligencer
+
+Published Tuesday, 16 November 1773
+
+The new act for regulating our coin is not attended with the wished for advantage, for though the act may in some measure put a stop for a time to the diminution the coin, the Birmingham Artists have already issued guineas of full weight, which are worth no more than eighteen shillings.
+
+It is very certain that the silver coinage will soon be called in; and the method in which it is proposed to be done will not be less embarrassing to the public than that in which the bad gold was suppressed.
 
 ```{admonition} TO DO
 :class: dropdown

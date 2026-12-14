@@ -87,6 +87,16 @@ Mr. White: Our ancestors need to have a practice of applying summary justice in 
 
 ---
 
+THe following actually a bit of false news? eg  https://statutes.org.uk/site/the-act-to-protect-men-from-false-adornments/  So American psyops against Britain
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000295%2F18611025&page=4&article=039&stringtohighlight=coiner+rochdale+1770
+
+Dundee Advertiser
+
+Published Friday, 25 October 1861
+
+*Is the Law Repealed?* — A law against obtaining husbands under false pretences, passed by the English Parliament in 1770, enacts– "That all women, of whatever age, rank, profession, degree – whether virgins, maids, or widows – who shall impose upon, seduce, and betray into matrimony any of his Majesty's male subjects, by virtue of scents, paints, cosmetic washes, artificial teeth, false hair, Spanish wool, iron, iron stays, bolstered hips, or high-heeled shoes, shall incur the penalty of the law now in force against witchcraft and the like misdemeanours, and the marriage under such circumstances, upon conviction of the offending party, shall be null and void." 
+
+---
 E.P. Thompson chapter in Commons, stopped doing a talk because of feminist backlash TO DO need my own interpretation, stance, TO DO
 
 ## *Wife selling* as referenced in N & Q, 1850-1908
@@ -266,6 +276,9 @@ C. C.
 TO DO
 
 folk song / songs
+
+
+
 
 
 
