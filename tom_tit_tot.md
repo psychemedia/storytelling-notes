@@ -1960,7 +1960,7 @@ t Ancient S<'cirtfj, p. 79. % Folklore JUcard, iv. 80.
 
 § Vol. ii. p. 83. And see CUlaway's Sklct, p. 3, n.
 
-quick destracUoa follows. I was only yesterdAji" she will tell you, talking alioQt the years we had had that china senpioe, and now it is smashed to atoms V*
+quick destracUoa follows. I was only yesterday," she will tell you, talking about the years we had had that china senpioe, and now it is smashed to atoms V*
 
 2. The reluctance to utter names extends to those of the living in descending scale according to rank. For example, in China, the ming or project name of the reigning emperor is sacred, and must bo f^pclt dilVorently during his lifetime.* Although given in the prayer offered at the imperial worship of ancestors, it is not permitted to be written or pronounced by any subject. The Tabitians display like superstitions reverence by a custom termed Te pi. "They cease to employ in common language those words which form a part or the whole of the sovereign's name or that of one of his near relatives, and inreht new terms to nu^'ply their place/'f In Siam, Bumiab, and other eastern countries, the like substitniion of epithet for the royal name prevails, and "in IVJyncsia the prohibition to mention chiefs' names has even impressed itself deeply in the language of the ij*lands."J
 

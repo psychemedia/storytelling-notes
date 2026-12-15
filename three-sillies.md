@@ -457,7 +457,7 @@ NOT A PIN TO CHOOSE BETWEEN THEM.
 
 ^NCE on a time there was a man, and he had a wife.
 
-Now this couple wanted to sow their fields, hut they had neither seed-corn nor money to buy it with. But they had a cow, and the man was to drive it into town and sell it, t« get money to buy com for seed. But when it came to the pinch, the wife dared not let her husband start for fear he should spend the money in drink, bo she set off herself with the cow, and took besides a hen with her.
+Now this couple wanted to sow their fields, hut they had neither seed-corn nor money to buy it with. But they had a cow, and the man was to drive it into town and sell it, t« get money to buy corn for seed. But when it came to the pinch, the wife dared not let her husband start for fear he should spend the money in drink, bo she set off herself with the cow, and took besides a hen with her.
 
 Close by the town she met a butcher, who asked, —
 

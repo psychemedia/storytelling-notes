@@ -1101,7 +1101,7 @@ He's on to fair Dundee.
 "Come here, come here, my little foot-page,  
 This gold I will give to thee,  
 If ye will keep thir secrets close  
-'Tween young MusRrave and me.
+'Tween young Musgrave and me.
 
 "But here I have a little penknife,  
 Hangs low down by my gare;  
@@ -1432,12 +1432,12 @@ Musgrave is a common Westmoreland name. It occurs not unfrequently in Border bal
 
 This is certainly one of the most effective ballads in our language.
 
-Lord Barnard is told thatlltUe Hoagrave iB deeping with his wife.
+Lord Barnard is told that little Musgrave is sleeping with his wife.
 
-* "ffor this same night att [Bucklesfeildbeny] 2 litle Musgreue is in bed with thy wife.*'
+* "ffor this same night att [Bucklesfeildbeny] 2 litle Musgrave is in bed with thy wife.*'
 
 "K it be trew, thou Htle foote page,  
-this tale thou hast told to mee, then all my lands in Bucklefeildbcrry 6 Be freely giue to thee :
+this tale thou hast told to mee, then all my lands in Bucklefeildberry 6 Be freely giue to thee :
 
 [p-eeuo
 
@@ -1465,9 +1465,11 @@ As bright as the summer sun,
 And then bethought this little Musgrave,  
 "This ladys heart have I woonn."
 
-Quoth she, "I have loved thee, little Musgrave, Full long and many a day ; '*
+Quoth she, "I have loved thee, little Musgrave,  
+Full long and many a day; '*
 
-"So have I loved you, fair lady, Yet never word durst I say."
+"So have I loved you, fair lady,  
+Yet never word durst I say."
 
 "I have a bower at Buckelsfordbeiy,  
 Full daintyly it is geight;  
@@ -1501,23 +1503,23 @@ LORD BARNABD AMD THE LITTLE MUSGRAYE.
 121
 
 "But if this be a lye, thou litle foot page,  
-this tale thou hast told to mee, then on the highest tree in Bucklesfeild-beny 10 all hanged that thou shaJt bee."
+this tale thou hast told to mee, then on the highest tree in Bucklesfeild-beny 10 all hanged that thou shalt bee."
 
 Saies, "vpp & rise, my merrymen all,  
 & saddle me my good steede, for I must ride to Bucklesfeildberry ; 14 god wott I had neuer more need! "
 
 He bids hia men "Up and to
 
-BackleefeildImry."
+Buckleefieldbury."
 
 But some they whistled, and some th6 sunge,  
 & some they thus cold say, "when euer as Jjord Bametts home blowes, IS away, Musg^rue, away! "
 
 "Mie thinkes I heare the throstlecocke,  
 me thinkes I heare the lay.  
-Me thinkes I heare Lord Barnetts home, 22 away, Musgreue, away!"
+Me thinkes I heare Lord Barnetts home, 22 away, Musgrave, away!"
 
-"But lie still, lie still, litle Musgreue,  
+"But lie still, lie still, litle Musgrave,  
 & huddle me from the cold, for it is but some sheaperds boy 26 is whistling sheepe ore the Mold.
 
 ^' Is not thy hauke vpon a pearch, thy horsse eating come & hay, & thou, a gay lady in thine armes, 30 & yett thou wold goe awaie '! "
