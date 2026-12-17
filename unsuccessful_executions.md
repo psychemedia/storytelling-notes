@@ -70,11 +70,11 @@ the knot of tll£ h3.1tcr .1- f*r .f_ >
 
 Whilst the Physicians were thus busie in recovering her to life, the Uhder-sheriffe was solliciting the Governour and the rest withe Justices of Peace for the obtaining her Reprieve, that in case she ^ould for Aat present be recovered fully to life, shee might not be had backe £ln to Execution. Whereupon those worthy gentlemen, considering what had happened, weighing all Circumstances, they re® tly apprehended the hand of God in her preservation, and being ^il ing i Lher to co-operate with divine providence in saving overflrain Justice by condemning her to double shame and fuferings,
 
-(huVthem again, and being call'd upon to try whether could hear or speak, there appeared no sign that fhe could do either. Soon after, theTmade tryal again : bidding her, if she understood them, to move her hand, or open her eies. Whereupon ftie obfeurely opened her
+(huVthem again, and being call'd upon to try whether could hear or speak, there appeared no sign that fhe could do either. Soon after, she made tryal again : bidding her, if she understood them, to move her hand, or open her eies. Whereupon she obscurely opened her
 
 (4)
 
-€ycs. The Physiatis fearing leaft her face might fwell mare & more aiid aFcavercomeuponher, by reason of the former fti location' took from her right arrae about nine oimees more of blood , and then ordered her a Julep^apd other cordiall things to be adminiftred upon occafion^ and (o left her for that night : and about two houres after ftie began to (peake many words intelligible.
+eyes. The Physiatis fearing leaft her face might swell mare & more aiid aFcavercomeuponher, by reason of the former fti location' took from her right arrae about nine oimees more of blood , and then ordered her a Julep^apd other cordiall things to be adminiftred upon occasion^ and (o left her for that night : and about two houres after ftie began to speake many words intelligible.
 
 On Sunday the 15 about 8 in the morning they rccnrn'd, and found her much amended, being able to answer to any question propounded unto her. Shee then complained of her throat , ( but not much of any other part) whereunto they ordered a Cataplafinc to be applyed: then (he complaining of drought , a Julep was offered herj which she first took with difficultyj and at last refus'd : warm bcerc being given her, she difrelifhed it, but of cold she drank and
 
@@ -98,15 +98,15 @@ that had been done unto her : and that (he knew not when her fet-
 
 u Pfalmc i
 
-had bm lung, or that (he said any thing there ; notwichftandine those ,
+had bm lung, or that (he said any thing there ; notwithstandine those ,
 
 ^ that
 
 (<!)
 
-Aat were present do teftify that flic spake very fcnfibly ; oneiy ahoat a fortnight after , she seemed to remember something of a fellow wrapt up in a blaket, which indeed was the habit of her executioner.
+Aat were present do testify that she spake very frocnfibly ; oneiy about a fortnight after, she seemed to remember something of a fellow wrapt up in a blanket, which indeed was the habit of her executioner.
 
-It is obfemblealfoj that when shee came to her selfe againe, she fell into the like speeches as shee had used in prison before the execution : seemiig there to go on where she had so long time left off; like to a Clock whose weights had been taken off a while, and afterwards hung on againe.
+It is obfemblealfoj that when shee came to her self againe, she fell into the like speeches as shee had used in prison before the execution : seeming there to go on where she had so long time left off; like to a Clock whose weights had been taken off a while, and afterwards hung on againe.
 
 That night she was fomented about the (ides and other contused places, her neck being very sore, especially on the right side, where it was all black, and began to blister; there appeared also diverse ^ots of setled bloud on her right cheek.
 
@@ -118,15 +118,15 @@ fame lide : which by degrees Waxed yellow, and in foure or five daies^^ vanished
 
 By this time, the care of the Physitians was well over. The pained in her breast and Pde when she drew in her breath, as also the ineejuality of her pusfe (which caused a fufpirion of a contusion and extravafated bloud fpiJt on the Lungs J) being now- fully ccafcd. The deadnesse of her tongue and sorenesse of her neck quite gone.. Ther
 
-emanned oncly a giddinesse in her head when she walked or Uirred her body, which in a'fliorttime likewife left her. And now being able to walk about the town, eat, drink, and deep as wel as before this accident had befallen her^fhe had liberty to repair(and is fince gonej unto her friends in the Country; taking away with her the Coffin wherein ffie lay, as a Trophey otthis her wonderful prelervation.
+emanned oncly a giddinesse in her head when she walked or Uirred her body, which in a'fliorttime likewise left her. And now being able to walk about the town, eat, drink, and deep as wel as before this accident had befallen her^fhe had liberty to repair(and is since gone unto her friends in the Country; taking away with her the Coffin wherein ffie lay, as a Trophey otthis her wonderful prelervation.
 
 Thus, within the space of a Moneth, was shee wholly recovered : and in the same Room where her Body was to have b^en dilTe^d for the satisfaction of a few, she became a greater wonder, being reviv'd to the IktisfaRion of multitudes that flocked thither daily to see her.
 
-One thing more I had almost forgotten ; that when the numbers of people still pressing into the houffi began to be too impetuous, and the Physicians had obtained of the Governour to have a Guard plac'd at the door ; yet becaule those of the better Ibrt could not altogether be denied admission, they thought it a (ealbnable opportunity^ for the maid's behalf e, to invite them either to exercile their Charity, or at leaft to pay for their Ciiriofity. And therefore (themselve> flrft leading the way) they commended it to those that came in, to give every one what they pleas'd, her Father being there ready to receive it. After a few daie^ the Governor (^a Gentleman as much to be belov'd for his Courtefle, as hee is honour'd for his Prudence) coming himselfe to see her, did not oneJy contribute to her in a liberal manner, but allb improved his charity with many pertinent and wholsom instructions. By this meanes there was gathered for her to the summe of many pounds : whereby not onely the Apothecaries Bill, and other necessaries for hef' Dyet andlodging were discharged, but fome overplus remained towards the fuing out of her Pardon.
+One thing more I had almost forgotten; that when the numbers of people still pressing into the house began to be too impetuous, and the Physicians had obtained of the Governour to have a Guard plac'd at the door; yet because those of the better Ibrt could not altogether be denied admission, they thought it a reasonable opportunity for the maid's behalf e, to invite them either to exercile their Charity, or at leaft to pay for their Ciiriofity. And therefore (themselves first leading the way) they commended it to those that came in, to give every one what they pleas'd, her Father being there ready to receive it. After a few daie^ the Governor (^a Gentleman as much to be belov'd for his Courtefle, as hee is honour'd for his Prudence) coming himselfe to see her, did not oneJy contribute to her in a liberal manner, but allb improved his charity with many pertinent and wholsom instructions. By this meanes there was gathered for her to the summe of many pounds : whereby not onely the Apothecaries Bill, and other necessaries for hef' Dyet andlodging were discharged, but fome overplus remained towards the fuing out of her Pardon.
 
 And now, having done with the Sufferings, and the Cure, it will not be amifle to look back, and take a Reveiw of the Canle of them, as matter of faR for which she suffered : which fas I have said) was the supposed murther of her own Infant
 
-There are two things, very confiderable, alled^ed on her behalfe, and that may seem to deer her Innocence as to that businesse.
+There are two things, very considerable, alled^ed on her behalfe, and that may seem to deer her Innocence as to that businesse.
 
 The first is, that the Childe was abortive or stilborn, and consequently not capable of being murthered. The other,that shee did not certainly know that shee was with childe,and that it fell from her unawares as shee was in the house of office.
 
@@ -142,11 +142,11 @@ jeft unto. ^ r rr J
 
 There is yet one thing more which hath been taken notice of by some, to the Maid's defence ; That her Grand Prosecutor Sir Tfoofnof Read died within three daies after her Execution; even almost as soon as the probability of her reviving could be well confirmed to him. But because hee was an old man, and such Events are not too rashly to be commented on, I shall not make use of that observation.
 
-It may perhaps be expelled by fomc ^ and kis pity I can give them no better satisfaction ) that I should here relate some story flike .those of Orpheus or Mneoi in the Poets) of what fine viilons this maid law in the other world ; whajt coelestial musick, or hellilbbowling she heard what spirits shee conversed with; and what Revelations she brought back with her, concerning the Present Times, or the Events of things tocomr. But for such matters the Ballad -makers nmft rest contented; since hee("as you have heard) was so far from
+It may perhaps be expelled by some ^ and his pity I can give them no better satisfaction ) that I should here relate some story flike .those of Orpheus or Mneoi in the Poets) of what fine viilons this maid law in the other world ; whajt coelestial musick, or hellilbbowling she heard what spirits shee conversed with; and what Revelations she brought back with her, concerning the Present Times, or the Events of things tocomr. But for such matters the Ballad-makers nmft rest contented; since hee("as you have heard) was so far from
 
 
 
 knowing any thing whilst shee was dead, that shee remembered not what had happened to her even when shee was yet alive. Her spirits, at that time, being either so fixed or benummed with fear, as not to admit of any new Impressions, or otherwise so turbulent and unquiet, as presently to discompose and obliterate them. As we often see it fares with men that are buzz'd in the head with drink;, or transported with madnesse, who, though they seem sensible enough of every present object that moves them, yet after they recover can own but little of what they did or said beiore.
 
-Having Here done with the Story, I cannot but reflect upon the generous attempt of those Gentlemen that freely undertook, and have so happily performed the Cure. That whilst they missed the opportunity of improving their knowdedge in the dissection of a Dead body, they advanced their same by restoring to the world a Living one; who now (deservedly) accounts it her happinesse to have fallen into such courteous and skilfull hands: not only for their successefull endeavours used in her Recovery, but for being a means to vindicate her from that foul stain of Murder, which in most mens judgments (and, perhaps, Heaven it selfe also bearing witnesse) was so harshly charged upon her.
+Having Here done with the Story, I cannot but reflect upon the generous attempt of those Gentlemen that freely undertook, and have so happily performed the Cure. That whilst they missed the opportunity of improving their knowledge in the dissection of a Dead body, they advanced their same by restoring to the world a Living one; who now (deservedly) accounts it her happinesse to have fallen into such courteous and skilfull hands: not only for their successefull endeavours used in her Recovery, but for being a means to vindicate her from that foul stain of Murder, which in most mens judgments (and, perhaps, Heaven it selfe also bearing witnesse) was so harshly charged upon her.
 

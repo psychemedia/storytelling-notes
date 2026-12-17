@@ -86,7 +86,7 @@ It makes my heart full for! and many doth It ruc-
 
 "Tis of a gallant Noble Squire, winch wany know foll well,
 
-An honeſt Man 1 witneſs can, ii I the truth may tell -
+An honeſt Man I witneſs can, ii I the truth may tell -
 
 His name is SIr J0-# Ba ley-Ccr7, which makes both Ale and Bread,
 

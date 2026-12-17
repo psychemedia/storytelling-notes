@@ -1586,7 +1586,7 @@ I have killed a naked man.
 "I hare two swords in one scabberd,  
 Full deere they cost my purse;  
 
-And thou sbalt have the best of them,  
+And thou shalt have the best of them,  
 And I will have the worse."
 
 The first stroke that little Musgrare stroke,  

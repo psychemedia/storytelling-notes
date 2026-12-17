@@ -138,7 +138,7 @@ Yes! it was he. So the wife asked how things had gone with him in town?
 
 "Thank you! thank you! with all my heart," cried his wife; "what should I do with a sheep? I have no spinning-wheel, nor carding-comb, nor should I care to worry myself with cutting, and shaping, and sewing clothes. We can buy clothes now, as we have always done; and now I shall have roast goose, which I have longed for so often; and, besides, down to stuff my little pillow with. Run out, child, and put up the goose."
 
-"Ah!" said Gudbrand, "but I haven't the goose either; for when I had gone a bit farther 1 swopped it away for a cock."
+"Ah!" said Gudbrand, "but I haven't the goose either; for when I had gone a bit farther I swopped it away for a cock."
 
 "Dear me!" cried his wife, "how you think of everything! just as I should have done myself. A cock I think of that! why it's as good as an eight-day clock, for every morning the cock crows at four o'clock, and we shall be able to stir our stumps in good time. What should we do with a goose? I don't know how to cook it; and as for my pillow, I can stuff it with cotton-grass. Run out, child, and put up the cock."
 

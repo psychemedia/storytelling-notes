@@ -570,7 +570,7 @@ To follow a Gipſy laddie O."
 Quo he, "Thou art ane Earl's ladye,  
 And that is kent fu' fairly O;  
 But if thou comeſt awa wi' me,  
-Thou'lt be a queen fo rarely O.
+Thou'lt be a queen so rarely O.
 
 "I'm Johnny Faa o' Yetholm town,  
 There dwall my min and daddie O;  
@@ -638,7 +638,7 @@ And aye the ſmile was on his lip,
 As he thocht on the Gipſy laddie O.
 
 There were ſeven Gipſies in a gang,  
-They were fo briſk and bonny O,  
+They were ſo briſk and bonny O,  
 And they're to be hang'd all in a row,  
 For the Earl o' Caſſtle's leddy O.
 

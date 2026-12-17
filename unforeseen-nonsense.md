@@ -232,7 +232,7 @@ We now drop into the casket's first story:
 
 "Charmingly!"
 
-"Now, the good girl had a fowl in the oven, so she takes it and makes three portions of it. Does she know what she is doing ?
+"Now, the good girl had a fowl in the oven, so she takes it and makes three portions of it. Does she know what she is doing?
 
 "' Beards of hair  
 Want comb and care.'

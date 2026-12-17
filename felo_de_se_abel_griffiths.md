@@ -47,7 +47,7 @@ Form of the certificate or return indorſed.—< By virtue of the within warrant
 pp320-2
 TO DO
 
-Though the burial of the body in a decent and chriſtian- like manner be of no real conſequence to the deceaſed, yet there are few fo callous to the imprefſions of ſhame, or ſo totally indifferent in the matter, as not to be affected in ſome meaſure, while living, with the thoughts of what is to become of their bodies when dead. Many indeed diſcover a wonderful anxiety on this head; of which, the ſpecial directions they leave behind them for the difpoſal of their bodies, and for all the funeral ceremonials, are ſo many proofs: and nothing would hurt the ſenſibility of ſuch perſons in an higher degree than the idea of indignities to which they might be expoſed after death. Now the legiſlature prudently [x] endeavours to arreſt and convert this ſolicitude to beneficial purpoſes. For if it be grateful to anticipate, while living, any refpect that may probably be paid to our ſeuſeleſs corpſe, — ſuch as the attendance of ſorrowing friends on our funeral rites, the praiſes they may be inclined to beſtow on our memory on that ſolemn occaſion; if theſe ideas be conſolatory to a mind looking forwards to the grave, then to think we may be denied the common rites of burial, and have our names branded with diſgrace and infamy, 1 ts at once to root out of the
+Though the burial of the body in a decent and chriſtian- like manner be of no real conſequence to the deceaſed, yet there are few ſo callous to the imprefſions of ſhame, or ſo totally indifferent in the matter, as not to be affected in ſome meaſure, while living, with the thoughts of what is to become of their bodies when dead. Many indeed diſcover a wonderful anxiety on this head; of which, the ſpecial directions they leave behind them for the difpoſal of their bodies, and for all the funeral ceremonials, are ſo many proofs: and nothing would hurt the ſenſibility of ſuch perſons in an higher degree than the idea of indignities to which they might be expoſed after death. Now the legiſlature prudently [x] endeavours to arreſt and convert this ſolicitude to beneficial purpoſes. For if it be grateful to anticipate, while living, any refpect that may probably be paid to our ſeuſeleſs corpſe, — ſuch as the attendance of ſorrowing friends on our funeral rites, the praiſes they may be inclined to beſtow on our memory on that ſolemn occaſion; if theſe ideas be conſolatory to a mind looking forwards to the grave, then to think we may be denied the common rites of burial, and have our names branded with diſgrace and infamy, 1 ts at once to root out of the
 
  breaſt all ſuch grateful ſenſations, and to plant in their room nought but dark and gloomy apprehenſions: but this might ſometimes deter a man from committing an action, which he knew muſt neceſſarily involve ſuch diſmal conſequences. For ſince peculiar honours paid to the dead body and memory of one, who ſupported a great character in life, are found to be efficacious in influencing to good and praiſe-worthy ations, why ſhould not the impending Horrors of diſgrace and ignominy after death, have a proportionable effect in deterring from bad ones? If a Pericles could be ſuppoſed to enflame the ardour of the Athenian youths by celebrating the valour of departed heroes in a public funeral oration, why ſhould we not incline to believe, that the old Egyptian cuſtom of fitting in judgment on the conduct of the deceaſed before burial was permitted, was founded in wiſdom, and might equally ſerve to intimidate from vice and to ſtrike an awe and reverence for virtue into the breaſts of the living?
 
@@ -272,9 +272,11 @@ Casca.
 
 
 
+TO DO 
 Dymock Burial Scandal, Robert Meredith, 1879 eg Ross Gazette, Gloucester Journal, Citizen, Daily News, 
 
-FW Harvey poem, "Warning"
+
+----
 
 Burial Amendments act 1880
 Interments (felo de se) act 1882
