@@ -17,7 +17,7 @@ All are interesting in the context of my "process", which seeks to find stories,
 
 The book reports may include some details that perhaps formed the part of the official record, now brought to a wider audience through the publication process. Book publications often trigger re-interest, and "history remembered" reports based on the book but potentially also by the memory of the news publication itself from its own reporting, and (potentially) its internal culture. And then the popular discussion and tellings of the tale begin again.
 
-
+TO DO something about prequel, 1696, Edmund Robinson
 ---
 
 
@@ -47,6 +47,7 @@ ON Thursday last, a pedlar woman, with a child on her back played the following 
 
 
 
+
 ## Protecting the Integrity of the Coin of the Realm
 
 Acts of William III, 1696 / 1697
@@ -63,7 +64,7 @@ Title: The County of York, survey'd in 1767, VIII, IX and 1770 / engraved by Tho
 Date: 1771.  
 ![](images/nls_halifax_jeffreys_1771.png)
 
-```{admonition} A Forgrotten Hiding Place? March 1767
+```{admonition} A Forgotten Hiding Place? March 1767
 :class: dropdown
 In *Leeds Intelligencer*, [Tuesday, 3 March 1767, p3](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000236%2F17670303&page=3&article=019&stringtohighlight=coin).
 
@@ -82,7 +83,7 @@ The scene of local life described by Daniel Defoe in his tour of 1742, would hav
 
 Daniel Defoe, *A tour thro' the whole island of Great Britain, Divided into circuits of journeys. Giving a particular and entertaining account of whatever is curious, and worth observation*, 1742, [Vol 3](https://archive.org/details/bim_eighteenth-century_a-tour-thro-the-whole-i_defoe-daniel_1742_3/page/126/mode/2up?q=halifax).
 
-pp.126-8
+*pp.126-8*
 
 From *Blackſtone Edge* to *Halifax* is eight Miles, and all the Way, except from *Sorby* to *Halifax*, is thus up Hill and down; ſo that, I ſuppoſe, we mounted to the Clouds, and deſcended to the Waterlevel, about eight times, in that little Part of the Journey.
 
@@ -104,7 +105,7 @@ We have all this while been in the Pariſh of *Halifax*, and before I come to th
 
 ...
 
-p129-34
+*p129-34*
 
 Having paſſed the *Calder* at *Sorby Bridge*, I now came to the Town of *Halifax*, the moſt populous Pariſh or Vicarage in *England*; for it is but one, though 12 Miles in Diameter; but it has 12 or 13 Chapels of Eaſe, beſides about 16 Meeting-houſes, which they call alſo Chapels, being conformable in Faſhion to them, having Bells and Burying-ground to moſt of them, not reckoning thoſe of the *Quakers* into the Number.
 
@@ -2226,6 +2227,17 @@ London, April 1.
 ...
 
 Application being made to Parliament for establishing Assay Offices at Birmingham and Sheffield, for trying and marking wrought plate, it may not be improper to offer a few considerations on that subject. The persons that apply are the most ingenious and skilful Mechanics in the universe, ... The following are some of the objections to the granting the request : ... A third objection to fly presses is, that they are very handy for coining; and if they once become general, which must the case in London as well as country, if these Bills pass, then any one may enter his mark at a London or Country Assay Office, and now and then send a few silver things to be marked, merely as a cloak, when in fact, his principal businefs may be coining of bad money, of which we have too much already; and the present reason for searching will hardly then subsist. ...
+
+
+https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001407%2F17730720&page=3&article=024&stringtohighlight=duke+edinburgh+coiner
+Kentish Weekly Post or Canterbury Journal
+
+Published Tuesday, 20 July 1773
+
+A Correspondent wonders, that the framer of the Guinea-bill should declare, that he could not devise a method of lowering the price of provisions; for the very thing which he thought impracticable, is the consequence of this Guinea Bill. All accounts from the different counties prove, that the poor are gutterly deprived of bread, not being able to get by their labour any money that will pass; fo that in a short time, those who have good-money may purchase what they please at their own price, and those who have a due contempt and hatred for the scum of the earth, and the dregs of the people, will be gratified in seeing them sufficiently humbled.
+
+Another Correspondent says, he will not examine critically whether, by making this act about the coin, the ministry have not provided a remedy worse than the disease; nor whether any other mode of relief, equally effectual and less distressing to the public might not have been adopted; but he thinks it an aggravating circumstance in our present confusion, that clippers and coiners have been encouraged and nursed by those whose business it was to detect and punish them. We have been taught that the coiners of Birmingham did no injury to the public; and that we were infinitely obliged to the coiners of Sheffield, and other places in the north, for the supply of shillings in the late scarcity of silver; and even those who have reduced the gold coin are rather benefited than obstructed by the late act, as it provides them with a supply of good guineas for the present, and whether it will stop the circulation of light ones is uncertain and at a distance.
+
 
 ```{admonition} TO DO
 :class: dropdown
